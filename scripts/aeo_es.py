@@ -13,6 +13,8 @@ EXACT = [
     ("mismás", "mismas"),
     ("direcciónes", "direcciones"),
     ("evaluaciónes", "evaluaciones"),
+    ("problemás", "problemas"),
+    ("ramás", "ramas"),
     ("sesiónes", "sesiones"),
     ("Sesiónes", "Sesiones"),
     ("anestésia", "anestesia"),
