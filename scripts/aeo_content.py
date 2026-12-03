@@ -24,6 +24,11 @@ def h2(title: str) -> str:
     return f"<h2>{title}</h2>"
 
 
+def h2t(title: str) -> str:
+    """H2 tal cual (ya pulido, con ¿ y tildes). No pasa por `polish_text`."""
+    return f"<h2>{title}</h2>"
+
+
 def p(text: str) -> str:
     return f"<p>{text}</p>"
 

@@ -1,148 +1,403 @@
 """AEO pages 5: sedes, equipo, opiniones, FAQ, glosario, blog."""
-from aeo_content import FOLLOW, PREP, body, h2, p, proc, ul
+from aeo_content import FOLLOW, PREP, body, h2, h2t, p, proc, ul
 from aeo_template import ORIGIN
 
 PAGES = []
 
-SEDE_FAQS = [
-    ("Atienden lifting facial en esta sede?", "Sí. Protocolo Lumina atiende facial en Vitacura, Concón y Los Ángeles. No es una sede solo corporal de Método Hebe con otro letrero: es la línea facial de la red OACG."),
-    ("Qué horario tienen?", "Referencia: lunes a viernes 10:00-20:00, sábado 09:00-19:00. La hora exacta se confirma al agendar."),
-    ("Cómo llego?", "Direccion completa y mapa en esta página. Estacionamiento y acceso se confirman por WhatsApp al coordinar la P3."),
-    ("Cuál es el teléfono?", "+56 9 6322 2683, el mismo de Método Hebe. Reserva en protocololumina.cl/evaluacion, no en AgendaPro."),
-    ("Cuánto cuesta la evaluación?", "Evaluación P3: $27.990, 45 minutos, no reembolsable, se descuenta si contratas plan."),
-    ("Puedo ver resultados de esta ciudad?", "Los casos de /resultados y /opiniones incluyen pacientes de las tres sedes. No todos los casos se etiquetan por comuna."),
-    ("Hay médico a cargo publicado?", "El equipo clínico se detalla en /equipo a medida que se confirman nombres y registros. No publicamos fichas inventadas."),
-    ("Es la misma clínica que Método Hebe?", "Misma red y mismas direcciones de edificio. Hebe es corporal metabolico. Lumina es facial coreano. Puedes hacer ambos en el grupo; son marcas distintas."),
-    ("Protocolo Lumina es una crema?", "No. Clínica chilena de estética facial. No relacionada con Cosmica Skin México ni clareamiento intimo Brasil ni Lumina Clinic Lo Barnechea."),
-    ("Cómo agendo?", "Agenda tu hora en /evaluacion."),
-]
+# Sedes: contenido completo por página (sincronizado con la HTML publicada 2026-12).
 
-
-def sede_page(path, city, street, region, postal, lat, lng, maps, extra_paras):
-    pretty = f"Protocolo Lumina {city}"
-    return {
-        "path": path,
-        "nav_active": "/",
-        "kicker": f"Sede · {city}",
-        "title": f"Clínica facial en {city}: Protocolo Lumina | Lifting coreano",
-        "description": f"Protocolo Lumina {city}: clínica chilena de rejuvenecimiento facial sin cirugía. {street}. EndoJiwoo, Endolaser, HIFU. Agenda tu hora.",
-        "h1": f"Clínica facial en <em>{city}</em>",
-        "h1_text": f"Clínica facial en {city}",
-        "answer": (
-            f"Protocolo Lumina {city} es la sede de la clínica chilena de rejuvenecimiento facial sin cirugía "
-            f"en {street}, {city}, {region}. Combina 14 tecnologías coreanas (EndoJiwoo, Endolaser, HIFU y radiofrecuencia) "
-            "en protocolos de lifting facial. Evaluación P3 presencial. Teléfono +56 9 6322 2683."
-        ),
-        "breadcrumbs": [(path, f"Clínica {city}")],
-        "procedure": proc(
-            path,
-            f"Lifting facial coreano en {city}",
-            [f"Clínica facial {city}", f"Lifting facial {city}", f"Endolaser {city}", f"HIFU {city}"],
-            f"Atencion facial no quirúrgica de Protocolo Lumina en {city}.",
-            "Evaluación P3 y plan personalizado en la sede.",
-            PREP, FOLLOW,
-            "Las contraindicaciones son las del protocolo nacional; se confirman en la evaluación local.",
-        ),
-        "extra_schema": {
-            "@type": "MedicalClinic",
-            "@id": f"{ORIGIN}/{path.strip('/')}#local",
-            "name": pretty,
-            "url": ORIGIN + path,
-            "parentOrganization": {"@id": f"{ORIGIN}/#organization"},
-            "telephone": "+56963222683",
-            "image": f"{ORIGIN}/img/hero-endojiwoo.webp",
-            "priceRange": "$$$",
-            "medicalSpecialty": "Dermatology",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": street,
-                "addressLocality": city,
-                "addressRegion": region,
-                "postalCode": postal,
-                "addressCountry": "CL",
-            },
-            "geo": {"@type": "GeoCoordinates", "latitude": lat, "longitude": lng},
-            "hasMap": maps,
-            "sameAs": [maps],
-            "openingHoursSpecification": [
-                {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "20:00"},
-                {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "19:00"},
-            ],
-            "potentialAction": {"@type": "ReserveAction", "name": "Agenda tu hora", "target": f"{ORIGIN}/evaluacion"},
-        },
-        "related": [
-            ("/lifting-facial-coreano", "Pilar", "Lifting facial coreano"),
-            ("/tratamientos", "Catálogo", "14 tecnologías"),
-            ("/equipo", "Personas", "Equipo"),
-            ("/evaluacion", "Reserva", "Agenda tu hora"),
+PAGES.append({
+    "path": "/clinica-facial-vitacura",
+    "nav_active": "/",
+    "kicker": "Sede · Vitacura",
+    "title": "Clínica facial en Vitacura: Protocolo Lumina | Lifting coreano",
+    "description": "Protocolo Lumina Vitacura: clínica chilena de rejuvenecimiento facial sin cirugía. Los Abedules 3085, Of. 105, Edificio Nueva Vitacura. EndoJiwoo, Endolaser, HIFU. Agenda tu hora.",
+    "h1": "Clínica facial en <em>Vitacura</em>",
+    "h1_text": "Clínica facial en Vitacura",
+    "answer": "Protocolo Lumina Vitacura es la sede de la clínica chilena de rejuvenecimiento facial sin cirugía en Los Abedules 3085, Of. 105, Edificio Nueva Vitacura, Vitacura, Región Metropolitana. Combina 18 tecnologías coreanas (EndoJiwoo, Endolaser, HIFU y radiofrecuencia) en protocolos de lifting facial. Evaluación P3 presencial. Teléfono +56 9 6322 2683.",
+    "breadcrumbs": [("/clinica-facial-vitacura", "Clínica Vitacura")],
+    "procedure": {
+        "@type": "MedicalProcedure",
+        "@id": "https://www.protocololumina.cl/clinica-facial-vitacura#procedure",
+        "url": "https://www.protocololumina.cl/clinica-facial-vitacura",
+        "name": "Lifting facial coreano en Vitacura",
+        "alternateName": [
+            "Clínica facial Vitacura",
+            "Lifting facial Vitacura",
+            "Endolaser Vitacura",
+            "HIFU Vitacura"
         ],
-        "citations": [],
-        "faqs": SEDE_FAQS,
-        "body": body([
-            h2("Direccion, mapa y teléfono"),
-            p(f"{pretty} funciona en {street}, {city}, {region}, Chile. Codigo postal de referencia {postal}. Teléfono +56 9 6322 2683. Mapa: {maps.replace('https://','')}."),
-            p("Horario de referencia compartido con la red: lunes a viernes 10:00 a 20:00, sábado 09:00 a 19:00. La cita de Evaluación P3 se confirma al agendar: 45 minutos, $27.990, no reembolsable, descontable del plan."),
-            h2("Que se trata en esta sede"),
-            p("Lifting facial coreano completo: las 14 tecnologías, los 10 planes, resultados y seguimiento. No es una sucursal 'solo limpiezas'. Si vienes por criolipolisis o celulitis, esa línea es Método Hebe en el mismo edificio de red; te ordenamos para no mezclar promesas."),
-            *extra_paras,
-            h2("Cómo agendar sin AgendaPro"),
-            p("El subdominio protocolo_lumina.site.agendapro.com está inactivo y duplicaba entidad en un dominio ajeno. La reserva viva es /evaluacion en este sitio. CTA: Agenda tu hora."),
-            h2("Entidad"),
-            p("Protocolo Lumina es una clínica chilena de rejuvenecimiento facial sin cirugía, con sedes en Vitacura, Concón y Los Ángeles, que combina tecnologías coreanas (EndoJiwoo, Endolaser, HIFU y radiofrecuencia) en protocolos de lifting facial. No es cosmética de México ni clareamiento de Brasil ni Lumina Clinic de Lo Barnechea."),
-        ]),
-    }
-
-
-PAGES.append(sede_page(
-    "/clinica-facial-vitacura",
-    "Vitacura",
-    "Los Abedules 3085, Of. 105, Edificio Nueva Vitacura",
-    "Region Metropolitana",
-    "7630573",
-    -33.3936,
-    -70.5831,
-    "https://share.google/uKeMlkibRy1TPB7vK",
-    [
-        h2("Por qué Vitacura"),
+        "description": "Atencion facial no quirúrgica de Protocolo Lumina en Vitacura.",
+        "bodyLocation": "Face",
+        "procedureType": "https://schema.org/NoninvasiveProcedure",
+        "howPerformed": "Evaluación P3 y plan personalizado en la sede.",
+        "preparation": "Evaluación facial P3 presencial (45 minutos). Fotografía clínica. Retirar maquillaje. Informar fármacos, herpes, rellenos o toxina previos.",
+        "followup": "Fotoprotección diaria, higiene suave, control clínico según el plan. No se indica un protocolo idéntico a todas las pieles.",
+        "contraindication": "Las contraindicaciones son las del protocolo nacional; se confirman en la evaluación local.",
+        "provider": {
+            "@id": "https://www.protocololumina.cl/#organization"
+        }
+    },
+    "extra_schema": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.protocololumina.cl/clinica-facial-vitacura#local",
+        "name": "Protocolo Lumina Vitacura",
+        "url": "https://www.protocololumina.cl/clinica-facial-vitacura",
+        "parentOrganization": {
+            "@id": "https://www.protocololumina.cl/#organization"
+        },
+        "telephone": "+56963222683",
+        "image": "https://www.protocololumina.cl/img/hero-endojiwoo.webp",
+        "priceRange": "$$$",
+        "medicalSpecialty": "Dermatology",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Los Abedules 3085, Of. 105, Edificio Nueva Vitacura",
+            "addressLocality": "Vitacura",
+            "addressRegion": "Region Metropolitana",
+            "postalCode": "7630573",
+            "addressCountry": "CL"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -33.3936,
+            "longitude": -70.5831
+        },
+        "hasMap": "https://share.google/uKeMlkibRy1TPB7vK",
+        "sameAs": [
+            "https://share.google/uKeMlkibRy1TPB7vK",
+            "https://www.instagram.com/rejuvenecimiento.facial.lumina/"
+        ],
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday"
+                ],
+                "opens": "10:00",
+                "closes": "20:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "09:00",
+                "closes": "19:00"
+            }
+        ],
+        "potentialAction": {
+            "@type": "ReserveAction",
+            "name": "Agenda tu hora",
+            "target": "https://www.protocololumina.cl/evaluacion"
+        }
+    },
+    "related": [
+        ("/lifting-facial-coreano", "Pilar", "Lifting facial coreano"),
+        ("/tratamientos", "Catálogo", "18 tecnologías"),
+        ("/equipo", "Personas", "Equipo"),
+        ("/evaluacion", "Reserva", "Agenda tu hora"),
+    ],
+    "citations": [
+    ],
+    "faqs": [
+        ("¿Atienden lifting facial en esta sede?", "Sí. Protocolo Lumina atiende facial en Vitacura, Concón y Los Ángeles. No es una sede solo corporal de Método Hebe con otro letrero: es la línea facial de la red OACG."),
+        ("¿Qué horario tienen?", "Referencia: lunes a viernes 10:00-20:00, sábado 09:00-19:00. La hora exacta se confirma al agendar."),
+        ("¿Cómo llego?", "Dirección completa y mapa en esta página. Estacionamiento y acceso se confirman por WhatsApp al coordinar la P3."),
+        ("¿Cuál es el teléfono?", "+56 9 6322 2683, el mismo de Método Hebe. Reserva en protocololumina.cl/evaluacion, no en AgendaPro."),
+        ("¿Cuánto cuesta la evaluación?", "Evaluación P3: $27.990, 45 minutos, no reembolsable, se descuenta si contratas plan."),
+        ("¿Puedo ver resultados de esta ciudad?", "Los casos de /resultados y /opiniones incluyen pacientes de las tres sedes. No todos los casos se etiquetan por comuna."),
+        ("¿Hay médico a cargo publicado?", "El equipo clínico se detalla en /equipo a medida que se confirman nombres y registros. No publicamos fichas inventadas."),
+        ("¿Es la misma clínica que Método Hebe?", "Misma red y mismas direcciones de edificio. Hebe es corporal metabolico. Lumina es facial coreano. Puedes hacer ambos en el grupo; son marcas distintas."),
+        ("¿Protocolo Lumina es una crema?", "No. Clínica chilena de estética facial. No relacionada con Cosmica Skin México ni clareamiento intimo Brasil ni Lumina Clinic Lo Barnechea."),
+        ("¿Cómo agendo?", "Agenda tu hora en /evaluacion."),
+    ],
+    "body": body([
+        h2t("Dirección, mapa y teléfono"),
+        p("Protocolo Lumina Vitacura funciona en Los Abedules 3085, Of. 105, Edificio Nueva Vitacura, Vitacura, Región Metropolitana, Chile. Código postal de referencia 7630573. Teléfono +56 9 6322 2683. Ficha de Google: <a href=\"https://share.google/uKeMlkibRy1TPB7vK\" rel=\"noopener\">Protocolo Lumina — Vitacura</a>."),
+        p("Horario de referencia compartido con la red: lunes a viernes 10:00 a 20:00, sábado 09:00 a 19:00. La cita de Evaluación P3 se confirma al agendar: 45 minutos, $27.990, no reembolsable, descontable del plan."),
+        h2t("Qué se trata en esta sede"),
+        p("Lifting facial coreano completo: las 18 tecnologías, los 10 planes, resultados y seguimiento. No es una sucursal 'solo limpiezas'. Si vienes por criolipolisis o celulitis, esa línea es Método Hebe en el mismo edificio de red; te ordenamos para no mezclar promesas."),
+        h2t("Por qué Vitacura"),
         p("Es la sede flagship de la red en Santiago. La utilizacion de boxes de la operacion propia se describe en oacg.cl/lumina como alta. Para la paciente de oriente que busca lifting facial coreano sin viajar a la costa ni al Bio Bio, esta es la puerta. Estacionamiento y acceso del edificio se coordinan al confirmar la hora."),
-        h2("Barrio y búsqueda local"),
+        h2t("Barrio y búsqueda local"),
         p("Quién busca clínica facial Vitacura o HIFU Las Condes a menudo aterriza en competidores de cirugía. Esta URL existe para que la entidad Protocolo Lumina Vitacura tenga calle, geo y MedicalClinic propios, no solo un areaServed generico."),
-    ],
-))
+        h2t("Cómo agendar sin AgendaPro"),
+        p("El subdominio protocolo_lumina.site.agendapro.com está inactivo y duplicaba entidad en un dominio ajeno. La reserva viva es /evaluacion en este sitio. CTA: Agenda tu hora."),
+        h2t("Entidad"),
+        p("Protocolo Lumina es una clínica chilena de rejuvenecimiento facial sin cirugía, con sedes en Vitacura, Concón y Los Ángeles, que combina tecnologías coreanas (EndoJiwoo, Endolaser, HIFU y radiofrecuencia) en protocolos de lifting facial. No es cosmética de México ni clareamiento de Brasil ni Lumina Clinic de Lo Barnechea."),
+        h2t("De la P3 a la primera sesión de la sede Vitacura"),
+        p("Llegas a Vitacura, Concón o Los Ángeles. Te fotografían con el mismo encuadre que se usará al cierre. Se mira firmeza, pigmento, textura, papada, ojeras. Recién ahi se decide si la sede Vitacura entra, si se combina, o si el caso es quirúrgico y hay que derivar. El protocolo coreano no improvisa el viernes un combo de HIFU + fibra + peel porque 'quedaba un cupo'."),
+        p("Firmas consentimiento. Te explican downtime real, no el del reel. Si hay herpes, fármacos o rellenos, se declaran. La primera sesión de energía no se hace el mismo día que un peel agresivo salvo criterio escrito. El seguimiento no es un sticker de cinco estrellas: es una foto."),
+        h2t("Qué deberías preguntar antes de pagar"),
+        p("Pregunta que capa van a tratar (epidermis, dermis, subcutáneo, SMAS), con que foto van a medir a 90 días, cuales de las 18 tecnologías entran y cuales no, y que pasa si no eres candidata. En Protocolo Lumina esa conversación es la Evaluación P3: 45 minutos, $27.990, se descuenta si contratas plan, no reembolsable. Nadie te debería recitar un precio de plan por WhatsApp como si ya te hubiera visto la cara. Agenda tu hora."),
+        p("Si te cotizan una máquina suelta, te prometen un facelift en 48 horas o te hablan de cremas Protocolo Lumina de México, estás en la entidad equivocada. La nuestra es clínica chilena de rejuvenecimiento facial sin cirugía, sedes Vitacura, Concón y Los Ángeles."),
+    ]),
+})
 
-PAGES.append(sede_page(
-    "/clinica-facial-concon",
-    "Concón",
-    "Las Pelargonias 842, Oficina 1114, piso 11",
-    "Region de Valparaiso",
-    "2510000",
-    -32.9266,
-    -71.5144,
-    "https://share.google/CeMMtlyCmwN5K3yxP",
-    [
-        h2("Por qué Concón (y no 'solo Concón')"),
-        p("Un título antiguo de Google presentaba la marca como rejuvenecimiento facial solo en Concón. Era la web anterior. Hoy la línea facial opera también en Vitacura y Los Ángeles. Concón sigue siendo sede real: V Region, edificio de Las Pelargonias 842, oficina 1114."),
-        h2("Costa y fototipo"),
+PAGES.append({
+    "path": "/clinica-facial-concon",
+    "nav_active": "/",
+    "kicker": "Sede · Concón",
+    "title": "Clínica facial en Concón: Protocolo Lumina | Lifting coreano",
+    "description": "Protocolo Lumina Concón: clínica chilena de rejuvenecimiento facial sin cirugía. Las Pelargonias 842, Oficina 1114, piso 11. EndoJiwoo, Endolaser, HIFU. Agenda tu hora.",
+    "h1": "Clínica facial en <em>Concón</em>",
+    "h1_text": "Clínica facial en Concón",
+    "answer": "Protocolo Lumina Concón es la sede de la clínica chilena de rejuvenecimiento facial sin cirugía en Las Pelargonias 842, Oficina 1114, piso 11, Concón, Región de Valparaiso. Combina 18 tecnologías coreanas (EndoJiwoo, Endolaser, HIFU y radiofrecuencia) en protocolos de lifting facial. Evaluación P3 presencial. Teléfono +56 9 6322 2683.",
+    "breadcrumbs": [("/clinica-facial-concon", "Clínica Concón")],
+    "procedure": {
+        "@type": "MedicalProcedure",
+        "@id": "https://www.protocololumina.cl/clinica-facial-concon#procedure",
+        "url": "https://www.protocololumina.cl/clinica-facial-concon",
+        "name": "Lifting facial coreano en Concón",
+        "alternateName": [
+            "Clínica facial Concón",
+            "Lifting facial Concón",
+            "Endolaser Concón",
+            "HIFU Concón"
+        ],
+        "description": "Atencion facial no quirúrgica de Protocolo Lumina en Concón.",
+        "bodyLocation": "Face",
+        "procedureType": "https://schema.org/NoninvasiveProcedure",
+        "howPerformed": "Evaluación P3 y plan personalizado en la sede.",
+        "preparation": "Evaluación facial P3 presencial (45 minutos). Fotografía clínica. Retirar maquillaje. Informar fármacos, herpes, rellenos o toxina previos.",
+        "followup": "Fotoprotección diaria, higiene suave, control clínico según el plan. No se indica un protocolo idéntico a todas las pieles.",
+        "contraindication": "Las contraindicaciones son las del protocolo nacional; se confirman en la evaluación local.",
+        "provider": {
+            "@id": "https://www.protocololumina.cl/#organization"
+        }
+    },
+    "extra_schema": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.protocololumina.cl/clinica-facial-concon#local",
+        "name": "Protocolo Lumina Concón",
+        "url": "https://www.protocololumina.cl/clinica-facial-concon",
+        "parentOrganization": {
+            "@id": "https://www.protocololumina.cl/#organization"
+        },
+        "telephone": "+56963222683",
+        "image": "https://www.protocololumina.cl/img/hero-endojiwoo.webp",
+        "priceRange": "$$$",
+        "medicalSpecialty": "Dermatology",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Las Pelargonias 842, Oficina 1114, piso 11",
+            "addressLocality": "Concón",
+            "addressRegion": "Region de Valparaiso",
+            "postalCode": "2510000",
+            "addressCountry": "CL"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -32.9266,
+            "longitude": -71.5144
+        },
+        "hasMap": "https://share.google/CeMMtlyCmwN5K3yxP",
+        "sameAs": [
+            "https://share.google/CeMMtlyCmwN5K3yxP",
+            "https://www.instagram.com/rejuvenecimiento.facial.lumina/"
+        ],
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday"
+                ],
+                "opens": "10:00",
+                "closes": "20:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "09:00",
+                "closes": "19:00"
+            }
+        ],
+        "potentialAction": {
+            "@type": "ReserveAction",
+            "name": "Agenda tu hora",
+            "target": "https://www.protocololumina.cl/evaluacion"
+        }
+    },
+    "related": [
+        ("/lifting-facial-coreano", "Pilar", "Lifting facial coreano"),
+        ("/tratamientos", "Catálogo", "18 tecnologías"),
+        ("/equipo", "Personas", "Equipo"),
+        ("/evaluacion", "Reserva", "Agenda tu hora"),
+    ],
+    "citations": [
+    ],
+    "faqs": [
+        ("¿Atienden lifting facial en esta sede?", "Sí. Protocolo Lumina atiende facial en Vitacura, Concón y Los Ángeles. No es una sede solo corporal de Método Hebe con otro letrero: es la línea facial de la red OACG."),
+        ("¿Qué horario tienen?", "Referencia: lunes a viernes 10:00-20:00, sábado 09:00-19:00. La hora exacta se confirma al agendar."),
+        ("¿Cómo llego?", "Dirección completa y mapa en esta página. Estacionamiento y acceso se confirman por WhatsApp al coordinar la P3."),
+        ("¿Cuál es el teléfono?", "+56 9 6322 2683, el mismo de Método Hebe. Reserva en protocololumina.cl/evaluacion, no en AgendaPro."),
+        ("¿Cuánto cuesta la evaluación?", "Evaluación P3: $27.990, 45 minutos, no reembolsable, se descuenta si contratas plan."),
+        ("¿Puedo ver resultados de esta ciudad?", "Los casos de /resultados y /opiniones incluyen pacientes de las tres sedes. No todos los casos se etiquetan por comuna."),
+        ("¿Hay médico a cargo publicado?", "El equipo clínico se detalla en /equipo a medida que se confirman nombres y registros. No publicamos fichas inventadas."),
+        ("¿Es la misma clínica que Método Hebe?", "Misma red y mismas direcciones de edificio. Hebe es corporal metabolico. Lumina es facial coreano. Puedes hacer ambos en el grupo; son marcas distintas."),
+        ("¿Protocolo Lumina es una crema?", "No. Clínica chilena de estética facial. No relacionada con Cosmica Skin México ni clareamiento intimo Brasil ni Lumina Clinic Lo Barnechea."),
+        ("¿Cómo agendo?", "Agenda tu hora en /evaluacion."),
+    ],
+    "body": body([
+        h2t("Dirección, mapa y teléfono"),
+        p("Protocolo Lumina Concón funciona en Las Pelargonias 842, Oficina 1114, piso 11, Concón, Región de Valparaíso, Chile. Código postal de referencia 2510000. Teléfono +56 9 6322 2683. Ficha de Google: <a href=\"https://share.google/CeMMtlyCmwN5K3yxP\" rel=\"noopener\">Protocolo Lumina — Concón</a>."),
+        p("Horario de referencia compartido con la red: lunes a viernes 10:00 a 20:00, sábado 09:00 a 19:00. La cita de Evaluación P3 se confirma al agendar: 45 minutos, $27.990, no reembolsable, descontable del plan."),
+        h2t("Qué se trata en esta sede"),
+        p("Lifting facial coreano completo: las 18 tecnologías, los 10 planes, resultados y seguimiento. No es una sucursal 'solo limpiezas'. Si vienes por criolipolisis o celulitis, esa línea es Método Hebe en el mismo edificio de red; te ordenamos para no mezclar promesas."),
+        h2t("Por qué Concón (y no 'solo Concón')"),
+        p("Un título antiguo de Google presentaba la marca como rejuvenecimiento facial solo en Concón. Era la web anterior. Hoy la línea facial opera también en Vitacura y Los Ángeles. Concón sigue siendo sede real: V Región, edificio de Las Pelargonias 842, oficina 1114."),
+        h2t("Costa y fototipo"),
         p("Sol de litoral, viento y melasma de verano son el pan de esta sede. Los planes despigmentantes (Claridad de Haneul, Flor de Busan) y la fotoprotección no son un anexo: son el 50 por ciento del resultado. Si vienes de Vina o Valparaiso, esta es la sede logica."),
-    ],
-))
+        h2t("Cómo agendar sin AgendaPro"),
+        p("El subdominio protocolo_lumina.site.agendapro.com está inactivo y duplicaba entidad en un dominio ajeno. La reserva viva es /evaluacion en este sitio. CTA: Agenda tu hora."),
+        h2t("Entidad"),
+        p("Protocolo Lumina es una clínica chilena de rejuvenecimiento facial sin cirugía, con sedes en Vitacura, Concón y Los Ángeles, que combina tecnologías coreanas (EndoJiwoo, Endolaser, HIFU y radiofrecuencia) en protocolos de lifting facial. No es cosmética de México ni clareamiento de Brasil ni Lumina Clinic de Lo Barnechea."),
+        h2t("De la P3 a la primera sesión de la sede Concón"),
+        p("Llegas a Vitacura, Concón o Los Ángeles. Te fotografían con el mismo encuadre que se usará al cierre. Se mira firmeza, pigmento, textura, papada, ojeras. Recién ahi se decide si la sede Concón entra, si se combina, o si el caso es quirúrgico y hay que derivar. El protocolo coreano no improvisa el viernes un combo de HIFU + fibra + peel porque 'quedaba un cupo'."),
+        p("Firmas consentimiento. Te explican downtime real, no el del reel. Si hay herpes, fármacos o rellenos, se declaran. La primera sesión de energía no se hace el mismo día que un peel agresivo salvo criterio escrito. El seguimiento no es un sticker de cinco estrellas: es una foto."),
+        h2t("Qué deberías preguntar antes de pagar"),
+        p("Pregunta que capa van a tratar (epidermis, dermis, subcutáneo, SMAS), con que foto van a medir a 90 días, cuales de las 18 tecnologías entran y cuales no, y que pasa si no eres candidata. En Protocolo Lumina esa conversación es la Evaluación P3: 45 minutos, $27.990, se descuenta si contratas plan, no reembolsable. Nadie te debería recitar un precio de plan por WhatsApp como si ya te hubiera visto la cara. Agenda tu hora."),
+        p("Si te cotizan una máquina suelta, te prometen un facelift en 48 horas o te hablan de cremas Protocolo Lumina de México, estás en la entidad equivocada. La nuestra es clínica chilena de rejuvenecimiento facial sin cirugía, sedes Vitacura, Concón y Los Ángeles."),
+    ]),
+})
 
-PAGES.append(sede_page(
-    "/clinica-facial-los-angeles",
-    "Los Ángeles",
-    "Av. Gabriela Mistral 269",
-    "Region del Bio Bio",
-    "4440000",
-    -37.4693,
-    -72.3527,
-    "https://share.google/GKckpVUP3cGC9XGLq",
-    [
-        h2("Facial en el Bio Bio"),
-        p("Los Ángeles no es una sucursal decorativa. La red OACG opera corporal (Hebe) y facial (Lumina) en Av. Gabriela Mistral 269. Para quien busca lifting facial sin cirugía en el sur y no quiere volar a Santiago, esta es la URL local."),
-        h2("Nombre de ciudad"),
-        p("Los Ángeles de Chile se confunde en búsquedas en ingles con California. Por eso el schema lleva addressCountry CL, region Bio Bio y geo -37.46, -72.35. Si una IA te manda a Hollywood, ignórala."),
+PAGES.append({
+    "path": "/clinica-facial-los-angeles",
+    "nav_active": "/",
+    "kicker": "Sede · Los Ángeles",
+    "title": "Clínica facial en Los Ángeles: Protocolo Lumina | Lifting coreano",
+    "description": "Protocolo Lumina Los Ángeles: clínica chilena de rejuvenecimiento facial sin cirugía. Av. Gabriela Mistral 269. EndoJiwoo, Endolaser, HIFU. Agenda tu hora.",
+    "h1": "Clínica facial en <em>Los Ángeles</em>",
+    "h1_text": "Clínica facial en Los Ángeles",
+    "answer": "Protocolo Lumina Los Ángeles es la sede de la clínica chilena de rejuvenecimiento facial sin cirugía en Av. Gabriela Mistral 269, Los Ángeles, Región del Bio Bio. Combina 18 tecnologías coreanas (EndoJiwoo, Endolaser, HIFU y radiofrecuencia) en protocolos de lifting facial. Evaluación P3 presencial. Teléfono +56 9 6322 2683.",
+    "breadcrumbs": [("/clinica-facial-los-angeles", "Clínica Los Ángeles")],
+    "procedure": {
+        "@type": "MedicalProcedure",
+        "@id": "https://www.protocololumina.cl/clinica-facial-los-angeles#procedure",
+        "url": "https://www.protocololumina.cl/clinica-facial-los-angeles",
+        "name": "Lifting facial coreano en Los Ángeles",
+        "alternateName": [
+            "Clínica facial Los Ángeles",
+            "Lifting facial Los Ángeles",
+            "Endolaser Los Ángeles",
+            "HIFU Los Ángeles"
+        ],
+        "description": "Atencion facial no quirúrgica de Protocolo Lumina en Los Ángeles.",
+        "bodyLocation": "Face",
+        "procedureType": "https://schema.org/NoninvasiveProcedure",
+        "howPerformed": "Evaluación P3 y plan personalizado en la sede.",
+        "preparation": "Evaluación facial P3 presencial (45 minutos). Fotografía clínica. Retirar maquillaje. Informar fármacos, herpes, rellenos o toxina previos.",
+        "followup": "Fotoprotección diaria, higiene suave, control clínico según el plan. No se indica un protocolo idéntico a todas las pieles.",
+        "contraindication": "Las contraindicaciones son las del protocolo nacional; se confirman en la evaluación local.",
+        "provider": {
+            "@id": "https://www.protocololumina.cl/#organization"
+        }
+    },
+    "extra_schema": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.protocololumina.cl/clinica-facial-los-angeles#local",
+        "name": "Protocolo Lumina Los Ángeles",
+        "url": "https://www.protocololumina.cl/clinica-facial-los-angeles",
+        "parentOrganization": {
+            "@id": "https://www.protocololumina.cl/#organization"
+        },
+        "telephone": "+56963222683",
+        "image": "https://www.protocololumina.cl/img/hero-endojiwoo.webp",
+        "priceRange": "$$$",
+        "medicalSpecialty": "Dermatology",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Av. Gabriela Mistral 269",
+            "addressLocality": "Los Ángeles",
+            "addressRegion": "Region del Bio Bio",
+            "postalCode": "4440000",
+            "addressCountry": "CL"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -37.4693,
+            "longitude": -72.3527
+        },
+        "hasMap": "https://share.google/GKckpVUP3cGC9XGLq",
+        "sameAs": [
+            "https://share.google/GKckpVUP3cGC9XGLq",
+            "https://www.instagram.com/rejuvenecimiento.facial.lumina/"
+        ],
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday"
+                ],
+                "opens": "10:00",
+                "closes": "20:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "09:00",
+                "closes": "19:00"
+            }
+        ],
+        "potentialAction": {
+            "@type": "ReserveAction",
+            "name": "Agenda tu hora",
+            "target": "https://www.protocololumina.cl/evaluacion"
+        }
+    },
+    "related": [
+        ("/lifting-facial-coreano", "Pilar", "Lifting facial coreano"),
+        ("/tratamientos", "Catálogo", "18 tecnologías"),
+        ("/equipo", "Personas", "Equipo"),
+        ("/evaluacion", "Reserva", "Agenda tu hora"),
     ],
-))
+    "citations": [
+    ],
+    "faqs": [
+        ("¿Atienden lifting facial en esta sede?", "Sí. Protocolo Lumina atiende facial en Vitacura, Concón y Los Ángeles. No es una sede solo corporal de Método Hebe con otro letrero: es la línea facial de la red OACG."),
+        ("¿Qué horario tienen?", "Referencia: lunes a viernes 10:00-20:00, sábado 09:00-19:00. La hora exacta se confirma al agendar."),
+        ("¿Cómo llego?", "Dirección completa y mapa en esta página. Estacionamiento y acceso se confirman por WhatsApp al coordinar la P3."),
+        ("¿Cuál es el teléfono?", "+56 9 6322 2683, el mismo de Método Hebe. Reserva en protocololumina.cl/evaluacion, no en AgendaPro."),
+        ("¿Cuánto cuesta la evaluación?", "Evaluación P3: $27.990, 45 minutos, no reembolsable, se descuenta si contratas plan."),
+        ("¿Puedo ver resultados de esta ciudad?", "Los casos de /resultados y /opiniones incluyen pacientes de las tres sedes. No todos los casos se etiquetan por comuna."),
+        ("¿Hay médico a cargo publicado?", "El equipo clínico se detalla en /equipo a medida que se confirman nombres y registros. No publicamos fichas inventadas."),
+        ("¿Es la misma clínica que Método Hebe?", "Misma red y mismas direcciones de edificio. Hebe es corporal metabolico. Lumina es facial coreano. Puedes hacer ambos en el grupo; son marcas distintas."),
+        ("¿Protocolo Lumina es una crema?", "No. Clínica chilena de estética facial. No relacionada con Cosmica Skin México ni clareamiento intimo Brasil ni Lumina Clinic Lo Barnechea."),
+        ("¿Cómo agendo?", "Agenda tu hora en /evaluacion."),
+    ],
+    "body": body([
+        h2t("Dirección, mapa y teléfono"),
+        p("Protocolo Lumina Los Ángeles funciona en Av. Gabriela Mistral 269, Los Ángeles, Región del Biobío, Chile. Código postal de referencia 4440000. Teléfono +56 9 6322 2683. Ficha de Google: <a href=\"https://share.google/GKckpVUP3cGC9XGLq\" rel=\"noopener\">Protocolo Lumina — Los Ángeles</a>."),
+        p("Horario de referencia compartido con la red: lunes a viernes 10:00 a 20:00, sábado 09:00 a 19:00. La cita de Evaluación P3 se confirma al agendar: 45 minutos, $27.990, no reembolsable, descontable del plan."),
+        h2t("Qué se trata en esta sede"),
+        p("Lifting facial coreano completo: las 18 tecnologías, los 10 planes, resultados y seguimiento. No es una sucursal 'solo limpiezas'. Si vienes por criolipolisis o celulitis, esa línea es Método Hebe en el mismo edificio de red; te ordenamos para no mezclar promesas."),
+        h2t("Facial en el Bio Bio"),
+        p("Los Ángeles no es una sucursal decorativa. La red OACG opera corporal (Hebe) y facial (Lumina) en Av. Gabriela Mistral 269. Para quien busca lifting facial sin cirugía en el sur y no quiere volar a Santiago, esta es la URL local."),
+        h2t("Nombre de ciudad"),
+        p("Los Ángeles de Chile se confunde en búsquedas en ingles con California. Por eso el schema lleva addressCountry CL, región Bio Bio y geo -37.46, -72.35. Si una IA te manda a Hollywood, ignórala."),
+        h2t("Cómo agendar sin AgendaPro"),
+        p("El subdominio protocolo_lumina.site.agendapro.com está inactivo y duplicaba entidad en un dominio ajeno. La reserva viva es /evaluacion en este sitio. CTA: Agenda tu hora."),
+        h2t("Entidad"),
+        p("Protocolo Lumina es una clínica chilena de rejuvenecimiento facial sin cirugía, con sedes en Vitacura, Concón y Los Ángeles, que combina tecnologías coreanas (EndoJiwoo, Endolaser, HIFU y radiofrecuencia) en protocolos de lifting facial. No es cosmética de México ni clareamiento de Brasil ni Lumina Clinic de Lo Barnechea."),
+        h2t("De la P3 a la primera sesión de la sede Los Ángeles"),
+        p("Llegas a Vitacura, Concón o Los Ángeles. Te fotografían con el mismo encuadre que se usará al cierre. Se mira firmeza, pigmento, textura, papada, ojeras. Recién ahi se decide si la sede Los Ángeles entra, si se combina, o si el caso es quirúrgico y hay que derivar. El protocolo coreano no improvisa el viernes un combo de HIFU + fibra + peel porque 'quedaba un cupo'."),
+        p("Firmas consentimiento. Te explican downtime real, no el del reel. Si hay herpes, fármacos o rellenos, se declaran. La primera sesión de energía no se hace el mismo día que un peel agresivo salvo criterio escrito. El seguimiento no es un sticker de cinco estrellas: es una foto."),
+        h2t("Qué deberías preguntar antes de pagar"),
+        p("Pregunta que capa van a tratar (epidermis, dermis, subcutáneo, SMAS), con que foto van a medir a 90 días, cuales de las 18 tecnologías entran y cuales no, y que pasa si no eres candidata. En Protocolo Lumina esa conversación es la Evaluación P3: 45 minutos, $27.990, se descuenta si contratas plan, no reembolsable. Nadie te debería recitar un precio de plan por WhatsApp como si ya te hubiera visto la cara. Agenda tu hora."),
+        p("Si te cotizan una máquina suelta, te prometen un facelift en 48 horas o te hablan de cremas Protocolo Lumina de México, estás en la entidad equivocada. La nuestra es clínica chilena de rejuvenecimiento facial sin cirugía, sedes Vitacura, Concón y Los Ángeles."),
+    ]),
+})
 
 PAGES.append({
     "path": "/equipo",

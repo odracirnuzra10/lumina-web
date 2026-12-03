@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from collections import OrderedDict
 from pathlib import Path
@@ -51,7 +52,18 @@ def lastmod() -> str:
     return date_only(aeo_template.DATE_MOD)
 
 
-def sitemap(pages):
+def current_lastmods() -> dict[str, str]:
+    """`loc` → `lastmod` del sitemap publicado (para no pisar fechas de páginas no tocadas)."""
+    path = Path(__file__).resolve().parents[1] / "sitemap.xml"
+    if not path.exists():
+        return {}
+    xml = path.read_text(encoding="utf-8")
+    return dict(re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", xml))
+
+
+def sitemap(pages, touched: set[str] | None = None):
+    """Sin `touched`: todas las URL con la fecha de hoy. Con `touched`: solo esas cambian de fecha."""
+    keep = current_lastmods() if touched is not None else {}
     urls = []
     for loc, pri, freq in STATIC:
         urls.append((ORIGIN + loc, pri, freq))
@@ -66,8 +78,11 @@ def sitemap(pages):
         if loc in seen:
             continue
         seen.add(loc)
+        when = day
+        if touched is not None and loc not in touched and loc in keep:
+            when = keep[loc]
         items.append(
-            f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{day}</lastmod>\n"
+            f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{when}</lastmod>\n"
             f"    <changefreq>{freq}</changefreq>\n    <priority>{pri}</priority>\n  </url>"
         )
     xml = (
@@ -128,23 +143,42 @@ def main(argv: list[str] | None = None) -> None:
         action="store_true",
         help="Sobrescribe las 23 páginas AEO. Por defecto se conservan.",
     )
+    parser.add_argument(
+        "--only",
+        action="append",
+        default=None,
+        metavar="PATH",
+        help=(
+            "Reescribe solo esta página AEO (repetible, p. ej. --only /hifu-facial). "
+            "En el sitemap solo cambia el lastmod de esas URL."
+        ),
+    )
     args = parser.parse_args(argv)
     day = args.date or today_santiago().isoformat()
     set_date_mod(day)
     aeo_template.REBUILD_HTML = bool(args.rebuild_html)
 
     pages = all_pages()
+    only = None
+    if args.only:
+        only = {"/" + o.strip("/") for o in args.only}
+        unknown = only - {p["path"] for p in pages}
+        if unknown:
+            raise SystemExit(f"No son páginas AEO: {sorted(unknown)}")
+        aeo_template.REBUILD_HTML = True
     from aeo_depth import DEPTH
 
     for p in pages:
+        if only is not None and p["path"] not in only:
+            continue
         extra = DEPTH.get(p["path"])
         if extra:
             p = dict(p)
             p["body"] = p.get("body", "") + "\n" + "\n".join(extra)
         write_page(p)
-    sitemap(pages)
+    sitemap(pages, touched={ORIGIN + o for o in only} if only is not None else None)
     image_sitemap()
-    print("pages", len(pages), "date", day, "rebuild_html", args.rebuild_html)
+    print("pages", len(pages), "date", day, "rebuild_html", aeo_template.REBUILD_HTML, "only", sorted(only or []))
 
 
 if __name__ == "__main__":

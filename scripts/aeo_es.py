@@ -331,9 +331,29 @@ def invert_markup(html: str) -> str:
     return html
 
 
+_JS_SCRIPT = re.compile(
+    r"<script(?![^>]*application/ld\+json)[^>]*>.*?</script>", flags=re.I | re.S
+)
+
+
+def _polish_html(html: str) -> str:
+    """Pule el HTML sin tocar el JavaScript (p. ej. la clave `clinica` del dataLayer)."""
+    held: list[str] = []
+
+    def stash(m: re.Match) -> str:
+        held.append(m.group(0))
+        return f"\x00JS{len(held) - 1}\x00"
+
+    text = _JS_SCRIPT.sub(stash, html)
+    text = invert_markup(polish_text(text))
+    for i, block in enumerate(held):
+        text = text.replace(f"\x00JS{i}\x00", block)
+    return text
+
+
 def polish_file(path: Path) -> bool:
     original = path.read_text(encoding="utf-8")
-    updated = invert_markup(polish_text(original)) if path.suffix == ".html" else polish_text(original)
+    updated = _polish_html(original) if path.suffix == ".html" else polish_text(original)
     if updated != original:
         path.write_text(updated, encoding="utf-8")
         return True
@@ -367,8 +387,30 @@ AEO_DIRS = [
 ]
 
 
-def main() -> None:
+def main(argv: list[str] | None = None) -> None:
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Pule el HTML de las páginas AEO (no toca scripts/*.py).")
+    parser.add_argument(
+        "--only",
+        action="append",
+        default=None,
+        metavar="SLUG",
+        help="Directorio AEO a pulir (repetible), p. ej. --only hifu-facial. Por defecto: todos + 404.html.",
+    )
+    args = parser.parse_args(argv)
     n = 0
+    if args.only:
+        for slug in args.only:
+            slug = slug.strip("/")
+            if slug not in AEO_DIRS:
+                raise SystemExit(f"{slug} no es una página AEO")
+            p = ROOT / slug / "index.html"
+            if p.exists() and polish_file(p):
+                n += 1
+                print("html", p.relative_to(ROOT))
+        print("changed", n)
+        return
     for slug in AEO_DIRS:
         p = ROOT / slug / "index.html"
         if p.exists() and polish_file(p):

@@ -1,5 +1,5 @@
 """AEO pages 4: problemas + seguridad."""
-from aeo_content import COMMON_CONTRA, FOLLOW, PREP, body, faqs_tech, h2, p, proc, ul
+from aeo_content import COMMON_CONTRA, FOLLOW, PREP, body, faqs_tech, h2, h2t, p, proc, ul
 
 PAGES = []
 
@@ -135,38 +135,75 @@ PAGES.append({
     "nav_active": "/tratamientos",
     "kicker": "Problema",
     "title": "Papada sin cirugía: HIFU y EndoJiwoo | Protocolo Lumina",
-    "description": "Papada blanda vs papada de piel. Cuky HIFU y EndoJiwoo en Protocolo Lumina Chile. Cuando la submentoplastia sigue siendo la respuesta.",
-    "h1": "Se puede quitar la <em>papada</em> sin cirugía?",
+    "description": "Papada blanda vs papada de piel. Cuky HIFU y EndoJiwoo en Protocolo Lumina Chile. Cuándo la submentoplastia sigue siendo la respuesta. Agenda tu hora.",
+    "h1": "¿Se puede quitar la <em>papada</em> sin cirugía?",
     "h1_text": "Se puede quitar la papada sin cirugía?",
     "answer": "Una papada blanda, con grasa y septos laxos, puede mejorar sin quirófano con Cuky HIFU y/o EndoJiwoo. Una papada de piel sobrante o de grasa profunda con genetica de cuello corto no desaparece con energía. La Evaluación P3 distingue las dos. Protocolo Lumina no opera; si el caso es quirúrgico, se dice en la silla.",
     "breadcrumbs": [("/papada-sin-cirugia", "Papada sin cirugía")],
-    "procedure": proc(
-        "/papada-sin-cirugia",
-        "Tratamiento no quirúrgico de papada",
-        ["Papada sin cirugía", "Submento HIFU", "Papada EndoJiwoo"],
-        "Reduccion y tensado no quirúrgico de papada blanda con ultrasonido focalizado y/o endolaser.",
-        "Mapa de submento; HIFU y/o microfibra; foto de perfil estandarizada.",
-        PREP, FOLLOW, COMMON_CONTRA,
-    ),
-    "related": [("/endojiwoo", "Fibra", "EndoJiwoo"), ("/hifu-facial", "SMAS", "HIFU"), ("/flacidez-facial", "Contexto", "Flacidez"), ("/endolaser-vs-hifu", "Decision", "Endolaser vs HIFU")],
+    "procedure": {
+        "@type": "MedicalProcedure",
+        "@id": "https://www.protocololumina.cl/papada-sin-cirugia#procedure",
+        "url": "https://www.protocololumina.cl/papada-sin-cirugia",
+        "name": "Tratamiento no quirúrgico de papada",
+        "alternateName": [
+            "Papada sin cirugía",
+            "Submento HIFU",
+            "Papada EndoJiwoo"
+        ],
+        "description": "Reduccion y tensado no quirúrgico de papada blanda con ultrasonido focalizado y/o endolaser.",
+        "bodyLocation": "Face",
+        "procedureType": "https://schema.org/NoninvasiveProcedure",
+        "howPerformed": "Mapa de submento; HIFU y/o microfibra; foto de perfil estandarizada.",
+        "preparation": "Evaluación facial P3 presencial (45 minutos). Fotografía clínica. Retirar maquillaje. Informar fármacos, herpes, rellenos o toxina previos.",
+        "followup": "Fotoprotección diaria, higiene suave, control clínico según el plan. No se indica un protocolo idéntico a todas las pieles.",
+        "contraindication": "Embarazo, lactancia, infección activa en la zona, heridas abiertas, enfermedades del tejido conectivo no controladas, marcapasos cuando hay radiofrecuencia, expectativa de resultado quirúrgico inmediato. Se confirma en Evaluación P3.",
+        "provider": {
+            "@id": "https://www.protocololumina.cl/#organization"
+        }
+    },
+    "related": [
+        ("/endojiwoo", "Fibra", "EndoJiwoo"),
+        ("/hifu-facial", "SMAS", "HIFU"),
+        ("/flacidez-facial", "Contexto", "Flacidez"),
+        ("/endolaser-vs-hifu", "Decision", "Endolaser vs HIFU"),
+    ],
     "citations": [
         "Goldman A. Láser-assisted submental contouring (principio).",
         "White WM et al. Ultrasonido en cuello y SMAS.",
     ],
-    "faqs": faqs_tech("el tratamiento de papada"),
+    "faqs": [
+        ("¿Qué es el tratamiento de papada?", "el tratamiento de papada es una tecnología de estética facial no quirúrgica que se usa dentro de Protocolo Lumina, una clínica chilena de rejuvenecimiento facial sin cirugía, con sedes en Vitacura, Concón y Los Ángeles."),
+        ("¿Duele el tratamiento de papada?", "La molestia es variable. La mayoria describe calor, presion o pinchazos tolerables. EndoJiwoo usa anestesia local. Lo concreto se conversa en la Evaluación P3."),
+        ("¿Cuántas sesiones de el tratamiento de papada necesito?", "Depende de flacidez, edad, fototipo y si se combina con otras de las 18 tecnologías. No vendemos sesiones sueltas: se indica un plan."),
+        ("¿Cuándo se ven resultados de el tratamiento de papada?", "Hay cambios inmediatos de turgencia en varias tecnologías; el colágeno nuevo se organiza en semanas a meses. HIFU y bioestimuladores se juzgan a 8-12 semanas."),
+        ("¿Cuánto cuesta el tratamiento de papada en Chile?", "Protocolo Lumina no cotiza tratamientos por adelantado. El valor se arma después de la Evaluación P3 ($27.990, 45 minutos, descontable del plan). Agenda tu hora."),
+        ("¿Quién no puede hacerse el tratamiento de papada?", "Embarazo, lactancia, infección activa en la zona, heridas abiertas, enfermedades del tejido conectivo no controladas, marcapasos cuando hay radiofrecuencia, expectativa de resultado quirúrgico inmediato. Se confirma en Evaluación P3."),
+        ("¿el tratamiento de papada reemplaza un lifting quirúrgico?", "No. Es una alternativa no quirúrgica para flacidez leve a moderada. La flacidez severa con exceso de piel sigue siendo territorio del cirujano."),
+        ("¿Dónde se hace el tratamiento de papada en Chile?", "En las tres sedes de Protocolo Lumina: Vitacura, Concón y Los Ángeles. Misma red que Método Hebe, teléfono +56 9 6322 2683."),
+        ("¿Hay downtime?", "HIFU y radiofrecuencia: vuelves a tu día. EndoJiwoo: 3 a 7 días de inflamación según zona. Peelings: descamación 3 a 7 días."),
+        ("¿Se combina con otras tecnologías?", "Sí. El protocolo combina 18 tecnologías coreanas porque el envejecimiento ataca en paralelo (flacidez, mancha, textura, volumen)."),
+    ],
     "body": body([
-        h2("Papada de grasa vs papada de piel"),
+        h2t("Papada de grasa vs papada de piel"),
         p("Si pellizcas y hay rollo blando, la energía tiene terreno. Si pellizcas y solo hay sabanita, el láser no va a recortar. El perfil fotografico a 90 grados es el juez, no el filtro beauty."),
-        h2("HIFU de submento"),
-        p("Puntos en el SMAS cervical y submentoniano. 1 sesión. Molestia alta en esa zona. Peak 3 meses. No es criolipolisis de papada (eso es otra fisica, mas corporal, de la clínica hermana Método Hebe)."),
-        h2("EndoJiwoo de óvalo y papada"),
+        h2t("HIFU de submento"),
+        p("Puntos en el SMAS cervical y submentoniano. 1 sesión. Molestia alta en esa zona. Peak 3 meses. No es criolipolisis de papada (eso es otra fisica, más corporal, de la clínica hermana Método Hebe)."),
+        h2t("EndoJiwoo de óvalo y papada"),
         p("La ficha habla de óvalo redefinido y papada reducida. Downtime 3-7 días. Candidato: flacidez moderada que acepta inflamar. No es lipo de cuello clasica."),
-        h2("Que no hacemos"),
+        h2t("Que no hacemos"),
         p("Deoxicolico improvisado de oferta, 'meso de papada' generica, ni cirugía. Si tu genetica pide platismoplastia, el contenido honesto es derivarte."),
-        h2("Precio"),
+        h2t("Precio"),
         p("Agenda tu hora. P3 $27.990. Rangos desde en /planes."),
-        h2("Sedes"),
+        h2t("Sedes"),
         p("Vitacura, Concón, Los Ángeles."),
+        h2t("De la P3 a la primera sesión de submento"),
+        p("Llegas a Vitacura, Concón o Los Ángeles. Te fotografían con el mismo encuadre que se usará al cierre. Se mira firmeza, pigmento, textura, papada, ojeras. Recién ahi se decide si submento entra, si se combina, o si el caso es quirúrgico y hay que derivar. El protocolo coreano no improvisa el viernes un combo de HIFU + fibra + peel porque 'quedaba un cupo'."),
+        p("Firmas consentimiento. Te explican downtime real, no el del reel. Si hay herpes, fármacos o rellenos, se declaran. La primera sesión de energía no se hace el mismo día que un peel agresivo salvo criterio escrito. El seguimiento no es un sticker de cinco estrellas: es una foto."),
+        h2t("Papada y peso"),
+        p("Si el BMI se mueve 8 kilos el proximo trimestre, espera. La energía no gana a un cuello que va a volver a llenarse. Hebe puede ser la conversación corporal; Lumina no va a fingir que un disparo de HIFU es una dieta."),
+        h2t("Qué deberías preguntar antes de pagar"),
+        p("Pregunta que capa van a tratar (epidermis, dermis, subcutáneo, SMAS), con que foto van a medir a 90 días, cuales de las 18 tecnologías entran y cuales no, y que pasa si no eres candidata. En Protocolo Lumina esa conversación es la Evaluación P3: 45 minutos, $27.990, se descuenta si contratas plan, no reembolsable. Nadie te debería recitar un precio de plan por WhatsApp como si ya te hubiera visto la cara. Agenda tu hora."),
+        p("Si te cotizan una máquina suelta, te prometen un facelift en 48 horas o te hablan de cremas Protocolo Lumina de México, estás en la entidad equivocada. La nuestra es clínica chilena de rejuvenecimiento facial sin cirugía, sedes Vitacura, Concón y Los Ángeles."),
     ]),
 })
 
