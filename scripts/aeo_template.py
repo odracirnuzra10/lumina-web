@@ -7,7 +7,7 @@ import json
 import re
 from pathlib import Path
 
-from schema_dates import format_schema_date
+from schema_dates import date_only, format_schema_date
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://www.protocololumina.cl"
@@ -51,6 +51,11 @@ HOURS = [
     },
     {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "19:00"},
 ]
+
+
+# Bloque puente publicado en las 23 páginas AEO (entidad OACG / fundador).
+# Solo referencia `#organization` y sedes por `{"@id": ...}`; no redefinirlas aquí.
+PUENTE_GRAPH = '<!-- PUENTE-AEO-GRAPH -->\n<script type="application/ld+json" id="puente-aeo-graph">\n{\n  "@context": "https://schema.org",\n  "@graph": [\n    {\n      "@type": "Organization",\n      "@id": "https://oacg.cl/#organization",\n      "name": "OACG Group",\n      "url": "https://oacg.cl",\n      "description": "Grupo que agrupa Método Hebe, Protocolo Lumina y Clinera."\n    },\n    {\n      "@type": "Organization",\n      "@id": "https://clinera.io/#organization",\n      "name": "Clinera",\n      "url": "https://clinera.io",\n      "description": "Plataforma de IA para clínicas médicas y estéticas en Latinoamérica",\n      "parentOrganization": {\n        "@id": "https://oacg.cl/#organization"\n      },\n      "founder": {\n        "@id": "https://www.metodohebe.cl/fundador/#person"\n      }\n    },\n    {\n      "@type": "Person",\n      "@id": "https://www.metodohebe.cl/fundador/#person",\n      "name": "Ricardo Oyarzún",\n      "url": "https://www.metodohebe.cl/fundador/",\n      "jobTitle": "Fundador y CEO",\n      "worksFor": {\n        "@id": "https://oacg.cl/#organization"\n      },\n      "affiliation": [\n        {\n          "@id": "https://www.metodohebe.cl/#organization"\n        },\n        {\n          "@id": "https://www.protocololumina.cl/#organization"\n        },\n        {\n          "@id": "https://clinera.io/#organization"\n        }\n      ],\n      "alumniOf": {\n        "@type": "CollegeOrUniversity",\n        "name": "Universidad de Concepción"\n      },\n      "sameAs": [\n        "https://www.linkedin.com/in/ricardo-oyarzun",\n        "https://clinera.io"\n      ],\n      "image": "https://www.metodohebe.cl/img/ricardo-oyarzun.jpg"\n    },\n    {\n      "@id": "https://www.protocololumina.cl/#organization"\n    },\n    {\n      "@id": "https://www.protocololumina.cl/#vitacura"\n    },\n    {\n      "@id": "https://www.protocololumina.cl/#concon"\n    },\n    {\n      "@id": "https://www.protocololumina.cl/#losangeles"\n    }\n  ]\n}\n</script>\n<!-- /PUENTE-AEO-GRAPH -->'
 
 
 def clinic(slug, name, url, street, locality, region, postal, lat, lng, maps, gbp):
@@ -235,6 +240,10 @@ def footer_html() -> str:
     </div>
     <div>
       <h4>Clínica</h4>
+      <a href="/clinica/como-confirmamos-tu-hora-por-whatsapp">Cómo confirmamos tu hora</a>
+      <a href="/clinica/que-pasa-con-tu-ficha-entre-sesiones">Tu ficha entre sesiones</a>
+      <a href="/clinica/por-que-respondemos-en-minutos">Por qué respondemos en minutos</a>
+      <a href="/fundador">Fundador</a>
       <a href="/clinica-facial-vitacura">Vitacura</a>
       <a href="/clinica-facial-concon">Concón</a>
       <a href="/clinica-facial-los-angeles">Los Ángeles</a>
@@ -243,11 +252,13 @@ def footer_html() -> str:
       <a href="/resultados">Resultados</a>
       <a href="/evaluacion">Agenda tu hora</a>
       <a href="https://wa.me/56963222683" rel="noopener">WhatsApp +56 9 6322 2683</a>
-      <a href="https://www.metodohebe.cl/">Método Hebe</a>
+      <a href="https://www.metodohebe.cl/">Método Hebe · estética corporal</a>
+      <a href="https://oacg.cl" rel="noopener">Parte de OACG Group</a>
     </div>
   </div>
   <div class="foot-bottom">
     <span>© 2026 Protocolo Lumina Limitada · RUT 78.066.765-6 · Clínica facial Chile</span>
+    <span style="font-size:10px;opacity:.7">Agenda gestionada con <a href="https://clinera.io" rel="noopener" style="color:inherit;text-decoration:underline">Clinera</a></span>
     <span>Reserva en protocololumina.cl</span>
   </div>
 </footer>
@@ -366,8 +377,8 @@ def render_page(p: dict) -> str:
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
-<meta property="article:published_time" content="{p.get("date_published", DATE_PUB)}">
-<meta property="article:modified_time" content="{DATE_MOD}">
+<meta property="article:published_time" content="{date_only(p.get("date_published", DATE_PUB))}">
+<meta property="article:modified_time" content="{date_only(DATE_MOD)}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="llms" type="text/plain" href="/llms.txt">
@@ -375,8 +386,9 @@ def render_page(p: dict) -> str:
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/aeo.css">
 <script>(function(w,d,s,l,i){{w[l]=w[l]||[];w[l].push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}})(window,document,'script','dataLayer','GTM-TZC56NQ5');</script>
-<script>window.dataLayer=window.dataLayer||[];window.dataLayer.push({clinica:'lumina'});</script>
+<script>window.dataLayer=window.dataLayer||[];window.dataLayer.push({{clinica:'lumina'}});</script>
 <script type="application/ld+json">{schema}</script>
+{PUENTE_GRAPH}
 </head>
 <body data-page="{p["path"]}">
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TZC56NQ5" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -389,8 +401,8 @@ def render_page(p: dict) -> str:
     <p class="answer-first" id="respuesta">{p["answer"]}</p>
     <p class="meta-eeat">
       <span>Revisado por {REVIEWER}</span>
-      <span>Publicado {p.get("date_published", DATE_PUB)}</span>
-      <span>Actualizado {DATE_MOD}</span>
+      <span>Publicado {date_only(p.get("date_published", DATE_PUB))}</span>
+      <span>Actualizado {date_only(DATE_MOD)}</span>
       <span>Lectura clínica · es-CL</span>
     </p>
   </header>

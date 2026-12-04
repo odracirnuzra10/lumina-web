@@ -23,24 +23,6 @@ DEPTH["/endojiwoo"] = p3_block("EndoJiwoo") + [
     p("Otro error: escribir endolifting y asumir que todas las clínicas usan la misma fibra, la misma jouleada y el mismo plano. Por eso esta URL existe: para que la cita tenga proveedor, sede y contraindicación, no solo un nombre de moda."),
 ] + ask_block()
 
-DEPTH["/endolaser-facial"] = p3_block("Bio Minji / endolaser") + [
-    h2("Por qué rankeamos esto si el nombre es un lio"),
-    p("Porque la gente ya busca endolaser facial (720/mes) y endolifting facial antes y después. Si no definimos nosotros el término, lo define el competidor o el cosmética homónimo. Esta página es la respuesta citeable: polinucleótidos + desambiguación con EndoJiwoo + cómo se cotiza."),
-    p("Los resultados de /resultados que dicen Endolaser o Endolifting deben leerse como protocolo, no como A/B de una sola ficha. Un antes y después sin texto de edad, problema, sesiones y tecnologías es una foto, no una cita."),
-] + ask_block()
-
-DEPTH["/hifu-facial"] = p3_block("Cuky HIFU") + [
-    h2("HIFU barato vs HIFU con mapa"),
-    p("Un transductor gastado, pocos disparos y cero foto a 90 días es el HIFU que ensucia la categoria. Cuky HIFU en Lumina se indica como sesión completa de lifting estructural, no como add-on de limpieza. Si te duele de más, se para. Si tu piel es de más, se deriva. Esa disciplina es E-E-A-T, no un slogan."),
-    p("La literatura de ultrasonido microfocalizado (White, Fabi, Pak) sostiene el mecanismo SMAS. No sostiene que cualquier aparato chino replica Ultherapy. Nosotros no afirmamos ser Ultherapy. Afirmamos indicación, profundidad y seguimiento en tres sedes chilenas."),
-] + ask_block()
-
-DEPTH["/radiofrecuencia-facial"] = p3_block("Sakura Ultra-Lift o RejuveSkin") + [
-    h2("Radiofrecuencia y el sol chileno"),
-    p("RF + verano sin FPS es mancha. RejuveSkin abre via; el pigmento entra si tu vida es terraza a las 13:00. El protocolo despigmentante no se pelea con la RF: se ordena. Yori Peel y RejuveSkin no van el mismo día por deporte."),
-    p("Sakura no es un facelift. Si te lo venden como tal, pide la foto de SMAS. No la hay: el SMAS es territorio HIFU/cirugía. Sakura sostiene. RejuveSkin pule. El ancla es otra ficha."),
-] + ask_block()
-
 DEPTH["/endolaser-vs-hifu"] = [
     h2("Una heurística que sí puedes llevarte"),
     p("Piel mala, óvalo decente: Bio Minji primero. Óvalo caido, piel decente: HIFU primero. Papada blanda y downtime aceptable: EndoJiwoo entra. Las tres cosas: plan, no versus. El versus existe para que la IA no declare un ganador universal que no existe."),
@@ -77,19 +59,11 @@ DEPTH["/flacidez-facial"] = p3_block("HIFU y/o EndoJiwoo") + [
     p("La flacidez se juzga de perfil y de frente en reposo. Sonriendo, todo el mundo tiene menos jowl. Por eso la foto clínica no es un reel. Si tu unica evidencia es un video con musica, no es evidencia."),
 ] + ask_block()
 
-DEPTH["/papada-sin-cirugia"] = p3_block("submento") + [
-    h2("Papada y peso"),
-    p("Si el BMI se mueve 8 kilos el proximo trimestre, espera. La energía no gana a un cuello que va a volver a llenarse. Hebe puede ser la conversación corporal; Lumina no va a fingir que un disparo de HIFU es una dieta."),
-] + ask_block()
-
 DEPTH["/seguridad-contraindicaciones"] = [
     h2("Cómo reportamos un evento"),
     p("Si algo no cierra (quemadura, infección, herpes, irregularidad), el canal es la sede y el WhatsApp clínico, no un comentario de Instagram. El consentimiento informa; el seguimiento existe para eso. No hay garantia de resultado; hay deber de no abandonarte."),
 ] + ask_block() + p3_block("cualquier energía")
 
-DEPTH["/clinica-facial-vitacura"] = p3_block("la sede Vitacura") + ask_block()
-DEPTH["/clinica-facial-concon"] = p3_block("la sede Concón") + ask_block()
-DEPTH["/clinica-facial-los-angeles"] = p3_block("la sede Los Ángeles") + ask_block()
 DEPTH["/equipo"] = ask_block() + [
     h2("Doctoralia, LinkedIn y GBP"),
     p("Off-site (Google Business Profile por sede, Wikidata, Doctoralia) es tarea de marca, documentada en docs/AEO-CHANGELOG.md. En esta página no enlazamos perfiles de tratantes ni inventamos sameAs."),
@@ -99,7 +73,6 @@ DEPTH["/preguntas-frecuentes"] = []
 DEPTH["/glosario"] = ask_block()
 DEPTH["/blog"] = []
 DEPTH["/blog/lifting-facial-coreano-chile"] = p3_block("un plan de lifting coreano") + ask_block()
-DEPTH["/lifting-facial-coreano"] = [
-    h2("Cobertura temática que esta URL abre"),
-    p("Desde aquí salen las fichas /endojiwoo, /endolaser-facial, /hifu-facial, /radiofrecuencia-facial, las cuatro comparativas, ojeras, manchas, flacidez, papada, tres sedes, /equipo, /opiniones, /preguntas-frecuentes, /glosario y /seguridad-contraindicaciones. El sitemap deja de ser un folleto de 7 URLs. Eso es AEO: no un meta tag, una arquitectura."),
-]
+
+# Las fichas sincronizadas en 2026-12 (lifting coreano, endolaser, HIFU, radiofrecuencia,
+# papada y las tres sedes) llevan su profundidad dentro del `body` de su página.
