@@ -17,7 +17,11 @@
     { "source": "/cart", "destination": "/planes", "permanent": true },
     { "source": "/checkout", "destination": "/evaluacion", "permanent": true },
     { "source": "/mi-cuenta/:path*", "destination": "/", "permanent": true },
-    { "source": "/my-account/:path*", "destination": "/", "permanent": true }
+    { "source": "/my-account/:path*", "destination": "/", "permanent": true },
+    { "source": "/politica-de-devoluciones", "destination": "/politicas-comerciales", "permanent": true },
+    { "source": "/politica-de-devoluciones/", "destination": "/politicas-comerciales", "permanent": true },
+    { "source": "/politica-de-devolucion", "destination": "/politicas-comerciales", "permanent": true },
+    { "source": "/politica-de-devolucion/", "destination": "/politicas-comerciales", "permanent": true }
   ],
   "headers": [
     {

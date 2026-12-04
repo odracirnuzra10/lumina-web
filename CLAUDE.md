@@ -28,7 +28,7 @@ Español, **imperativo** (`Corrige…`, `Agrega…`, `Quita…`). No mezclar ing
 ## Verify
 
 ```bash
-# Sitemap (main 2026-09-13 = 34). No bajar.
+# Sitemap (2026-12-04 = 35, con /politicas-comerciales). No bajar.
 grep -c '<loc>' sitemap.xml
 
 # JSON-LD parseable (main 2026-09-13 = 68 bloques, 0 fallos)
@@ -68,6 +68,10 @@ Nunca `AggregateRating` suelto ni `Review` oculto. Español de Chile, sin voseo 
 4. Sobrescribir las 23 HTML desde plantilla: `python3 scripts/build_aeo.py --rebuild-html`. **No** lo uses si las fuentes aún no reproducen el HTML publicado (puente Clinera, leftovers).
 
 `STATIC` + `PUENTE` = 34 `<loc>` (core + 23 AEO + 3 `/clinica/*` + `/fundador` sin slash). `DATE_MOD` sale de `--date` o hoy (`schema_dates.format_schema_date`). `sitemap-images.xml` anida varios `image:image` en un `<url>` por `loc`.
+
+## Políticas Comerciales (2026-12-04)
+
+`/politicas-comerciales` (texto literal en `docs/politicas-comerciales.md`), los enlaces del menú y del pie y el aviso junto a cada precio de `planes.html` los pone `scripts/politicas_comerciales.py` (idempotente). **Después de `build_aeo.py --rebuild-html`, o al agregar una página o un precio, vuelve a correrlo**: el generador AEO no conoce esos enlaces. La fecha se cambia en `VIGENCIA`. La casilla obligatoria del pago está en `evaluacion/index.html` (`pagoAceptaPoliticas`).
 
 ## YMYL / schema (resumen)
 
