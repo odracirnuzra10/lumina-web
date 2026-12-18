@@ -2715,9 +2715,9 @@
 </script>
 <!-- /PUENTE-AEO-GRAPH -->
 <script>
-/* Atribución de primer toque de la sesión (UTM, gclid, fbclid, página de entrada).
+/* Atribución de primer toque de la sesión (UTM, gclid, fbclid, ttclid, página de entrada).
    La lee /evaluacion al enviar el lead. Misma clave y forma que /franquicia. */
-window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window.sessionStorage,c=s.getItem(K);if(c)return JSON.parse(c);var q=new URLSearchParams(location.search),d={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid'].forEach(function(p){var v=q.get(p);if(v)d[p]=v});d.landing_page=location.pathname;d.landing_referrer=document.referrer||'';s.setItem(K,JSON.stringify(d));return d}catch(e){return{}}};window.luminaAttr();
+window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window.sessionStorage,c=s.getItem(K);if(c)return JSON.parse(c);var q=new URLSearchParams(location.search),d={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid','ttclid'].forEach(function(p){var v=q.get(p);if(v)d[p]=v});d.landing_page=location.pathname;d.landing_referrer=document.referrer||'';s.setItem(K,JSON.stringify(d));return d}catch(e){return{}}};window.luminaAttr();
 </script>
 </head>
 
@@ -3652,6 +3652,10 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
         const _fbclid = new URLSearchParams(window.location.search).get('fbclid');
         if (_fbclid) _fbc = 'fb.1.' + Date.now() + '.' + _fbclid;
       }
+      function _attr0() { try { return (typeof window.luminaAttr === 'function' ? window.luminaAttr() : {}) || {}; } catch (e) { return {}; } }
+      // TikTok Events API — ttclid (clic del anuncio) y cookie _ttp del pixel
+      const _ttclid = _attr0().ttclid || new URLSearchParams(window.location.search).get('ttclid') || '';
+      const _ttp = _getCookie('_ttp');
       const _userAgent = navigator.userAgent || '';
       const _eventTime = Math.floor(Date.now() / 1000);
 
@@ -3696,6 +3700,9 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
         utm_term: _attr.utm_term || '',
         gclid: _attr.gclid || '',
         attr_fbclid: _attr.fbclid || '',
+        // TikTok Events API attribution
+        ttclid: _ttclid,
+        ttp: _ttp,
         // Filtro de salud
         salud: saludResumen(),
         salud_revisar: salud === 'medicamento',
