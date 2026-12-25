@@ -1,0 +1,3721 @@
+<!DOCTYPE html>
+<html lang="es-CL"><head>
+<base href="/">
+<meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <!-- Google Tag Manager -->
+  
+  <!-- End Google Tag Manager -->
+
+  <!-- Evento WhatsApp 2026 -->
+  <script>
+  (function(){
+    if (typeof window === 'undefined') return;
+    document.addEventListener('click', function(e){
+      var link = e.target && e.target.closest && e.target.closest('a[href*="whatsapp"], a[href*="wa.me"]');
+      if (!link) return;
+      var label = (link.textContent || '').replace(/[^\p{L}\p{N} ]/gu, '').trim();
+      var section = link.closest('section, [data-section], main');
+      var location = (section && (section.id || (section.dataset && section.dataset.section))) || 'home';
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'contacto_web',
+        cta_destination: 'whatsapp',
+        cta_label: label || 'WhatsApp directo',
+        cta_type: 'whatsapp',
+        click_location: location,
+        clinica: 'lumina'
+      });
+      window.dataLayer.push({
+        event: 'contacto_whatsapp_2026',
+        cta_label: label || 'WhatsApp directo',
+        cta_type: 'whatsapp',
+        click_location: location,
+        clinica: 'lumina'
+      });
+    }, true);
+  })();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Evaluación facial P3 en Protocolo Lumina: diagnóstico presencial de 45 minutos para armar tu plan, en Vitacura, Concón y Los Ángeles. Agenda tu hora.">
+  <title>Evaluación facial P3 — Protocolo Lumina</title>
+
+
+
+<meta name="author" content="Protocolo Lumina">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="dns-prefetch" href="https://connect.facebook.net/">
+  <link rel="dns-prefetch" href="https://www.clarity.ms/">
+
+  <link rel="preload" as="image" href="/evaluacion/img/l5.webp" fetchpriority="high">
+
+  <!-- Non-blocking Fonts -->
+
+
+  
+  <style>
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --teal: #2A3A63;
+      --teal-dark: #1B2235;
+      --teal-darker: #2A3A63;
+      --teal-light: #FBEFEB;
+      --cream: #ffffff;
+      --text: #1B2235;
+      --text-sec: #636e72;
+      --wa-green: #25D366;
+      --btn-disabled: #b0b0b0;
+      --radius: 12px;
+    }
+
+    html,
+    body {
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 400;
+      color: var(--text);
+      background: var(--cream);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== LAYOUT ===== */
+    .page {
+      display: flex;
+      height: 100dvh;
+      width: 100%;
+      position: relative;
+    }
+
+    /* LEFT COLUMN */
+    .left-col {
+      width: 50%;
+      background: #2A3A63;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .left-col::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      right: -20%;
+      width: 70%;
+      height: 70%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .logo {
+      text-align: center;
+      margin-bottom: 1.4rem;
+      animation: fadeUp 0.6s ease both;
+    }
+
+    .logo .metodo {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.5rem;
+      color: rgba(255, 255, 255, 0.92);
+      letter-spacing: 2px;
+    }
+
+    .logo .lumina {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      font-size: 2rem;
+      color: #fff;
+      letter-spacing: 12px;
+      margin-top: -2px;
+    }
+
+    /* Carousel */
+    .carousel-wrap {
+      width: 72%;
+      max-width: 360px;
+      animation: fadeUp 0.7s ease 0.1s both;
+    }
+
+    .carousel {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+      background: #22305A;
+    }
+
+    .carousel-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      opacity: 0;
+      transition: opacity 0.7s ease;
+    }
+
+    .carousel-img.active {
+      opacity: 1;
+    }
+
+    .carousel-caption {
+      text-align: center;
+      margin-top: 0.5rem;
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.65);
+      font-weight: 300;
+      letter-spacing: 0.5px;
+    }
+
+    .dots {
+      display: flex;
+      gap: 6px;
+      justify-content: center;
+      margin-top: 0.4rem;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.35);
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .dot.active {
+      width: 22px;
+      border-radius: 4px;
+      background: #fff;
+    }
+
+    /* Price Badge */
+    .price-badge {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(10px);
+      border-radius: var(--radius);
+      padding: 0.8rem 2rem;
+      text-align: center;
+      margin-top: 1.2rem;
+      animation: fadeUp 0.8s ease 0.2s both;
+    }
+
+    .price-badge .label {
+      font-family: 'Bebas Neue', sans-serif;
+      font-weight: 400;
+      font-size: 1.1rem;
+      letter-spacing: 2px;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 0.2rem;
+    }
+
+    .price-badge .prices {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 0.6rem;
+    }
+
+    .price-badge .old {
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.5);
+      text-decoration: line-through;
+      font-weight: 300;
+    }
+
+    .price-badge .new {
+      font-family: 'Bebas Neue', sans-serif;
+      font-weight: 400;
+      font-size: 3rem;
+      color: #fff;
+      line-height: 1;
+    }
+
+    .price-badge .savings {
+      font-size: 0.75rem;
+      color: #7ddfb8;
+      margin-top: 0.15rem;
+      font-weight: 500;
+    }
+
+    .spots-tag {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.8rem;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.85);
+      font-weight: 400;
+      animation: fadeUp 0.9s ease 0.3s both;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      background: #7ddfb8;
+      border-radius: 50%;
+      animation: pulse 2s ease infinite;
+    }
+
+    /* RIGHT COLUMN */
+    .right-col {
+      width: 50%;
+      background: var(--cream);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      /* Center horizontally/vertically */
+      height: 100dvh;
+      overflow: hidden;
+    }
+
+    .right-inner {
+      width: 100%;
+      max-width: 480px;
+      display: flex;
+      flex-direction: column;
+      height: auto;
+      /* Allow centered content to take natural height */
+      max-height: 95vh;
+    }
+
+    .progress-bar {
+      display: flex;
+      gap: 6px;
+      padding: 1.2rem 2rem 0;
+      flex-shrink: 0;
+    }
+
+    .progress-seg {
+      flex: 1;
+      height: 4px;
+      border-radius: 2px;
+      background: #e5e1e9;
+      transition: background 0.4s ease;
+    }
+
+    /* FCP/LCP Speed Optimization: Remove initial animations */
+    .logo, .carousel-wrap, .price-badge, .spots-tag {
+      animation: none !important;
+      opacity: 1 !important;
+    }
+
+    .progress-seg.done {
+      background: var(--teal);
+    }
+
+    .progress-seg.active {
+      background: var(--teal);
+    }
+
+    .steps-viewport {
+      height: 620px;
+      /* Fixed height for absolute steps on desktop */
+      position: relative;
+      overflow: hidden;
+    }
+
+    .step {
+      position: absolute;
+      inset: 0;
+      padding: 1.5rem 2rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      /* Center form fields vertically within the step */
+      opacity: 0;
+      transform: translateX(60px);
+      pointer-events: none;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+      overflow-y: auto;
+    }
+
+    .step.active {
+      opacity: 1;
+      transform: translateX(0);
+      pointer-events: auto;
+    }
+
+    .step.exit-left {
+      opacity: 0;
+      transform: translateX(-60px);
+      pointer-events: none;
+    }
+
+    .step.exit-right {
+      opacity: 0;
+      transform: translateX(60px);
+      pointer-events: none;
+    }
+
+    .viewers {
+      font-size: 0.78rem;
+      color: var(--text-sec);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .viewers-count {
+      transition: opacity 0.4s;
+    }
+
+    .greviews {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      gap: 0.35rem;
+      font-size: 0.74rem;
+      color: var(--text-sec);
+      margin-bottom: 0.5rem;
+    }
+
+    .greviews .stars {
+      color: #FBBC04;
+      font-size: 0.8rem;
+      letter-spacing: 1px;
+      line-height: 1;
+    }
+
+    .step-label {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      letter-spacing: 1.5px;
+      color: var(--teal);
+      margin-bottom: 0.3rem;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    /* Respaldo de Bebas Neue con el mismo ancho (Arial al 58 %): mientras carga la fuente, el
+       título del paso ocupa las mismas líneas y la página no salta al cambiar de fuente (CLS). */
+    @font-face {
+      font-family: 'Bebas Neue Fallback';
+      src: local('Arial'), local('Helvetica'), local('Roboto'), local('Liberation Sans');
+      size-adjust: 58%;
+    }
+
+    .step-title {
+      font-family: 'Bebas Neue', 'Bebas Neue Fallback', sans-serif;
+      font-weight: 400;
+      font-size: clamp(2rem, 4vw, 2.5rem);
+      color: var(--text);
+      line-height: 1;
+      margin-bottom: 0.3rem;
+      text-align: center;
+      letter-spacing: 0.5px;
+    }
+
+    .step-title em {
+      color: var(--teal);
+      font-style: normal;
+    }
+
+    .step-sub {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 1rem;
+      color: var(--text-sec);
+      margin-bottom: 1.1rem;
+      font-weight: 400;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      background: none;
+      border: none;
+      color: var(--text-sec);
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.82rem;
+      cursor: pointer;
+      margin-bottom: 0.6rem;
+      padding: 0;
+      transition: color 0.2s;
+    }
+
+    .back-btn:hover {
+      color: var(--text);
+    }
+
+    .back-btn svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* Sede Cards */
+    .sede-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      width: 100%;
+    }
+
+    .sede-card {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.9rem 1.1rem;
+      border: 1.5px solid #e8e8e8;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: all 0.25s ease;
+      background: #fff;
+      font: inherit;
+      text-align: left;
+      width: 100%;
+      color: inherit;
+    }
+
+    .sede-card:hover {
+      border-color: var(--teal);
+      box-shadow: 0 2px 12px rgba(14, 14, 14, 0.08);
+    }
+
+    .sede-card:focus-visible {
+      outline: 2px solid var(--rose-deep, #A85B4D);
+      outline-offset: 3px;
+    }
+
+    .sede-card.selected {
+      border-color: var(--teal);
+      background: var(--teal-light);
+    }
+
+    .sede-card .emoji {
+      font-size: 1.4rem;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--teal-light);
+      border-radius: 10px;
+      flex-shrink: 0;
+    }
+
+    .sede-card.selected .emoji {
+      background: rgba(233, 191, 178, 0.15);
+    }
+
+    .sede-card .info {
+      flex: 1;
+    }
+
+    .sede-card .info h3 {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .sede-card .info p {
+      font-size: 0.78rem;
+      color: var(--text-sec);
+      font-weight: 300;
+    }
+
+    .sede-card .check-circle {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid #ddd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.25s;
+    }
+
+    .sede-card.selected .check-circle {
+      background: var(--teal);
+      border-color: var(--teal);
+    }
+
+    .sede-card .check-circle svg {
+      width: 12px;
+      height: 12px;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+
+    .sede-card.selected .check-circle svg {
+      opacity: 1;
+    }
+
+    /* Day grid */
+    .day-grid {
+      display: flex;
+      gap: 0.45rem;
+      margin-bottom: 0.9rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .day-btn {
+      flex: 1;
+      min-width: 54px;
+      padding: 0.55rem 0.3rem;
+      border: 1.5px solid #e8e8e8;
+      border-radius: 10px;
+      background: #fff;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.2s;
+      font-family: 'Outfit', sans-serif;
+    }
+
+    .day-btn:hover {
+      border-color: var(--teal);
+    }
+
+    .day-btn.selected {
+      border-color: var(--teal);
+      background: var(--teal);
+      color: #fff;
+    }
+
+    .day-btn .day-name {
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      opacity: 0.7;
+    }
+
+    .day-btn.selected .day-name {
+      opacity: 1;
+    }
+
+    .day-btn .day-num {
+      font-size: 1.2rem;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    /* Los Ángeles no abre los sábados: el día se ve, pero «full de evaluaciones». */
+    .day-btn.is-full,
+    .day-btn.is-full:hover {
+      border-color: #ececec;
+      background: #f5f5f5;
+      color: #8a8a8a;
+      cursor: not-allowed;
+    }
+
+    /* Cupos: etiqueta sobre el borde del botón, sin agrandar el paso. */
+    .day-btn,
+    .slot-btn {
+      position: relative;
+    }
+
+    .cupo-badge {
+      position: absolute;
+      left: 50%;
+      bottom: -0.55rem;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      padding: 0.1rem 0.4rem;
+      border-radius: 999px;
+      background: #b4232c;
+      color: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.56rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+      line-height: 1.3;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Si la etiqueta se saldría de la pantalla, el JS la alinea al borde del botón. */
+    .cupo-badge.al-izq {
+      left: 0;
+      transform: none;
+    }
+
+    .cupo-badge.al-der {
+      left: auto;
+      right: 0;
+      transform: none;
+    }
+
+    /* En celular la etiqueta del día dice «Últimos 2»: el botón mide ~60 px. */
+    @media (max-width: 480px) {
+      .cupo-badge .cb-c {
+        display: none;
+      }
+    }
+
+    .slot-btn .cupo-badge {
+      bottom: auto;
+      top: -0.55rem;
+    }
+
+    .slot-btn.is-full,
+    .slot-btn.is-full:hover {
+      border-color: #ececec;
+      background: #f5f5f5;
+      color: #8a8a8a;
+      cursor: not-allowed;
+    }
+
+    .slot-btn.is-full .cupo-badge {
+      background: #9a9a9a;
+    }
+
+    .day-btn.is-full .day-num {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      line-height: 1;
+      height: 1.44rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .slot-label {
+      font-size: 0.76rem;
+      color: var(--text-sec);
+      font-weight: 500;
+      margin-bottom: 0.4rem;
+    }
+
+    .slot-grid {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .slot-btn {
+      flex: 1;
+      min-width: 90px;
+      padding: 0.6rem 0.5rem;
+      border: 1.5px solid #e8e8e8;
+      border-radius: 10px;
+      background: #fff;
+      cursor: pointer;
+      text-align: center;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+
+    .slot-btn:hover {
+      border-color: var(--teal);
+    }
+
+    .slot-btn.selected {
+      border-color: var(--teal);
+      background: var(--teal);
+      color: #fff;
+    }
+
+    .slot-btn .slot-time {
+      font-size: 0.68rem;
+      font-weight: 300;
+      opacity: 0.7;
+      margin-top: 2px;
+    }
+
+    .slot-btn.selected .slot-time {
+      opacity: 0.9;
+    }
+
+    /* Form */
+    .form-group {
+      margin-bottom: 0.8rem;
+    }
+
+    .form-group label {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+      display: block;
+      letter-spacing: 0;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 0.95rem 1.1rem;
+      border: 1.5px solid #e0e0e0;
+      border-radius: 10px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.4;
+      color: var(--text);
+      background: #fff;
+      outline: none;
+      transition: border-color 0.25s, box-shadow 0.25s;
+    }
+
+    .form-group input:focus {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(14, 14, 14, 0.1);
+    }
+
+    .form-group input.error {
+      border-color: #e74c3c;
+    }
+
+    .field-error {
+      min-height: 1.15em;
+      margin: 0.35rem 0 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #b42318;
+      line-height: 1.35;
+    }
+
+    .field-error.is-hint {
+      color: var(--text-sec);
+      font-weight: 400;
+    }
+
+    /* Phone input con prefijo +56 separado */
+    .phone-group {
+      display: flex;
+      align-items: stretch;
+      width: 100%;
+      border: 1.5px solid #e0e0e0;
+      border-radius: 10px;
+      background: #fff;
+      transition: border-color 0.25s, box-shadow 0.25s;
+      overflow: hidden;
+    }
+
+    .phone-group:focus-within {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(14, 14, 14, 0.1);
+    }
+
+    .phone-group.error {
+      border-color: #e74c3c;
+    }
+
+    .phone-prefix {
+      display: inline-flex;
+      align-items: center;
+      padding: 0 0.85rem;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 17px;
+      font-weight: 600;
+      color: #555;
+      background: #f5f5f5;
+      border-right: 1.5px solid #e0e0e0;
+      user-select: none;
+      -webkit-user-select: none;
+      flex-shrink: 0;
+    }
+
+    .phone-group input {
+      flex: 1;
+      width: 100%;
+      padding: 0.95rem 1.1rem;
+      border: none;
+      border-radius: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.4;
+      color: var(--text);
+      background: transparent;
+      outline: none;
+      min-width: 0;
+    }
+
+    .phone-group input:focus {
+      box-shadow: none;
+    }
+
+    .wa-btn {
+      width: 100%;
+      padding: 1rem;
+      border: none;
+      border-radius: 12px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      /* Texto oscuro: blanco sobre el verde WhatsApp daba 1,98:1 (mínimo AA 4,5:1). Mismo tono que Hebe. */
+      color: #14201F;
+      letter-spacing: 0.2px;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: all 0.3s;
+      margin-top: 0.4rem;
+    }
+
+    .wa-btn.disabled {
+      background: var(--btn-disabled);
+      pointer-events: none;
+    }
+
+    .wa-btn[aria-busy="true"] {
+      opacity: 0.7;
+      cursor: progress;
+    }
+
+    .correo-sugerencia {
+      background: none;
+      border: 0;
+      padding: 0.6rem 0;
+      min-height: 44px;
+      font: inherit;
+      color: #1a1a1a;
+      text-decoration: underline;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .wa-btn.enabled {
+      background: var(--wa-green);
+      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.3);
+    }
+
+    .wa-btn.enabled:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 22px rgba(37, 211, 102, 0.4);
+    }
+
+    .wa-btn svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .form-note {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-sec);
+      margin-top: 0.7rem;
+      font-weight: 500;
+    }
+
+    /* Recap de selección (paso 3) */
+    .recap-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      align-self: flex-start;
+      background: var(--teal-light);
+      color: var(--text);
+      border: 1px solid rgba(27, 34, 53, 0.15);
+      border-radius: 999px;
+      padding: 0.4rem 0.95rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      margin-bottom: 0.9rem;
+    }
+
+    /* Success Overlay */
+    .success-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: #2A3A63;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s;
+    }
+
+    .success-overlay.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .success-check {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      animation: scaleBounce 0.6s ease 0.2s both;
+    }
+
+    .success-check svg {
+      width: 40px;
+      height: 40px;
+      color: #fff;
+    }
+
+    .success-overlay h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-weight: 400;
+      font-size: 3.5rem;
+      color: #fff;
+      letter-spacing: 1px;
+      margin-bottom: 0.5rem;
+      animation: fadeUp 0.5s ease 0.3s both;
+    }
+
+    .success-overlay p {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 0.92rem;
+      text-align: center;
+      max-width: 340px;
+      margin-bottom: 1.5rem;
+      font-weight: 300;
+      animation: fadeUp 0.5s ease 0.4s both;
+    }
+
+    .success-wa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--wa-green);
+      color: #fff;
+      padding: 0.95rem 2rem;
+      border-radius: 12px;
+      border: none;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+      animation: fadeUp 0.5s ease 0.5s both;
+    }
+
+    .success-wa-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 28px rgba(37, 211, 102, 0.45);
+    }
+
+    .success-wa-btn svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .success-note {
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 0.75rem;
+      text-align: center;
+      max-width: 320px;
+      margin-top: 1.2rem;
+      animation: fadeUp 0.5s ease 0.6s both;
+    }
+
+    .steps-viewport {
+      transition: height 0.35s ease;
+    }
+
+    /* Paso de salud: filtra contraindicaciones antes de cobrar la evaluación.
+       Jerarquía a propósito: "No, ninguna" es el botón; las condiciones son filas quietas. */
+    /* Solo escritorio: en móvil todos los pasos parten arriba, igual que el resto. */
+    @media (min-width: 769px) {
+      #stepSalud {
+        justify-content: flex-start;
+        justify-content: safe center;
+      }
+    }
+
+    .salud-q {
+      border: 0;
+      padding: 0;
+      margin: 0.8rem 0 0;
+      min-inline-size: 0;
+    }
+
+    .salud-box[hidden],
+    #saludNext[hidden] {
+      display: none;
+    }
+
+    .salud-legend {
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-sec);
+      margin-bottom: 0.35rem;
+      padding: 0;
+      text-align: left;
+    }
+
+    .salud-lista {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid #ececec;
+    }
+
+    .salud-row {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      width: 100%;
+      padding: 0.7rem 0.1rem;
+      background: none;
+      border: 0;
+      border-bottom: 1px solid #ececec;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.86rem;
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .salud-row::before {
+      content: '';
+      flex: 0 0 16px;
+      height: 16px;
+      border: 1.5px solid #cfcfcf;
+      border-radius: 4px;
+      transition: all 0.15s;
+    }
+
+    .salud-row:hover::before {
+      border-color: var(--teal);
+    }
+
+    .salud-row.selected::before {
+      border-color: var(--teal-darker);
+      background: var(--teal-darker);
+      box-shadow: inset 0 0 0 3px #fff;
+    }
+
+    .salud-ninguna-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 0.8rem;
+    }
+
+    /* Aviso junto al botón: marcar "No, ninguna" sin serlo cuesta la evaluación */
+    .salud-aviso {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.55rem;
+      margin: 1rem 0 0;
+      padding: 0.65rem 0.8rem;
+      border-radius: 10px;
+      background: #FFF7E0;
+      color: #6B4A00;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      text-align: left;
+    }
+
+    .salud-aviso svg {
+      flex: none;
+      width: 18px;
+      height: 18px;
+      margin-top: 1px;
+      color: #B7791F;
+    }
+
+    .salud-aviso strong {
+      font-weight: 600;
+    }
+
+    .salud-ninguna-btn svg {
+      width: 20px;
+      height: 20px;
+      flex: none;
+      transform: translateY(2px);
+    }
+
+    .salud-ninguna-btn.is-quiet {
+      background: transparent;
+      color: var(--text);
+      box-shadow: inset 0 0 0 1.5px #d8d8d8;
+    }
+
+    .salud-box {
+      border-radius: 10px;
+      padding: 0.8rem 0.95rem;
+      margin-top: 1rem;
+      font-size: 0.83rem;
+      line-height: 1.45;
+      text-align: left;
+    }
+
+    .salud-box strong {
+      display: block;
+      font-size: 0.92rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .salud-box--nota {
+      background: var(--teal-light);
+      color: var(--text);
+    }
+
+    .salud-box--stop {
+      background: #FFF4F2;
+      color: #5C1F17;
+    }
+
+    #saludNext {
+      margin-top: 0.8rem;
+    }
+
+    #stepSalud .form-note {
+      margin-top: 0.9rem;
+    }
+
+    /* Botón de la pantalla dedicada de costo */
+    .confirm-btn {
+      display: block;
+      width: 100%;
+      background: #A3202F;
+      color: #fff;
+      padding: 1rem 2rem;
+      border-radius: var(--radius);
+      border: none;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      margin-top: 1.2rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .confirm-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 22px rgba(0, 0, 0, 0.18);
+    }
+
+    /* En su pantalla propia el aviso manda: más aire y texto más grande */
+    .price-notice--solo {
+      padding: 1.4rem 1.2rem;
+      margin-bottom: 0;
+    }
+
+    .price-notice--solo .price-notice-head {
+      font-size: 1.15rem;
+      line-height: 1.35;
+    }
+
+    .price-notice--solo .price-notice-sub {
+      font-size: 0.9rem;
+      margin-top: 0.6rem;
+    }
+
+    /* El descuento: convierte el pago en anticipo, no en costo extra */
+    .descuento {
+      display: block;
+      margin-top: 0.7rem;
+      padding-top: 0.6rem;
+      border-top: 1px dashed #1B2235;
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: #1B2235;
+      line-height: 1.4;
+    }
+
+    .no-refund-note {
+      display: block;
+      margin-top: 0.55rem;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-sec);
+      line-height: 1.45;
+    }
+
+    /* Aviso de costo antes del formulario: filtra a quien no viene dispuesto a pagar */
+    .price-notice {
+      border: 1px solid #1B2235;
+      background: var(--teal-light);
+      border-radius: 10px;
+      padding: 0.7rem 0.9rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .price-notice-head {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #1B2235;
+      line-height: 1.3;
+      letter-spacing: 0.3px;
+    }
+
+    .price-notice-head strong {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .price-notice-sub {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.78rem;
+      color: var(--text-sec);
+      line-height: 1.4;
+      margin-top: 0.25rem;
+    }
+
+    /* Pantalla de confirmación de costo + pago */
+    .pay-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1001;
+      background: #2A3A63;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.5rem;
+      overflow-y: auto;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s;
+    }
+
+    .pay-overlay.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Carga la frase completa del estado, no tres palabras: tamaño y tracking bajan y
+       lleva max-width para que caiga en dos líneas en vez de estirarse a todo el ancho. */
+    .pay-overlay h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-weight: 400;
+      font-size: 2.1rem;
+      color: #fff;
+      letter-spacing: 0.5px;
+      line-height: 1.08;
+      max-width: 460px;
+      text-align: center;
+      margin-bottom: 0.6rem;
+      animation: fadeUp 0.5s ease 0.25s both;
+    }
+
+    /* Grid con áreas nombradas: en móvil el CTA va justo después del precio (antes de
+       la foto) para que no quede bajo el pliegue. En escritorio la imagen manda a la
+       izquierda y el botón sigue en la columna de texto. */
+    .pay-fila {
+      display: grid;
+      grid-template-columns: minmax(0, 460px);
+      grid-template-areas:
+        "title"
+        "price"
+        "cta"
+        "nota"
+        "img";
+      justify-items: center;
+      animation: fadeUp 0.5s ease 0.5s both;
+    }
+
+    .pay-fila>h2 {
+      grid-area: title;
+    }
+
+    .pay-fila>.pay-muestra {
+      grid-area: img;
+    }
+
+    .pay-fila>.pay-btn {
+      grid-area: cta;
+    }
+
+    .pay-muestra {
+      margin: 0 0 1.4rem;
+      width: 340px;
+      max-width: 76vw;
+    }
+
+    .pay-muestra img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .pay-muestra figcaption {
+      margin-top: 0.5rem;
+      font-size: 0.7rem;
+      line-height: 1.35;
+      letter-spacing: 0.4px;
+      color: rgba(255, 255, 255, 0.55);
+      text-align: center;
+    }
+
+    /* El logo va DESPUÉS del texto y decorativo: la frase ya nombra a MercadoPago, así
+       que repetirlo en el alt se lo leería dos veces a quien usa lector de pantalla. */
+    .pay-btn-logo {
+      height: 1.15em;
+      width: auto;
+      flex: none;
+    }
+
+    .pay-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.2rem;
+      width: 100%;
+      max-width: 420px;
+      min-height: 76px;
+      background: #FFF6EC;
+      color: #2A3A63;
+      padding: 1.15rem 1.4rem 1.05rem;
+      border-radius: 16px;
+      border: 2px solid #E9BFB2;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      box-shadow: 0 8px 28px rgba(255, 246, 236, 0.28), 0 0 0 0 rgba(233, 191, 178, 0.45);
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+      animation: fadeUp 0.5s ease 0.5s both, payGlow 2.1s ease-in-out 0.9s infinite;
+    }
+
+    .pay-btn-main {
+      font-size: 1.45rem;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      line-height: 1.05;
+    }
+
+    .pay-btn-sub {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.84rem;
+      font-weight: 600;
+      letter-spacing: 0.15px;
+      color: #7A4038;
+    }
+
+    .pay-btn:hover,
+    .pay-btn:focus-visible {
+      transform: translateY(-2px) scale(1.02);
+      border-color: #A85B4D;
+      box-shadow: 0 14px 40px rgba(255, 246, 236, 0.42);
+    }
+
+    .pay-btn:focus-visible {
+      outline: 3px solid #E9BFB2;
+      outline-offset: 3px;
+    }
+
+    .pay-note {
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 0.75rem;
+      text-align: center;
+      max-width: 340px;
+      margin-top: 1.2rem;
+      line-height: 1.5;
+      animation: fadeUp 0.5s ease 0.6s both;
+    }
+
+    /* Salida alternativa, deliberadamente discreta: el pago es la ruta principal */
+    .pay-wa-link {
+      display: inline-block;
+      margin-top: 2.8rem;
+      color: rgba(255, 255, 255, 0.32);
+      font-size: 0.65rem;
+      font-weight: 300;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding-bottom: 1px;
+      cursor: pointer;
+      transition: color 0.2s, border-color 0.2s;
+      animation: fadeUp 0.5s ease 0.8s both;
+    }
+
+    .pay-wa-link:hover {
+      color: rgba(255, 255, 255, 0.7);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    /* Escritorio: dos columnas. La imagen manda el alto y el bloque de texto queda
+       centrado a su derecha — las filas 1fr de arriba y abajo hacen ese centrado sin
+       tener que envolver el texto en otro div. */
+    @media (min-width: 769px) {
+      .pay-fila {
+        width: max-content;
+        max-width: 100%;
+        grid-template-columns: max-content minmax(240px, 360px);
+        grid-template-rows: auto auto auto auto auto;
+        grid-template-areas:
+          "img title"
+          "img price"
+          "img cta"
+          "img nota"
+          "img .";
+        column-gap: 0.85rem;
+        justify-content: center;
+        justify-items: start;
+        align-items: center;
+      }
+
+      .pay-overlay h2 {
+        max-width: 360px;
+      }
+
+      .pay-fila>.pay-muestra {
+        margin-bottom: 0;
+      }
+
+      .pay-fila>h2 {
+        text-align: left;
+        margin-bottom: 0.8rem;
+      }
+
+      .pay-fila>.pay-btn {
+        margin-bottom: 0.4rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .pay-overlay {
+        justify-content: flex-start;
+        padding: 1.4rem 1rem 1.6rem;
+      }
+
+      .pay-fila {
+        width: 100%;
+      }
+
+      .pay-fila>.pay-btn {
+        position: sticky;
+        bottom: max(0.75rem, env(safe-area-inset-bottom));
+        z-index: 3;
+        max-width: none;
+      }
+
+      .pay-muestra {
+        width: min(260px, 68vw);
+        margin-bottom: 0.8rem;
+      }
+    }
+
+    /* ===== MOBILE ===== */
+    @media (max-width: 768px) {
+
+      html,
+      body {
+        overflow-x: hidden;
+        overflow-y: auto;
+        height: auto;
+        width: 100%;
+        max-width: 100vw;
+        position: relative;
+      }
+
+      .page {
+        flex-direction: column;
+        min-height: 100dvh;
+      }
+
+      .left-col {
+        display: none;
+      }
+
+      .right-col {
+        width: 100%;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        /* Reset desktop centering */
+        flex: 1;
+        /* Ensure it fills available height */
+      }
+
+      .step {
+        position: relative;
+        inset: auto;
+        transform: none !important;
+        opacity: 1 !important;
+        padding: 0.8rem 1rem 1.2rem;
+        /* Reducido top padding de 1.2rem a 0.8rem */
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 0.7rem;
+        /* Reducido de 1.2rem */
+        flex: 1;
+      }
+
+      .step:not(.active) {
+        display: none;
+      }
+
+      .step>* {
+        margin: 0 !important;
+        /* Reseteamos todos los márgenes para usar solo el gap */
+      }
+
+      .steps-viewport {
+        overflow: hidden;
+        position: relative;
+        width: 100%;
+        max-width: 100%;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .mobile-header-wrapper {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        width: 100%;
+        background: #2A3A63;
+      }
+
+      .mobile-hero {
+        display: flex !important;
+        flex-direction: row;
+        padding: 0.8rem 1.2rem;
+        /* Reducido de 1.2rem vertical */
+        gap: 1.2rem;
+        align-items: center;
+        width: 100%;
+        box-sizing: border-box;
+      }
+
+      .right-inner {
+        width: 100%;
+        flex: 1;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .progress-bar {
+        padding: 0.5rem 1.5rem;
+        /* Reducido de 1rem a 0.5rem vertical */
+        background: #fff;
+      }
+
+      .mobile-hero .mobile-carousel {
+        width: 155px;
+        /* Más ancho para el aspecto horizontal */
+        aspect-ratio: 4 / 3;
+        border-radius: 8px;
+        overflow: hidden;
+        position: relative;
+        flex-shrink: 0;
+        background: #22305A;
+      }
+
+      .mobile-hero .mobile-carousel img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        /* Llena la caja: evita bordes negros durante el crossfade */
+        opacity: 0;
+        transition: opacity 0.7s;
+      }
+
+      .mobile-hero .mobile-carousel img.active {
+        opacity: 1;
+      }
+
+      .mobile-hero .mobile-info {
+        color: #fff;
+        text-align: left;
+        flex: 1;
+      }
+
+      .mobile-hero .mobile-info .m-logo {
+        font-family: 'Cormorant Garamond', serif;
+        font-style: italic;
+        font-size: 0.72rem;
+        opacity: 0.8;
+        margin-bottom: -1px;
+      }
+
+      .mobile-hero .mobile-info .m-lumina {
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 600;
+        font-size: 2.2rem;
+        letter-spacing: 1px;
+        margin-bottom: 2px;
+        line-height: 1;
+      }
+
+      .mobile-hero .mobile-info .m-price-old {
+        font-size: 0.75rem;
+        text-decoration: line-through;
+        opacity: 0.6;
+      }
+
+      .mobile-hero .mobile-info .m-price-new {
+        font-family: 'Bebas Neue', sans-serif;
+        font-weight: 400;
+        font-size: 2.8rem;
+        line-height: 0.9;
+        margin-top: 5px;
+      }
+
+      .mobile-hero .mobile-info .m-savings {
+        font-size: 0.65rem;
+        color: #7ddfb8;
+        font-weight: 500;
+      }
+
+      .mobile-hero .mobile-info .m-spots {
+        font-size: 0.7rem;
+        opacity: 0.8;
+        margin-top: 5px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 0.3rem;
+      }
+
+      .mobile-hero .mobile-info .m-spots .pulse-dot {
+        width: 6px;
+        height: 6px;
+      }
+
+      .step-title {
+        font-size: 1.7rem;
+        margin-bottom: 0.4rem;
+        margin-top: 0.2rem;
+      }
+
+      .step-sub {
+        font-size: 1.05rem;
+        line-height: 1.5;
+      }
+
+      /* Área táctil de 44px para "Volver" sin ocupar alto extra en el layout */
+      .back-btn {
+        position: relative;
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+      }
+
+      .back-btn::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: -0.5rem;
+        transform: translateY(-50%);
+        width: calc(100% + 1rem);
+        min-width: 88px;
+        height: 44px;
+      }
+
+      .sede-cards {
+        gap: 1rem;
+      }
+
+      .sede-card {
+        padding: 1.2rem 1rem;
+      }
+
+      .sede-card .emoji {
+        width: 36px;
+        height: 36px;
+        font-size: 1.2rem;
+        border-radius: 8px;
+      }
+
+      .day-grid {
+        gap: 0.8rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .slot-grid {
+        gap: 0.8rem;
+      }
+
+      .wa-btn {
+        margin-top: 0 !important;
+      }
+
+      .day-btn .day-num {
+        font-size: 1.2rem;
+      }
+
+      /* Header compacto en pasos 2-3: libera pantalla para el formulario */
+      .mobile-header-wrapper.compact .mobile-carousel {
+        display: none;
+      }
+
+      .mobile-header-wrapper.compact .mobile-hero {
+        padding: 0.45rem 0.8rem;
+      }
+
+      .mobile-header-wrapper.compact .mobile-info {
+        display: flex;
+        align-items: center;
+        gap: 0.7rem;
+      }
+
+      .mobile-header-wrapper.compact .mobile-info > img {
+        max-height: 30px !important;
+        margin-bottom: 0 !important;
+      }
+
+      .mobile-header-wrapper.compact .mobile-info .m-price-new {
+        display: none;
+      }
+
+      .recap-chip {
+        align-self: center;
+      }
+    }
+
+    @media (min-width: 769px) {
+
+      .mobile-hero,
+      .mobile-ticker-wrap {
+        display: none !important;
+      }
+    }
+
+    /* Animations */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(1.4);
+      }
+    }
+
+    @keyframes shake {
+
+      0%,
+      100% {
+        transform: translateX(0);
+      }
+
+      20% {
+        transform: translateX(-6px);
+      }
+
+      40% {
+        transform: translateX(6px);
+      }
+
+      60% {
+        transform: translateX(-4px);
+      }
+
+      80% {
+        transform: translateX(4px);
+      }
+    }
+
+    @keyframes scaleBounce {
+      0% {
+        transform: scale(0);
+      }
+
+      60% {
+        transform: scale(1.15);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    @keyframes payGlow {
+      0%,
+      100% {
+        box-shadow: 0 8px 28px rgba(255, 246, 236, 0.28), 0 0 0 0 rgba(233, 191, 178, 0.5);
+      }
+
+      50% {
+        box-shadow: 0 14px 40px rgba(255, 246, 236, 0.42), 0 0 0 12px rgba(233, 191, 178, 0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pay-btn {
+        animation: fadeUp 0.5s ease 0.5s both;
+      }
+    }
+
+    /* === Marquesina de tratamientos (Lumina) === */
+    .ticker-wrap {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      margin-top: 1.2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 0.42rem 0;
+    }
+
+    .ticker-badge {
+      flex-shrink: 0;
+      padding: 0.18rem 0.85rem 0.18rem 0.9rem;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.58rem;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: #E9BFB2;
+      border-right: 1px solid rgba(255, 255, 255, 0.15);
+      white-space: nowrap;
+      line-height: 1.3;
+    }
+
+    .ticker-scroll-area {
+      flex: 1;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .ticker-scroll-area::before,
+    .ticker-scroll-area::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 30px;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .ticker-scroll-area::before {
+      left: 0;
+      background: linear-gradient(to right, #2A3A63, transparent);
+    }
+
+    .ticker-scroll-area::after {
+      right: 0;
+      background: linear-gradient(to left, #2A3A63, transparent);
+    }
+
+    .ticker-track {
+      display: flex;
+      gap: 0;
+      white-space: nowrap;
+      animation: ticker-scroll 22s linear infinite;
+      width: max-content;
+    }
+
+    .ticker-track:hover {
+      animation-play-state: paused;
+    }
+
+    .ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0 1.8rem;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.75);
+      white-space: nowrap;
+    }
+
+    .ticker-item .t-sub {
+      font-size: 0.6rem;
+      opacity: 0.55;
+      margin-left: 0.2rem;
+    }
+
+    .ticker-item .t-sep {
+      opacity: 0.25;
+      font-size: 0.6rem;
+    }
+
+    /* Mobile ticker */
+    .mobile-ticker-wrap {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      background: #22305A;
+      padding: 0.28rem 0;
+    }
+
+    .mobile-ticker-wrap .ticker-badge {
+      padding: 0.1rem 0.7rem 0.1rem 0.75rem;
+      font-size: 0.53rem;
+      letter-spacing: 1.2px;
+      border-right-color: rgba(255, 255, 255, 0.12);
+    }
+
+    .mobile-ticker-wrap .ticker-scroll-area::before {
+      background: linear-gradient(to right, #22305A, transparent);
+    }
+
+    .mobile-ticker-wrap .ticker-scroll-area::after {
+      background: linear-gradient(to left, #22305A, transparent);
+      width: 20px;
+    }
+
+    .mobile-ticker-wrap .ticker-track {
+      animation-duration: 20s;
+    }
+
+    .mobile-ticker-wrap .ticker-item {
+      font-size: 0.68rem;
+      padding: 0 1.2rem;
+    }
+
+    @keyframes ticker-scroll {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+    /* Móvil: un solo scroll, el de la página. La columna medía 100dvh con overflow oculto y
+       cada paso tenía scroll propio: el gesto sobre el formulario movía el paso y no la
+       página, y el botón de enviar podía quedar bajo el borde. */
+    @media (max-width: 768px) {
+      .page {
+        height: auto;
+        overflow: visible;
+        overflow-x: clip;
+      }
+
+      .right-col {
+        height: auto;
+        overflow: visible;
+      }
+
+      .right-inner {
+        max-height: none;
+        overflow: visible;
+      }
+
+      .step {
+        overflow: visible;
+      }
+    }
+    .step:focus {
+      outline: none;
+    }
+    /* Pantalla de pago v2: estado, reserva, pasos y un botón. Va al final para ganarle
+       a las reglas anteriores del overlay sin reescribirlas. */
+    .pay-fila {
+      grid-template-areas:
+        "estado"
+        "title"
+        "reserva"
+        "pasos"
+        "cta"
+        "seg";
+    }
+
+    .pay-fila>.pay-estado { grid-area: estado; }
+    .pay-fila>.pay-reserva { grid-area: reserva; }
+    .pay-fila>.pay-pasos { grid-area: pasos; }
+    .pay-fila>.pay-btn { grid-area: cta; }
+    .pay-fila>.pay-note { grid-area: seg; }
+
+    .pay-estado {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 0.9rem;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(255, 196, 87, 0.16);
+      border: 1px solid rgba(255, 196, 87, 0.55);
+      color: #ffd27a;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      animation: fadeUp 0.5s ease 0.2s both;
+    }
+
+    .pay-estado-punto {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #ffc457;
+      animation: payParpadeo 1.6s ease-in-out infinite;
+    }
+
+    @keyframes payParpadeo {
+      50% { opacity: 0.25; }
+    }
+
+    .pay-overlay h2 {
+      font-size: 2.3rem;
+      max-width: 340px;
+      margin-bottom: 0.9rem;
+    }
+
+    .pay-reserva {
+      margin-bottom: 1.1rem;
+      padding: 0.6rem 0.95rem;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #fff;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1.35;
+      text-align: center;
+      animation: fadeUp 0.5s ease 0.3s both;
+    }
+
+    .pay-reserva[hidden] {
+      display: none;
+    }
+
+    /* Tres pasos: el primero hecho, el segundo encendido. Se lee de un vistazo que falta uno. */
+    .pay-pasos {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 0.4rem;
+      width: 100%;
+      max-width: 360px;
+      margin: 0 0 1.3rem;
+      padding: 0;
+      counter-reset: paso;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      animation: fadeUp 0.5s ease 0.4s both;
+    }
+
+    .pay-pasos li {
+      counter-increment: paso;
+      flex: 1 1 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.35rem;
+      position: relative;
+      color: rgba(255, 255, 255, 0.5);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    .pay-pasos li::before {
+      content: counter(paso);
+      display: grid;
+      place-items: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+      font-size: 0.75rem;
+      font-weight: 700;
+      position: relative;
+      z-index: 1;
+      background: #2A3A63;
+    }
+
+    .pay-pasos li+li::after {
+      content: '';
+      position: absolute;
+      top: 13px;
+      right: calc(50% + 17px);
+      width: calc(100% - 34px + 0.4rem);
+      height: 1.5px;
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .pay-pasos li.hecho {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .pay-pasos li.hecho::before {
+      content: '✓';
+      border-color: #E9BFB2;
+      background: #E9BFB2;
+      color: #2A3A63;
+    }
+
+    .pay-pasos li.actual {
+      color: #fff;
+    }
+
+    .pay-pasos li.actual::before {
+      border-color: #fff;
+      background: #fff;
+      color: #2A3A63;
+      box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.2);
+    }
+
+    .pay-pasos li.actual::after {
+      background: #E9BFB2;
+    }
+
+    .pay-btn {
+      max-width: 420px;
+    }
+
+    .pay-note {
+      margin-top: 0.85rem;
+    }
+
+    .pay-wa-link {
+      margin-top: 1.8rem;
+    }
+
+    @media (min-width: 769px) {
+      .pay-fila {
+        grid-template-rows: 1fr auto auto auto auto auto auto 1fr;
+        grid-template-areas:
+          "img ."
+          "img estado"
+          "img title"
+          "img reserva"
+          "img pasos"
+          "img cta"
+          "img seg"
+          "img .";
+      }
+
+      .pay-fila>.pay-pasos {
+        justify-content: flex-start;
+      }
+
+      .pay-fila>.pay-note {
+        text-align: left;
+      }
+      .pay-overlay h2 {
+        max-width: 460px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .pay-overlay {
+        justify-content: center;
+        padding: 1.2rem 1.1rem 1.4rem;
+      }
+
+      .pay-fila>.pay-muestra {
+        display: none;
+      }
+
+      .pay-fila>.pay-btn {
+        position: static;
+      }
+
+      .pay-overlay h2 {
+        font-size: 2.1rem;
+      }
+    }
+
+    /* Celulares chicos (320 px de ancho o hasta ~700 px de alto): cada paso cabe sin scroll.
+       Solo se compactan espacios y alturas; los campos siguen en 16 px para que iOS no haga zoom. */
+    @media (max-width: 359px), (max-width: 480px) and (max-height: 700px) {
+      body .mobile-ticker-wrap { display: none !important; }
+      body .mobile-header-wrapper:not(.compact) .mobile-hero { padding-top: 0.45rem; padding-bottom: 0.45rem; }
+      body .mobile-header-wrapper:not(.compact) .mobile-hero .mobile-carousel { width: 96px; height: 96px; }
+      body .progress-bar { padding-top: 0.5rem; }
+      body .step { padding-top: 0.55rem; padding-bottom: 0.55rem; }
+      body .back-btn { margin-bottom: 0.35rem; }
+      body .step-label { margin-bottom: 0.15rem; }
+      body .step-sub { margin-bottom: 0.5rem; }
+      body .viewers, body .greviews { margin-bottom: 0.25rem; }
+      body .sede-card { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+      body .sede-cards { gap: 0.45rem; }
+      body .recap-chip { margin-top: 0.15rem; margin-bottom: 0.45rem; }
+      body .price-notice { padding: 0.7rem 0.8rem; margin-bottom: 0.6rem; }
+      body .price-notice-head { font-size: 1.05rem; margin-bottom: 0.3rem; }
+      body .price-notice-sub { font-size: 0.8rem; line-height: 1.35; }
+      body .descuento { margin-top: 0.4rem; padding-top: 0.4rem; }
+      body .no-refund-note { margin-top: 0.3rem; }
+      body .confirm-btn, body .wa-btn { padding-top: 0.75rem; padding-bottom: 0.75rem; min-height: 0; }
+      body .form-group { margin-bottom: 0.45rem; }
+      body .form-group label { margin-bottom: 0.15rem; }
+      body .form-group input, body .phone-prefix { padding-top: 0.55rem; padding-bottom: 0.55rem; font-size: 16px; }
+      body .form-note { margin-top: 0.35rem; }
+      body .price-notice--solo { padding: 0.75rem 0.85rem; }
+      body .price-notice--solo .price-notice-head { font-size: 1.02rem; line-height: 1.3; }
+      body .price-notice--solo .price-notice-sub { font-size: 0.8rem; margin-top: 0.35rem; line-height: 1.35; }
+      body .confirm-btn { margin-top: 0.7rem; }
+      body .field-error:empty { min-height: 0; margin: 0; }
+      body .step.active { row-gap: 0.4rem; }
+      body #step3 .step-sub { font-size: 0.85rem; line-height: 1.35; margin-bottom: 0.3rem; }
+      body #step3 .form-note { font-size: 0.68rem; line-height: 1.3; margin-top: 0.2rem; }
+      body #step3 { padding-bottom: 0.3rem; }
+      body .form-group input, body .phone-prefix { padding-top: 0.45rem; padding-bottom: 0.45rem; min-height: 40px; }
+    }
+
+    @media (max-width: 359px) {
+      body #step3 .form-group { margin-bottom: 0.2rem; }
+      body #step3 .wa-btn { padding-top: 0.6rem; padding-bottom: 0.6rem; }
+    }
+    /* Casilla de Políticas Comerciales antes del botón de pago (2026-12-04) */
+    .pay-fila>.pay-acepta { grid-area: acepta; }
+    .pay-fila {
+      grid-template-areas: "estado" "title" "reserva" "pasos" "acepta" "cta" "seg";
+    }
+    .pay-acepta { max-width: 360px; margin: 0 auto 0.9rem; text-align: left; }
+    .pay-acepta-label { display: flex; gap: 0.6rem; align-items: flex-start; cursor: pointer;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.85rem; line-height: 1.4; color: rgba(255, 255, 255, 0.92); }
+    .pay-acepta-label input { flex: 0 0 auto; width: 22px; height: 22px; margin: 0; accent-color: #A3202F; cursor: pointer; }
+    .pay-acepta-label a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+    .pay-acepta-error { margin: 0.45rem 0 0 2rem; font-size: 0.8rem; font-weight: 600; color: #ffb4a8; }
+    .pay-btn.pay-btn--bloqueado { opacity: 0.5; filter: grayscale(0.4); }
+    @media (min-width: 769px) {
+      .pay-fila {
+        grid-template-rows: 1fr auto auto auto auto auto auto auto 1fr;
+        grid-template-areas: "img ." "img estado" "img title" "img reserva" "img pasos" "img acepta" "img cta" "img seg" "img .";
+      }
+      .pay-acepta { margin-left: 0; }
+    }
+  </style>
+
+<!-- PUENTE-AEO-GRAPH -->
+
+<!-- /PUENTE-AEO-GRAPH -->
+<script>
+/* Atribución de primer toque de la sesión (UTM, gclid, fbclid, ttclid, página de entrada).
+   La lee /evaluacion al enviar el lead. Misma clave y forma que /franquicia. */
+window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window.sessionStorage,c=s.getItem(K);if(c)return JSON.parse(c);var q=new URLSearchParams(location.search),d={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid','ttclid'].forEach(function(p){var v=q.get(p);if(v)d[p]=v});d.landing_page=location.pathname;d.landing_referrer=document.referrer||'';s.setItem(K,JSON.stringify(d));return d}catch(e){return{}}};window.luminaAttr();
+</script>
+</head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  
+  <!-- End Google Tag Manager (noscript) -->
+  <div class="page">
+    <!-- LEFT COLUMN (Desktop) -->
+    <div class="left-col">
+      <div class="logo">
+        <img src="/evaluacion/img/logo.webp" alt="Lumina" width="2048" height="1014" decoding="async" style="max-height: 85px; width: auto; display: block; margin: 0 auto 0.5rem;">
+      </div>
+      <div class="carousel-wrap">
+        <div class="carousel" id="carouselDesktop">
+          <img class="carousel-img active" src="/evaluacion/img/l5.webp" alt="Antes y Después — Caso 5" width="1436" height="1096" fetchpriority="high" decoding="async">
+          <img class="carousel-img" src="/evaluacion/img/l1.webp" alt="Caso 1" width="920" height="700" loading="lazy" decoding="async">
+          <img class="carousel-img" src="/evaluacion/img/l2.webp" alt="Caso 2" width="920" height="700" loading="lazy" decoding="async">
+          <img class="carousel-img" src="/evaluacion/img/l3.webp" alt="Caso 3" width="920" height="700" loading="lazy" decoding="async">
+          <img class="carousel-img" src="/evaluacion/img/l4.webp" alt="Caso 4" width="920" height="700" loading="lazy" decoding="async">
+        </div>
+        <div class="carousel-caption" id="carouselCaption">Caso exitoso N°312</div>
+        <div class="dots" id="dotsDesktop">
+          <div class="dot active" data-i="0"></div>
+          <div class="dot" data-i="1"></div>
+          <div class="dot" data-i="2"></div>
+          <div class="dot" data-i="3"></div>
+          <div class="dot" data-i="4"></div>
+        </div>
+      </div>
+      <div class="price-badge">
+        <h1 class="label" style="font-size: 1.15rem; line-height: 1.3; text-transform: none; font-weight: 600;">Evaluación facial P3 — Protocolo Lumina</h1>
+        <p class="label" style="font-size: 0.95rem; line-height: 1.3; text-transform: none; font-weight: 500; opacity:.85">la mejor tecnología coreana del país</p>
+      </div>
+      <div class="spots-tag">
+        <div class="pulse-dot"></div>
+        3 cupos disponibles esta semana
+      </div>
+
+      <!-- Marquesina tratamientos (desktop) -->
+      <div class="ticker-wrap">
+        <div class="ticker-badge">Los más<br>solicitados</div>
+        <div class="ticker-scroll-area">
+          <div class="ticker-track">
+            <span class="ticker-item"><span class="t-name">Armonía de Busan</span><span class="t-sub">26
+                ses.</span></span><span class="ticker-item t-sep">◆</span>
+            <span class="ticker-item"><span class="t-name">Glow de Seoul</span><span class="t-sub">12 ses.</span></span><span class="ticker-item t-sep">◆</span>
+            
+            <!-- duplicado para loop infinito -->
+            <span class="ticker-item"><span class="t-name">Armonía de Busan</span><span class="t-sub">26
+                ses.</span></span><span class="ticker-item t-sep">◆</span>
+            <span class="ticker-item"><span class="t-name">Glow de Seoul</span><span class="t-sub">12 ses.</span></span><span class="ticker-item t-sep">◆</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="right-col">
+      <div class="mobile-header-wrapper">
+        <div class="mobile-hero">
+          <div class="mobile-carousel" id="carouselMobile">
+            <img src="/evaluacion/img/l5.webp" alt="Antes y Después — Caso 5" class="active" width="1436" height="1096" fetchpriority="high" decoding="async">
+            <img src="/evaluacion/img/l1.webp" alt="Caso 1" width="920" height="700" loading="lazy" decoding="async">
+            <img src="/evaluacion/img/l2.webp" alt="Caso 2" width="920" height="700" loading="lazy" decoding="async">
+            <img src="/evaluacion/img/l3.webp" alt="Caso 3" width="920" height="700" loading="lazy" decoding="async">
+            <img src="/evaluacion/img/l4.webp" alt="Caso 4" width="920" height="700" loading="lazy" decoding="async">
+          </div>
+          <div class="mobile-info">
+            <img src="/evaluacion/img/logo.webp" alt="Lumina" width="2048" height="1014" decoding="async" style="max-height: 48px; width: auto; display: block; margin-bottom: 6px;">
+            <div class="m-price-new" style="font-size: 0.9rem; font-family: &#39;Outfit&#39;, sans-serif; text-transform: none; line-height: 1.2; margin-top: 4px; font-weight: 600;">
+              la mejor tecnología<br>coreana del país</div>
+          </div>
+        </div>
+        <!-- Marquesina tratamientos (mobile) -->
+        <div class="mobile-ticker-wrap">
+          <div class="ticker-badge">Los más<br>solicitados</div>
+          <div class="ticker-scroll-area">
+            <div class="ticker-track">
+              <span class="ticker-item"><span class="t-name">Armonía de Busan</span><span class="t-sub">26
+                  ses.</span></span><span class="ticker-item t-sep">◆</span>
+              <span class="ticker-item"><span class="t-name">Glow de Seoul</span><span class="t-sub">12 ses.</span></span><span class="ticker-item t-sep">◆</span>
+              
+              <!-- duplicado para loop infinito -->
+              <span class="ticker-item"><span class="t-name">Armonía de Busan</span><span class="t-sub">26
+                  ses.</span></span><span class="ticker-item t-sep">◆</span>
+              <span class="ticker-item"><span class="t-name">Glow de Seoul</span><span class="t-sub">12 ses.</span></span><span class="ticker-item t-sep">◆</span>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="right-inner">
+        <div class="progress-bar">
+          <div class="progress-seg active" id="seg1"></div>
+          <div class="progress-seg" id="seg2"></div>
+          <div class="progress-seg" id="seg3"></div>
+        </div>
+        <div class="steps-viewport">
+
+
+          <!-- STEP 1 -->
+          <div class="step active" id="step1">
+            <div class="viewers" style="width: 100%; justify-content: center;">
+              <span>✨</span> +5.000 personas atendidas en nuestras 3 sedes
+            </div>
+            <div class="greviews">
+              <svg viewBox="0 0 48 48" width="13" height="13" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+              <span class="stars">★★★★★</span>
+              <span>reseñas de pacientes reales</span>
+            </div>
+            <div class="step-label" style="text-align: center; width: 100%;">PASO 1 DE 3</div>
+            <h2 class="step-title" style="text-align: center; width: 100%;">¿DÓNDE TE GUSTARÍA <em>EVALUARTE</em>?</h2>
+            <p class="step-sub" style="text-align: center; width: 100%;">Elige la sede más cercana a ti.</p>
+            <div class="sede-cards">
+              <div class="sede-card" role="button" tabindex="0" aria-pressed="false" data-sede="Concón — Las Pelargonias 842" onclick="selectSede(this)" onkeydown="sedeKeyDown(event, this)">
+                <div class="emoji" aria-hidden="true">🌊</div>
+                <div class="info">
+                  <h3>Concón</h3>
+                  <p>Las Pelargonias 842</p>
+                </div>
+                <div class="check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></div>
+              </div>
+              <div class="sede-card" role="button" tabindex="0" aria-pressed="false" data-sede="Los Ángeles — Av. Gabriela Mistral 269" onclick="selectSede(this)" onkeydown="sedeKeyDown(event, this)">
+                <div class="emoji" aria-hidden="true">🏔️</div>
+                <div class="info">
+                  <h3>Los Ángeles</h3>
+                  <p>Av. Gabriela Mistral 269</p>
+                </div>
+                <div class="check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></div>
+              </div>
+              <div class="sede-card" role="button" tabindex="0" aria-pressed="false" data-sede="Vitacura — Los Abedules 3085" onclick="selectSede(this)" onkeydown="sedeKeyDown(event, this)">
+                <div class="emoji" aria-hidden="true">🏙️</div>
+                <div class="info">
+                  <h3>Vitacura</h3>
+                  <p>Los Abedules 3085</p>
+                </div>
+                <div class="check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="step" id="step2">
+            <button class="back-btn" onclick="retroceder(2)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+              Volver
+            </button>
+            <div class="step-label">PASO 2 DE 3</div>
+            <div class="step-title">¿QUÉ DÍA Y HORARIO <em>PREFIERES</em>?</div>
+            <div class="step-sub">Selecciona tu preferencia y te lo confirmamos.</div>
+            <div class="day-grid" id="dayGrid"></div>
+            <div class="slot-label">Franja horaria</div>
+            <div class="slot-grid">
+              <button class="slot-btn" data-slot="Mañana (10–13h)" onclick="selectSlot(this)">Mañana<div class="slot-time">
+                  10:00 – 13:00</div></button>
+              <button class="slot-btn" data-slot="Tarde (15–18h)" onclick="selectSlot(this)">Tarde<div class="slot-time">
+                  15:00 – 18:00</div></button>
+              <button class="slot-btn" data-slot="Final tarde (18–20h)" onclick="selectSlot(this)">Final tarde<div class="slot-time">18:00 – 20:00</div></button>
+            </div>
+          </div>
+
+          <!-- PANTALLA DE SALUD — entre el horario y el costo. Filtra contraindicaciones
+               antes de que la paciente pague una evaluación que no podría usar. -->
+          <div class="step" id="stepSalud">
+            <button type="button" class="back-btn" onclick="retroceder(2.2)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+              Volver
+            </button>
+            <div class="step-label">POR TU SEGURIDAD</div>
+            <h2 class="step-title">TU <em>SALUD</em></h2>
+            <fieldset class="salud-q" id="saludQ">
+              <legend class="salud-legend">¿Tienes alguna de estas?</legend>
+              <div class="salud-lista">
+                <button type="button" class="salud-row" data-v="absoluta" aria-pressed="false" onclick="saludResp(this)">Embarazo, cáncer o tumor</button>
+                <button type="button" class="salud-row" data-v="reciente" aria-pressed="false" onclick="saludResp(this)">Infarto, ACV o trombosis en los últimos 6 meses</button>
+                <button type="button" class="salud-row" data-v="medicamento" aria-pressed="false" onclick="saludResp(this)">Tomo anticoagulantes, inmunosupresores o corticoides</button>
+              </div>
+              <p class="salud-aviso">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                <span><strong>Revisa antes de seguir.</strong> Si tienes alguna de estas, no podremos tratarte y la evaluación no es reembolsable.</span>
+              </p>
+              <button type="button" class="confirm-btn salud-ninguna-btn" data-v="ninguna" aria-pressed="false" onclick="saludResp(this)">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                No, ninguna
+              </button>
+            </fieldset>
+            <div class="salud-box salud-box--nota" id="saludNota" role="status" hidden></div>
+            <div class="salud-box salud-box--stop" id="saludStop" role="alert" hidden></div>
+            <button type="button" class="confirm-btn" id="saludNext" onclick="avanzar(2.2)" hidden>Continuar</button>
+            <div class="form-note">Confidencial. Solo lo ve el equipo clínico.</div>
+          </div>
+
+          <!-- PANTALLA DE COSTO — entre el horario y el formulario -->
+          <div class="step" id="stepPrecio">
+            <button class="back-btn" onclick="retroceder(2.5)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+              Volver
+            </button>
+            <div class="step-label">ANTES DE CONTINUAR</div>
+            <div class="step-title">TU EVALUACIÓN <em>P3</em></div>
+            <div class="recap-chip" id="recapChipPrecio" style="display:none"></div>
+            <div class="price-notice price-notice--solo">
+              <div class="price-notice-head">La evaluación P3 tiene un costo de <strong>$27.990</strong></div>
+              <div class="price-notice-sub">Incluye el análisis facial 3D con IA para definir el mejor programa para rejuvenecer tu rostro. Se paga al confirmar tu hora.</div>
+              <div class="descuento">Si contratas un plan, los $27.990 se descuentan del valor del plan.</div>
+              <p class="no-refund-note">Te pedimos tener presente que el valor de la evaluación no es reembolsable.</p>
+            </div>
+            <button class="confirm-btn" onclick="goToStep(3, &#39;forward&#39;)">Confirmo</button>
+            <div class="form-note">Confirmar no genera ningún cobro: primero dejas tus datos.</div>
+          </div>
+
+          <!-- STEP 3 -->
+          <div class="step" id="step3">
+            <button type="button" class="back-btn" onclick="retroceder(3)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+              Volver
+            </button>
+            <div class="step-label">PASO 3 DE 3</div>
+            <div class="step-title">ÚLTIMO <em>PASO</em></div>
+            <div class="step-sub">Déjanos tus datos y te escribimos por WhatsApp para coordinar tu hora.</div>
+            <div class="recap-chip" id="recapChip" style="display:none"></div>
+            <form id="datosForm" novalidate>
+            <div class="form-group">
+              <label for="inputNombre">Nombre</label>
+              <input type="text" id="inputNombre" name="nombre" placeholder="Escribe tu nombre" autocomplete="name" required aria-required="true" aria-invalid="false" aria-describedby="errorNombre" oninput="clearFieldError('inputNombre')" onkeydown="formKeyDown(event, &#39;inputCelular&#39;)">
+              <p class="field-error" id="errorNombre" role="alert"></p>
+            </div>
+            <div class="form-group">
+              <label for="inputCelular">Celular</label>
+              <div class="phone-group" id="phoneGroup">
+                <span class="phone-prefix" aria-hidden="true">+56</span>
+                <input type="tel" id="inputCelular" name="celular" placeholder="9 XXXX XXXX" inputmode="numeric" autocomplete="tel-national" required aria-required="true" aria-invalid="false" aria-describedby="errorCelular" oninput="formatPhone(this);clearFieldError('inputCelular');pistaCelular()" onkeydown="formKeyDown(event, &#39;inputCorreo&#39;)">
+              </div>
+              <p class="field-error" id="errorCelular" role="alert"></p>
+            </div>
+            <div class="form-group">
+              <label for="inputCorreo">Correo</label>
+              <input type="email" id="inputCorreo" name="correo" onblur="sugerirCorreo()" placeholder="Tu correo electrónico" autocomplete="email" required aria-required="true" aria-invalid="false" aria-describedby="errorCorreo" oninput="clearFieldError('inputCorreo')" onkeydown="formKeyDown(event, null)">
+              <p class="field-error" id="errorCorreo" role="alert"></p>
+            </div>
+            <button type="button" class="wa-btn enabled" id="btnSubmit" onclick="handleSubmit()">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+              </svg>
+              Agenda tu hora
+            </button>
+            <div class="form-note">Sin compromiso. Te respondemos en minutos.</div>
+            <div class="form-note" style="margin-top: 0.3rem; opacity: 0.75;">🔒 Tus datos están protegidos y solo se usan para coordinar tu evaluación (Ley 19.628)</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Payment Overlay — la hora queda confirmada solo con el pago -->
+  <!-- Una sola idea por pantalla: sin pago no hay hora. El precio vive en el botón (una vez),
+       la reserva que está en juego se muestra arriba y los tres pasos dejan claro que falta
+       uno. La muestra del análisis solo aparece en escritorio, donde no cuesta scroll. -->
+  <div class="pay-overlay" id="payOverlay">
+    <div class="pay-fila">
+      <figure class="pay-muestra">
+        <img src="/evaluacion/img/analisis-ia.webp" alt="Ejemplo de análisis facial con IA de Protocolo Lumina"
+          width="760" height="760" loading="lazy" decoding="async">
+        <figcaption>Ana María Segovia · 52 años · Concón</figcaption>
+      </figure>
+      <div class="pay-estado"><span class="pay-estado-punto" aria-hidden="true"></span>Hora sin confirmar</div>
+      <h2>PAGA PARA CONFIRMAR TU HORA</h2>
+      <div class="pay-reserva" id="payReserva" hidden></div>
+      <ol class="pay-pasos" aria-label="Cómo se confirma tu hora">
+        <li class="hecho">Datos</li>
+        <li class="actual" aria-current="step">Pago</li>
+        <li>Hora confirmada</li>
+      </ol>
+      <div class="pay-acepta" id="payAcepta">
+        <label class="pay-acepta-label"><input type="checkbox" id="payPoliticas" name="acepta_politicas" required>
+          <span>He leído y acepto las <a href="/politicas-comerciales" target="_blank" rel="noopener">Políticas Comerciales</a>, incluida la exclusión del derecho a retracto</span></label>
+        <p class="pay-acepta-error" id="payAceptaError" role="alert" hidden>Marca la casilla para poder pagar.</p>
+      </div>
+      <a class="pay-btn pay-btn--bloqueado" id="payLink" aria-disabled="true" href="https://mpago.la/2sofhq8" target="_blank" rel="noopener"
+        onclick="return pagoAceptaPoliticas(event)"><span class="pay-btn-main">Pagar y confirmar</span><span class="pay-btn-sub">$27.990 · MercadoPago<img class="pay-btn-logo"
+          src="/evaluacion/img/mercadopago.webp" alt="" width="88" height="88" aria-hidden="true"></span></a>
+      <div class="pay-note">🔒 Pago seguro con MercadoPago · No reembolsable</div>
+    </div>
+    <a class="pay-wa-link" href="#" onclick="skipToWhatsapp(); return false;">Prefiero coordinar por WhatsApp</a>
+  </div>
+
+  <!-- Success Overlay -->
+  <div class="success-overlay" id="successOverlay">
+    <div class="success-check">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12"></polyline>
+      </svg>
+    </div>
+    <h2 id="successTitulo">¡RESERVA RECIBIDA!</h2>
+    <p id="successTexto">Confirma tu hora por WhatsApp para asegurar tu evaluación P3.</p>
+    <a class="success-wa-btn" id="successWaLink" href="https://protocololumina.cl/evaluacion/#" target="_blank">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+      </svg>
+      Confirmar por WhatsApp
+    </a>
+    <div class="success-note">⚠️ Tu hora debe ser confirmada por WhatsApp. Si no confirmas, la reserva será eliminada.
+    </div>
+  </div>
+
+  <script>
+    let currentStep = 1;
+    // Solo el paso visible recibe foco y lectores de pantalla; los demás quedan inertes.
+    document.querySelectorAll('.step').forEach(s => { s.inert = !s.classList.contains('active'); s.tabIndex = -1; });
+
+    // ===== A/B: orden del filtro de salud =====
+    // 'despues' = sede → horario → salud → costo → datos (control)
+    // 'antes'   = sede → salud → horario → costo → datos
+    // Se sortea una vez por navegador y se guarda; ?salud=antes|despues lo fuerza (QA).
+    const SALUD_AB_KEY = 'lumina_ab_salud_orden';
+    const saludOrden = (() => {
+      const forzado = new URLSearchParams(location.search).get('salud');
+      if (forzado === 'antes' || forzado === 'despues') return forzado;
+      try {
+        const guardado = localStorage.getItem(SALUD_AB_KEY);
+        if (guardado === 'antes' || guardado === 'despues') return guardado;
+      } catch (e) {}
+      const sorteado = Math.random() < 0.5 ? 'antes' : 'despues';
+      try { localStorage.setItem(SALUD_AB_KEY, sorteado); } catch (e) {}
+      return sorteado;
+    })();
+    const ORDEN_PASOS = saludOrden === 'antes' ? [1, 2.2, 2, 2.5, 3] : [1, 2, 2.2, 2.5, 3];
+    const NOMBRE_PASO = { 1: 'sede', 2: 'horario', 2.2: 'salud', 2.5: 'costo', 3: 'datos' };
+    const avanzar = desde => goToStep(ORDEN_PASOS[ORDEN_PASOS.indexOf(desde) + 1], 'forward');
+    // Volver: si el paso actual está en el historial, retrocede con él para que el botón
+    // atrás del navegador y el de la página digan lo mismo.
+    const retroceder = desde => {
+      if (history.state && history.state.wizardPaso === desde && !history.state.overlay) { history.back(); return; }
+      goToStep(ORDEN_PASOS[ORDEN_PASOS.indexOf(desde) - 1], 'back');
+    };
+
+    // Botón atrás del navegador (y gesto atrás de Instagram): retrocede un paso en vez de
+    // salir de la página y perder lo elegido. Cada avance deja una entrada en el historial.
+    let pasoMax = 0;
+    try { history.replaceState({ wizardPaso: 1 }, ''); } catch (e) {}
+    window.addEventListener('popstate', e => {
+      const st = e.state || {};
+      const p = st.wizardPaso;
+      if (p == null) return;
+      const pago = document.getElementById('payOverlay');
+      if (st.overlay) {
+        if (window.__leadEnviado) pago.classList.add('visible');
+        return;
+      }
+      pago.classList.remove('visible');
+      document.getElementById('successOverlay').classList.remove('visible');
+      const pos = ORDEN_PASOS.indexOf(p);
+      // Tras recargar, el historial puede apuntar a pasos que esta carga no alcanzó.
+      if (pos < 0 || pos > pasoMax) {
+        try { history.replaceState({ wizardPaso: currentStep }, ''); } catch (err) {}
+        return;
+      }
+      if (p !== currentStep) goToStep(p, pos < ORDEN_PASOS.indexOf(currentStep) ? 'back' : 'forward', true);
+    });
+
+    // Embudo del wizard: un evento por paso alcanzado + las respuestas de salud,
+    // siempre con la variante, para comparar dónde se cae la gente en cada orden.
+    // Va al dataLayer (GTM) y a GA4. El Google tag lo carga GTM: el gtag de abajo solo encola
+    // el comando, sin config propia, así que no duplica el page_view.
+    window.gtag = window.gtag || function () { (window.dataLayer = window.dataLayer || []).push(arguments); };
+    function evalTrack(nombre, datos) {
+      datos = Object.assign({ clinica: 'lumina', salud_orden: saludOrden }, datos || {});
+      try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: nombre }, datos)); } catch (e) {}
+      try { gtag('event', nombre, Object.assign({ send_to: 'G-NGW7210RXB' }, datos)); } catch (e) {}
+    }
+    let selectedSede = '';
+    let selectedDay = '';
+    let selectedSlot = '';
+
+    let carouselIndex = 0;
+    const captions = ['Caso exitoso N°312', 'Caso exitoso N°117', 'Caso exitoso N°204', 'Caso exitoso N°89', 'Caso exitoso N°156'];
+
+    // Mapeo de sedes → slug para Meta Pixel
+    const sedeSlug = {
+      'Concón — Las Pelargonias 842': 'concon',
+      'Los Ángeles — Av. Gabriela Mistral 269': 'losangeles',
+      'Vitacura — Los Abedules 3085': 'vitacura'
+    };
+
+    function updateCarousel(idx) {
+      carouselIndex = idx;
+      document.querySelectorAll('#carouselDesktop .carousel-img').forEach((img, i) => img.classList.toggle('active', i === idx));
+      document.querySelectorAll('#dotsDesktop .dot').forEach((d, i) => d.classList.toggle('active', i === idx));
+      document.getElementById('carouselCaption').textContent = captions[idx];
+      document.querySelectorAll('#carouselMobile img').forEach((img, i) => img.classList.toggle('active', i === idx));
+    }
+    setInterval(() => updateCarousel((carouselIndex + 1) % 5), 3500);
+    document.querySelectorAll('#dotsDesktop .dot').forEach(d => d.addEventListener('click', () => updateCarousel(+d.dataset.i)));
+
+    const idDePaso = n => (n === 2.5 ? 'stepPrecio' : n === 2.2 ? 'stepSalud' : 'step' + n);
+
+    function goToStep(num, direction, desdeHistorial) {
+      if (num === 2 && typeof ajustarBadges === 'function') [60, 400].forEach(t => setTimeout(ajustarBadges, t));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      const hdr = document.querySelector('.mobile-header-wrapper');
+      if (hdr) hdr.classList.toggle('compact', num > 1);
+      // 2.2 = pantalla de salud y 2.5 = pantalla de costo, entre el horario y el formulario. Se usa un número
+      // fraccionario a propósito: así siguen valiendo las comparaciones de la barra de
+      // progreso (num > 1, currentStep > 2) sin tener que renumerar los pasos.
+      if (num === 3 || num === 2.5) {
+        const parts = [(selectedSede || '').split(' — ')[0], selectedDay, selectedSlot].filter(Boolean);
+        ['recapChip', 'recapChipPrecio'].forEach(id => {
+          const chip = document.getElementById(id);
+          if (!chip) return;
+          chip.textContent = '📍 ' + parts.join(' · ');
+          chip.style.display = parts.length ? 'inline-flex' : 'none';
+        });
+      }
+      const prev = document.getElementById(idDePaso(currentStep));
+      const next = document.getElementById(idDePaso(num));
+      const focoEnPrev = prev.contains(document.activeElement);
+      document.querySelectorAll('.step').forEach(s => { s.inert = s !== next; });
+      // El foco estaba en el paso que se cierra (teclado): pasa al paso nuevo, no al inicio de la página.
+      if (focoEnPrev) next.focus({ preventScroll: true });
+      prev.classList.remove('active');
+      prev.classList.add(direction === 'back' ? 'exit-right' : 'exit-left');
+      next.classList.remove('exit-left', 'exit-right');
+      next.style.transform = direction === 'back' ? 'translateX(-60px)' : 'translateX(60px)';
+      next.style.opacity = '0';
+      requestAnimationFrame(() => {
+        // Garantiza un solo paso activo aunque un rAF anterior haya quedado diferido (tab en background)
+        document.querySelectorAll('.step.active').forEach(s => { if (s !== next) s.classList.remove('active'); });
+        next.classList.add('active'); next.style.transform = ''; next.style.opacity = '';
+      });
+      currentStep = num;
+      pasoMax = Math.max(pasoMax, ORDEN_PASOS.indexOf(num));
+      if (!desdeHistorial) {
+        try {
+          if (direction === 'forward') history.pushState({ wizardPaso: num }, '');
+          else history.replaceState({ wizardPaso: num }, '');
+        } catch (e) {}
+      }
+      updateProgress();
+      if (direction === 'forward' && !desdeHistorial) evalTrack('evaluacion_paso', { paso: NOMBRE_PASO[num] });
+      ajustarAltoVisor(next);
+      guardarEstado();
+      setTimeout(() => prev.classList.remove('exit-left', 'exit-right'), 500);
+    }
+
+    function updateProgress() {
+      // Por posición en el orden de la variante: sede | horario + salud | costo + datos.
+      const pos = ORDEN_PASOS.indexOf(currentStep);
+      const tramo = pos === 0 ? 1 : pos <= 2 ? 2 : 3;
+      document.getElementById('seg1').className = 'progress-seg ' + (tramo > 1 ? 'done' : 'active');
+      document.getElementById('seg2').className = 'progress-seg ' + (tramo > 2 ? 'done' : tramo === 2 ? 'active' : '');
+      document.getElementById('seg3').className = 'progress-seg ' + (tramo === 3 ? 'active' : '');
+    }
+
+    // Escritorio: el visor de pasos mide lo que mide el paso activo, en vez de 620 px
+    // fijos que dejaban aire vacío arriba y abajo. En móvil lo maneja el CSS (height: auto).
+    const VISOR_MIN = 380;
+    const escritorio = window.matchMedia('(min-width: 769px)');
+    function ajustarAltoVisor(step) {
+      step = step || document.querySelector('.step.active');
+      if (!step) return;
+      const visor = step.parentElement;
+      if (!escritorio.matches) { visor.style.height = ''; return; }
+      const hijos = [...step.children].filter(h => h.offsetParent !== null);
+      if (!hijos.length) return;
+      const arriba = Math.min(...hijos.map(h => h.offsetTop));
+      const abajo = Math.max(...hijos.map(h => h.offsetTop + h.offsetHeight));
+      const cs = getComputedStyle(step);
+      const alto = abajo - arriba + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom) + 8;
+      visor.style.height = Math.max(VISOR_MIN, Math.ceil(alto)) + 'px';
+    }
+    window.addEventListener('resize', () => ajustarAltoVisor());
+    window.addEventListener('load', () => ajustarAltoVisor());
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => ajustarAltoVisor());
+
+    function sedeKeyDown(e, el) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        selectSede(el);
+      }
+    }
+
+    ajustarAltoVisor(document.getElementById('step1'));
+
+    function selectSede(el) {
+      document.querySelectorAll('.sede-card').forEach(c => {
+        c.classList.remove('selected');
+        c.setAttribute('aria-pressed', 'false');
+      });
+      el.classList.add('selected');
+      el.setAttribute('aria-pressed', 'true');
+      selectedSede = el.dataset.sede;
+      aplicarCierreSede();
+      aplicarCupos();
+
+      // Meta Pixel — ViewContent (paso 1 → paso 2)
+      if (typeof fbq === 'function') {
+        fbq('track', 'ViewContent', {
+          content_name: 'Protocolo Lumina',
+          content_category: 'facial',
+          clinica: 'lumina',
+          sede: sedeSlug[selectedSede] || selectedSede,
+          content_ids: ['lumina_evaluacion_p3'],
+          value: 2,
+          currency: 'USD'
+        });
+      }
+
+      setTimeout(() => avanzar(1), 450);
+    }
+
+    function generateDays() {
+      const grid = document.getElementById('dayGrid');
+      const dayNames = ['DOM', 'LUN', 'MAR', 'MIÉ', 'JUE', 'VIE', 'SÁB'];
+      let d = new Date(); d.setDate(d.getDate() + 1);
+      let count = 0;
+      while (count < 5) {
+        if (d.getDay() !== 0) {
+          const label = dayNames[d.getDay()] + ' ' + d.getDate();
+          const btn = document.createElement('button');
+          btn.className = 'day-btn';
+          btn.dataset.day = label;
+          btn.innerHTML = '<div class="day-name">' + dayNames[d.getDay()] + '</div><div class="day-num">' + d.getDate() + '</div>';
+          btn.onclick = function () { selectDay(this); };
+          grid.appendChild(btn);
+          count++;
+        }
+        d.setDate(d.getDate() + 1);
+      }
+    }
+    generateDays();
+
+    // Los Ángeles no abre los sábados: ese día queda «full de evaluaciones» y no se puede elegir.
+    const SEDES_SIN_SABADO = ['losangeles'];
+    const SUB_DIAS = 'Selecciona tu preferencia y te lo confirmamos.';
+    let avisoFullTimer = 0;
+    function aplicarCierreSede() {
+      const cierra = SEDES_SIN_SABADO.indexOf(sedeSlug[selectedSede]) !== -1;
+      document.querySelectorAll('#dayGrid .day-btn').forEach(b => {
+        const num = b.querySelector('.day-num');
+        if (!num) return;
+        if (!num.dataset.n) num.dataset.n = num.textContent;
+        const full = cierra && (b.dataset.day || '').indexOf('SÁB') === 0;
+        b.classList.toggle('is-full', full);
+        num.textContent = full ? 'Full' : num.dataset.n;
+        if (full) {
+          b.setAttribute('aria-disabled', 'true');
+          b.setAttribute('aria-label', 'Sábado ' + num.dataset.n + ': full de evaluaciones');
+          b.title = 'Full de evaluaciones';
+          if (b.classList.contains('selected')) {
+            b.classList.remove('selected');
+            selectedDay = '';
+          }
+        } else {
+          b.removeAttribute('aria-disabled');
+          b.removeAttribute('aria-label');
+          b.removeAttribute('title');
+        }
+      });
+    }
+    function avisoFull(mostrar, texto) {
+      const sub = document.querySelector('#step2 .step-sub');
+      if (!sub) return;
+      clearTimeout(avisoFullTimer);
+      sub.textContent = mostrar ? (texto || 'Sábado full de evaluaciones. Elige otro día.') : SUB_DIAS;
+      if (mostrar) avisoFullTimer = setTimeout(() => avisoFull(false), 4000);
+    }
+
+    // Cupos (marketing): por sede se sortean 1 o 2 días no seguidos con «Últimos 2/3 cupos».
+    // Al elegir ese día, las franjas reparten esos mismos cupos (1+1, 1+1+1 o 2+1) y la que
+    // queda sin cupo sale «Full». Rota en cada visita; dentro de la visita no cambia.
+    const CUPOS_KEY = 'evalCupos';
+    let cuposPlan = {};
+    try { cuposPlan = JSON.parse(sessionStorage.getItem(CUPOS_KEY) || '{}') || {}; } catch (e) {}
+    function mezclar(a) {
+      for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+      return a;
+    }
+    function sortearCupos(dias) {
+      const plan = {};
+      const quiero = Math.random() < 0.5 ? 1 : 2;
+      const usados = [];
+      for (const i of mezclar(dias.map((_, k) => k))) {
+        if (usados.length >= quiero) break;
+        if (usados.some(u => Math.abs(u - i) < 2)) continue;
+        usados.push(i);
+        const total = Math.random() < 0.5 ? 2 : 3;
+        const franjas = total === 2 ? [1, 1, 0] : (Math.random() < 0.5 ? [1, 1, 1] : [2, 1, 0]);
+        plan[dias[i]] = { total, franjas: mezclar(franjas) };
+      }
+      return plan;
+    }
+    function badge(el, texto) {
+      let b = el.querySelector('.cupo-badge');
+      if (!texto) { if (b) b.remove(); return; }
+      if (!b) { b = document.createElement('span'); b.className = 'cupo-badge'; b.setAttribute('aria-hidden', 'true'); el.appendChild(b); }
+      b.innerHTML = texto;
+      requestAnimationFrame(ajustarBadges);
+    }
+    function ajustarBadges() {
+      document.querySelectorAll('.cupo-badge').forEach(b => {
+        b.classList.remove('al-izq', 'al-der');
+        const r = b.getBoundingClientRect();
+        if (!r.width) return;
+        const g = (b.closest('#dayGrid, .slot-grid') || document.documentElement).getBoundingClientRect();
+        const izq = Math.max(g.left, 0), der = Math.min(g.right, window.innerWidth);
+        if (r.left < izq) b.classList.add('al-izq');
+        else if (r.right > der) b.classList.add('al-der');
+      });
+    }
+    window.addEventListener('resize', ajustarBadges);
+    function planSede() {
+      const key = sedeSlug[selectedSede] || selectedSede;
+      if (!key) return null;
+      const dias = [...document.querySelectorAll('#dayGrid .day-btn:not(.is-full)')].map(b => b.dataset.day);
+      let plan = cuposPlan[key];
+      if (!plan || !Object.keys(plan).some(d => dias.indexOf(d) !== -1)) {
+        plan = cuposPlan[key] = sortearCupos(dias);
+        try { sessionStorage.setItem(CUPOS_KEY, JSON.stringify(cuposPlan)); } catch (e) {}
+      }
+      return plan;
+    }
+    function aplicarCupos() {
+      const plan = planSede() || {};
+      document.querySelectorAll('#dayGrid .day-btn').forEach(b => {
+        const c = !b.classList.contains('is-full') && plan[b.dataset.day];
+        badge(b, c ? 'Últimos ' + c.total + '<span class="cb-c"> cupos</span>' : '');
+        if (!b.classList.contains('is-full')) {
+          if (c) b.setAttribute('aria-label', b.dataset.day + ': últimos ' + c.total + ' cupos');
+          else b.removeAttribute('aria-label');
+        }
+      });
+      aplicarFranjas();
+    }
+    function aplicarFranjas() {
+      const plan = planSede() || {};
+      const c = selectedDay && plan[selectedDay];
+      document.querySelectorAll('.slot-btn').forEach((b, i) => {
+        const n = c ? c.franjas[i] : null;
+        const full = n === 0;
+        b.classList.toggle('is-full', full);
+        badge(b, n === null ? '' : full ? 'Full' : n + (n === 1 ? ' cupo' : ' cupos'));
+        if (full) {
+          b.setAttribute('aria-disabled', 'true');
+          b.setAttribute('aria-label', b.dataset.slot + ': full');
+          if (b.classList.contains('selected')) { b.classList.remove('selected'); selectedSlot = ''; }
+        } else if (n !== null) {
+          b.removeAttribute('aria-disabled');
+          b.setAttribute('aria-label', b.dataset.slot + ': ' + n + (n === 1 ? ' cupo' : ' cupos'));
+        } else {
+          b.removeAttribute('aria-disabled');
+          b.removeAttribute('aria-label');
+        }
+      });
+    }
+
+    function selectDay(el) {
+      if (el.classList.contains('is-full')) { avisoFull(true); return; }
+      avisoFull(false);
+      document.querySelectorAll('.day-btn').forEach(b => b.classList.remove('selected'));
+      el.classList.add('selected');
+      selectedDay = el.dataset.day;
+      aplicarFranjas();
+      checkStep2();
+    }
+    function selectSlot(el) {
+      if (el.classList.contains('is-full')) { avisoFull(true, 'Esa franja está full. Elige otra.'); return; }
+      document.querySelectorAll('.slot-btn').forEach(b => b.classList.remove('selected'));
+      el.classList.add('selected');
+      selectedSlot = el.dataset.slot;
+      checkStep2();
+    }
+    function checkStep2() {
+      if (selectedDay && selectedSlot) {
+        // Meta Pixel — InitiateCheckout (paso 2 → paso 3)
+        if (typeof fbq === 'function') {
+          fbq('track', 'InitiateCheckout', {
+            content_name: 'Protocolo Lumina',
+            content_category: 'facial',
+            clinica: 'lumina',
+            sede: sedeSlug[selectedSede] || selectedSede,
+            value: 3,
+            currency: 'USD'
+          });
+        }
+        setTimeout(() => avanzar(2), 400);
+      }
+    }
+
+    // ===== Filtro de salud (stepSalud) =====
+    // Una sola pregunta, un toque: la mayoría marca "Ninguna" y avanza sola.
+    // Absolutas (embarazo, cáncer o tumor, evento cardiovascular reciente) → no se agenda.
+    // Medicamentos (anticoagulantes, inmunosupresores, corticoides) → relativa: se atiende,
+    // el equipo revisa el motivo por WhatsApp y se avisa que el resultado es más lento.
+    let salud = '';
+    let saludApta = false;
+
+    const SALUD_STOP = {
+      absoluta: '<strong>Por ahora no podemos atenderte</strong>Por tu seguridad, no realizamos el tratamiento durante el embarazo ni con cáncer o tumores. Por eso no te pedimos agendar ni pagar la evaluación.',
+      reciente: '<strong>Por ahora no podemos atenderte</strong>Por tu seguridad, no realizamos el tratamiento después de un infarto, ACV o trombosis reciente. Cuando tu médico te dé el alta, te esperamos.'
+    };
+    const SALUD_NOTA = '<strong>Puedes tratarte</strong>Si los tomas por prevención, el resultado suele ser más lento y puedes necesitar más sesiones. Antes de confirmar tu hora te preguntamos por WhatsApp para qué los tomas.';
+
+    function saludResp(el) {
+      document.querySelectorAll('#saludQ [data-v]').forEach(b => {
+        b.classList.toggle('selected', b === el);
+        b.setAttribute('aria-pressed', b === el ? 'true' : 'false');
+      });
+      // Si marcó una condición, "No, ninguna" pasa a segundo plano (sigue sirviendo para corregir).
+      document.querySelector('.salud-ninguna-btn').classList.toggle('is-quiet', el.dataset.v !== 'ninguna');
+      const v = salud = el.dataset.v;
+      const nota = document.getElementById('saludNota');
+      const stop = document.getElementById('saludStop');
+      const next = document.getElementById('saludNext');
+      const stopHtml = SALUD_STOP[v] || '';
+      stop.hidden = !stopHtml;
+      stop.innerHTML = stopHtml;
+      nota.hidden = v !== 'medicamento';
+      nota.innerHTML = v === 'medicamento' ? SALUD_NOTA : '';
+      saludApta = v === 'ninguna' || v === 'medicamento';
+      next.hidden = v !== 'medicamento';
+
+      evalTrack('salud_respuesta', { respuesta: v });
+      ajustarAltoVisor();
+      if (stopHtml) {
+        evalTrack('evaluacion_no_apta', { motivo: v });
+        if (typeof fbq === 'function') fbq('trackCustom', 'evaluacion_no_apta', { clinica: 'lumina', motivo: v });
+      } else if (v === 'medicamento') {
+        // Aviso + Continuar quedan bajo el pliegue: los trae a la vista.
+        requestAnimationFrame(() => next.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
+      } else {
+        setTimeout(() => { if (salud === 'ninguna' && currentStep === 2.2) avanzar(2.2); }, 250);
+      }
+    }
+
+    function saludResumen() {
+      if (salud === 'medicamento') return 'Toma anticoagulantes, inmunosupresores o corticoides — revisar motivo antes de confirmar';
+      return salud === 'ninguna' ? 'Sin contraindicaciones declaradas' : '';
+    }
+
+    // Dígitos tal como se escriben: hasta 9, o hasta 11 si parte con el código de país 56.
+    function phoneRawDigits(rawValue) {
+      const digits = rawValue.replace(/\D/g, '');
+      return digits.substring(0, digits.startsWith('56') ? 11 : 9);
+    }
+
+    // Celular de 9 dígitos para validar y enviar. El 56 se quita solo cuando viene completo
+    // (56 + 9 dígitos que parten en 9). Antes se anteponía un 9 en cada tecla y quien
+    // escribía 56912345678 terminaba enviando +56 9 5691 2345 sin ningún aviso.
+    function normalizePhoneDigits(rawValue) {
+      let digits = phoneRawDigits(rawValue);
+      if (digits.length === 11 && digits.startsWith('569')) digits = digits.substring(2);
+      else if (digits.length === 8 && !digits.startsWith('9')) digits = '9' + digits;
+      return digits;
+    }
+
+    // Formato mientras se escribe: 56 9 1234 5678, 9 1234 5678 o, sin el 9, 1234 5678.
+    function formatTypedPhone(rawValue) {
+      const raw = phoneRawDigits(rawValue);
+      if (raw.startsWith('56') && raw.length > 8) return '56 ' + formatLocalPhoneValue(raw.substring(2));
+      if (!raw.startsWith('9')) return raw.length > 4 ? raw.substring(0, 4) + ' ' + raw.substring(4) : raw;
+      return formatLocalPhoneValue(raw);
+    }
+
+    function formatLocalPhoneValue(digits) {
+      if (!digits) return '';
+      let formatted = digits.substring(0, 1);
+      if (digits.length > 1) formatted += ' ' + digits.substring(1, 5);
+      if (digits.length > 5) formatted += ' ' + digits.substring(5, 9);
+      return formatted;
+    }
+
+    function getPhoneDigits() {
+      return normalizePhoneDigits(document.getElementById('inputCelular').value);
+    }
+
+    function getFullPhoneNumber() {
+      const digits = getPhoneDigits();
+      return digits.length === 9 ? '+56 ' + formatLocalPhoneValue(digits) : '';
+    }
+
+    function formatPhone(input) {
+      input.value = formatTypedPhone(input.value);
+    }
+
+    // 8 dígitos sin el 9: se guarda con un 9 adelante (celulares escritos en el formato
+    // antiguo). Se muestra el número final para que la paciente lo corrija si era un fijo.
+    // Usa la línea del error del campo y solo aparece en ese caso, como un error.
+    function pistaCelular() {
+      const err = document.getElementById('errorCelular');
+      const raw = phoneRawDigits(document.getElementById('inputCelular').value);
+      if (raw.length === 8 && !raw.startsWith('9')) {
+        err.textContent = 'Quedará como ' + getFullPhoneNumber() + '.';
+        err.classList.add('is-hint');
+      } else if (err.classList.contains('is-hint')) {
+        err.textContent = '';
+        err.classList.remove('is-hint');
+      }
+    }
+
+    // Correo: usuario@dominio.tld, sin espacios. Antes bastaba con un "@".
+    const CORREO_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    // Dominios mal escritos frecuentes: se sugiere la corrección, sin bloquear el envío.
+    const CORREO_TYPOS = {
+      'gmial.com': 'gmail.com', 'gmai.com': 'gmail.com', 'gamil.com': 'gmail.com', 'gmal.com': 'gmail.com',
+      'gmail.co': 'gmail.com', 'gmail.con': 'gmail.com', 'gmail.cl': 'gmail.com',
+      'hotmial.com': 'hotmail.com', 'hotmal.com': 'hotmail.com', 'hotmail.co': 'hotmail.com', 'hotmail.con': 'hotmail.com',
+      'outlok.com': 'outlook.com', 'outlook.co': 'outlook.com', 'iclod.com': 'icloud.com', 'icloud.co': 'icloud.com',
+      'yaho.com': 'yahoo.com'
+    };
+    function sugerirCorreo() {
+      const input = document.getElementById('inputCorreo');
+      const err = document.getElementById('errorCorreo');
+      const c = input.value.trim();
+      const at = c.lastIndexOf('@');
+      const bueno = at > 0 ? CORREO_TYPOS[c.slice(at + 1).toLowerCase()] : '';
+      if (!bueno || input.classList.contains('error')) return;
+      const sugerido = c.slice(0, at + 1) + bueno;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'correo-sugerencia';
+      btn.textContent = '¿Quisiste decir ' + sugerido + '? Toca para corregir.';
+      btn.onclick = () => { input.value = sugerido; err.textContent = ''; input.focus(); };
+      err.textContent = '';
+      err.appendChild(btn);
+    }
+
+    function formKeyDown(e, nextId) {
+      if (e.key === 'Enter') { e.preventDefault(); nextId ? document.getElementById(nextId).focus() : handleSubmit(); }
+    }
+
+    const fieldErrorIds = {
+      inputNombre: 'errorNombre',
+      inputCelular: 'errorCelular',
+      inputCorreo: 'errorCorreo'
+    };
+
+    function clearFieldError(id) {
+      const el = document.getElementById(id);
+      const err = document.getElementById(fieldErrorIds[id]);
+      if (el) {
+        el.classList.remove('error');
+        el.setAttribute('aria-invalid', 'false');
+      }
+      if (id === 'inputCelular') {
+        const wrap = document.getElementById('phoneGroup');
+        if (wrap) wrap.classList.remove('error');
+      }
+      if (err) { err.textContent = ''; err.classList.remove('is-hint'); }
+    }
+
+    function setFieldError(id, message) {
+      const el = document.getElementById(id);
+      const err = document.getElementById(fieldErrorIds[id]);
+      if (el) {
+        el.classList.add('error');
+        el.setAttribute('aria-invalid', 'true');
+      }
+      if (id === 'inputCelular') {
+        const wrap = document.getElementById('phoneGroup');
+        if (wrap) wrap.classList.add('error');
+      }
+      if (err) { err.textContent = message; err.classList.remove('is-hint'); }
+      ajustarAltoVisor();
+    }
+
+    function handleSubmit() {
+      const nombre = document.getElementById('inputNombre').value.trim();
+      const celularDigits = getPhoneDigits();
+      const celular = getFullPhoneNumber();
+      const correo = document.getElementById('inputCorreo').value.trim();
+      let hasError = false;
+      const checks = [
+        { id: 'inputNombre', invalid: !nombre, message: 'Escribe tu nombre.' },
+        { id: 'inputCelular', invalid: celularDigits.length !== 9 || !celularDigits.startsWith('9'), message: celularDigits.length === 0 ? 'Escribe tu celular.' : 'Escribe un celular chileno de 9 dígitos.' },
+        { id: 'inputCorreo', invalid: !CORREO_RE.test(correo), message: !correo ? 'Escribe tu correo.' : 'Escribe un correo válido (ej.: nombre@gmail.com).' }
+      ];
+      checks.forEach(function (item) {
+        if (item.invalid) {
+          setFieldError(item.id, item.message);
+          if (!hasError) {
+            document.getElementById(item.id).focus();
+            hasError = true;
+          }
+        } else {
+          clearFieldError(item.id);
+        }
+      });
+      if (hasError) return false;
+      if (!saludApta) { goToStep(2.2, 'back'); return false; }
+
+      // Guard anti doble-envío: un solo lead por sesión
+      if (window.__leadSubmitted) {
+        if (window.__leadEnviado) mostrarPago();
+        return false;
+      }
+      window.__leadSubmitted = true;
+
+      const sede = selectedSede || 'Por confirmar';
+      const sedeKey = sedeSlug[selectedSede] || selectedSede;
+      const disp = (selectedDay && selectedSlot) ? selectedDay + ', ' + selectedSlot : 'Por confirmar';
+
+      // Generar event_id único ANTES de disparar
+      const eventId = 'lead_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+      window.__currentEventId = eventId;  // ✅ expuesto para GTM wrapper (dedup unificado)
+
+      // ===== Meta CAPI — capturar fbc / fbp / user agent (atribución) =====
+      function _getCookie(name) {
+        const m = document.cookie.match(new RegExp('(?:^|; )' + name.replace(/([.$?*|{}()\[\]\\\/\+^])/g, '\\$1') + '=([^;]*)'));
+        return m ? decodeURIComponent(m[1]) : '';
+      }
+      let _fbp = _getCookie('_fbp');
+      let _fbc = _getCookie('_fbc');
+      if (!_fbc) {
+        const _fbclid = new URLSearchParams(window.location.search).get('fbclid');
+        if (_fbclid) _fbc = 'fb.1.' + Date.now() + '.' + _fbclid;
+      }
+      function _attr0() { try { return (typeof window.luminaAttr === 'function' ? window.luminaAttr() : {}) || {}; } catch (e) { return {}; } }
+      // TikTok Events API — ttclid (clic del anuncio) y cookie _ttp del pixel
+      const _ttclid = _attr0().ttclid || new URLSearchParams(window.location.search).get('ttclid') || '';
+      const _ttp = _getCookie('_ttp');
+      const _userAgent = navigator.userAgent || '';
+      const _eventTime = Math.floor(Date.now() / 1000);
+
+      // Atribución de origen: primer toque de la sesión (luminaAttr en cada página) + último
+      // toque (la página desde la que se llegó acá). Mismos campos que el payload de Hebe.
+      const _attr = (typeof window.luminaAttr === 'function' ? window.luminaAttr() : {}) || {};
+      const _prevPage = document.referrer || '';
+      let _prevPath = '';
+      try {
+        if (_prevPage && new URL(_prevPage).host === window.location.host) _prevPath = new URL(_prevPage).pathname;
+      } catch (e) {}
+
+      // Webhook n8n — payload enriquecido con atribución Meta
+      const payload = {
+        nombre,
+        celular,
+        correo,
+        sede,
+        disponibilidad: disp,
+        fuente: 'Landing Evaluación P3 — Lumina',
+        clinica: 'lumina',
+        sede_slug: sedeKey,
+        event_id: eventId,
+        'landing url': window.location.href,
+        'fecha de creacion': new Date().toLocaleString('es-CL', { timeZone: 'America/Santiago' }),
+        timestamp: Date.now(),
+        // Meta CAPI attribution
+        fbc: _fbc,
+        fbp: _fbp,
+        user_agent: _userAgent,
+        event_source_url: window.location.href,
+        event_time: _eventTime,
+        // Atribución de origen — qué contenido trajo el lead
+        pagina_origen: _prevPath,
+        referrer: _prevPage,
+        landing_page: _attr.landing_page || '',
+        landing_referrer: _attr.landing_referrer || '',
+        utm_source: _attr.utm_source || '',
+        utm_medium: _attr.utm_medium || '',
+        utm_campaign: _attr.utm_campaign || '',
+        utm_content: _attr.utm_content || '',
+        utm_term: _attr.utm_term || '',
+        gclid: _attr.gclid || '',
+        attr_fbclid: _attr.fbclid || '',
+        // TikTok Events API attribution
+        ttclid: _ttclid,
+        ttp: _ttp,
+        // Filtro de salud
+        salud: saludResumen(),
+        salud_revisar: salud === 'medicamento',
+        ab_salud_orden: saludOrden
+      };
+      const envio = enviarLead(payload);
+
+      // Reutilizado por handlePayClick() para no releer el DOM al confirmar el pago
+      window.__leadPayload = payload;
+
+      // Link de pago propio de esta paciente. Lleva su ID de lead adentro
+      // (external_reference), que es lo único que después le permite al webhook de
+      // MercadoPago saber QUIÉN pagó: el link fijo es igual para todas y MercadoPago
+      // sólo informa el nombre de la cuenta con que se pagó, que muchas veces no es
+      // el de ella.
+      //
+      // Se pide acá y no al hacer clic para que el botón nunca espere una red, y se
+      // reemplaza el href apenas llega. El reintento no es paranoia: lead-capture
+      // responde apenas recibe el POST, así que la fila en Baserow puede todavía no
+      // existir cuando preguntamos. Si no llega, el botón se queda con el link fijo
+      // de siempre — la ruta de pago no se rompe nunca por esto.
+      function pedirLinkDePago(intento) {
+        fetch('/vista/nada/link-pago-evaluacion', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(Object.assign({}, payload, { etiqueta: 'link pago evaluacion' }))
+        })
+          .then(r => r.ok ? r.json() : null)
+          .then(d => {
+            if (d && d.init_point) {
+              document.getElementById('payLink').href = d.init_point;
+              window.__payLinkPropio = true;
+            } else if (intento < 3) {
+              setTimeout(() => pedirLinkDePago(intento + 1), 2500);
+            }
+          })
+          .catch(() => { if (intento < 3) setTimeout(() => pedirLinkDePago(intento + 1), 2500); });
+      }
+
+      const waMsg = encodeURIComponent('Quiero confirmar mi evaluación P3 en Lumina\n\nNombre: ' + nombre + '\nCelular: ' + celular + '\nCorreo: ' + correo + '\nSede: ' + sede + '\nDisponibilidad: ' + disp);
+      const waLink = document.getElementById('successWaLink');
+      waLink.href = 'https://wa.me/56963222683?text=' + waMsg;
+      // Espera la confirmación de n8n. Si llega: Lead + pantalla de pago. Si no: la paciente
+      // sigue por WhatsApp con sus datos prellenados y el lead no se pierde en silencio.
+      const btn = document.getElementById('btnSubmit');
+      btn.disabled = true;
+      btn.setAttribute('aria-busy', 'true');
+      envio.then(ok => {
+        btn.disabled = false;
+        btn.removeAttribute('aria-busy');
+        if (ok) {
+          window.__leadEnviado = true;
+          borrarEstado();
+          // Meta Pixel — Lead: solo cuando n8n confirmó que recibió los datos
+          if (typeof fbq === 'function') {
+            // ✅ eventID va en el 2do argumento (options), NO dentro de custom data
+            fbq('track', 'Lead', {
+              content_name: 'Protocolo Lumina',
+              content_category: 'facial',
+              clinica: 'lumina',
+              sede: sedeKey,
+              // Todo en USD (Ricardo, 2026-10-23). Mismo valor que el Lead que manda n8n por
+              // CAPI con este eventID: Meta los deduplica y deben calzar.
+              value: 5,
+              currency: 'USD',
+              content_ids: ['lumina_evaluacion_p3']
+            }, { eventID: eventId });
+          }
+          // GA4: el envío del formulario, en el mismo momento que el Lead de Meta.
+          evalTrack('generate_lead', { sede: sedeKey, value: 5, currency: 'USD', event_id: eventId });
+          setTimeout(() => pedirLinkDePago(1), 1500);
+          mostrarPago();
+        } else {
+          window.__leadSubmitted = false;
+          evalTrack('lead_envio_fallido', { sede: sedeKey });
+          mostrarFalloEnvio();
+        }
+      });
+      return true;
+    }
+
+    // Envía el lead a n8n y confirma que llegó (respuesta 2xx). Reintenta una vez si falla
+    // o tarda más de 8 s.
+    function enviarLead(payload) {
+      const body = JSON.stringify(payload);
+      const intento = () => {
+        const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+        const timer = ctrl ? setTimeout(() => ctrl.abort(), 8000) : null;
+        return fetch('/vista/nada/lead-capture', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body,
+          signal: ctrl ? ctrl.signal : undefined
+        })
+          .then(r => r.ok)
+          .catch(e => { console.error(e); return false; })
+          .then(ok => { clearTimeout(timer); return ok; });
+      };
+      return intento().then(ok => ok || new Promise(r => setTimeout(r, 1500)).then(intento));
+    }
+
+    // Pantalla de costo de la evaluación; el pago es la ruta principal y WhatsApp la alternativa.
+    // Deja una entrada en el historial para que atrás la cierre y vuelva al formulario.
+    function mostrarPago() {
+      const reserva = document.getElementById('payReserva');
+      const partes = [(selectedSede || '').split(' — ')[0], selectedDay, selectedSlot].filter(Boolean);
+      reserva.textContent = '📍 ' + partes.join(' · ');
+      reserva.hidden = !partes.length;
+      document.getElementById('payOverlay').classList.add('visible');
+      if (!(history.state && history.state.overlay)) {
+        try { history.pushState({ wizardPaso: 3, overlay: true }, ''); } catch (e) {}
+      }
+    }
+
+    const EXITO_TITULO = document.getElementById('successTitulo').textContent;
+    const EXITO_TEXTO = document.getElementById('successTexto').textContent;
+
+    function mostrarFalloEnvio() {
+      document.getElementById('successTitulo').textContent = 'NO PUDIMOS GUARDAR TUS DATOS';
+      document.getElementById('successTexto').textContent = 'Hubo un problema de conexión. Envíanos tus datos por WhatsApp y te agendamos igual.';
+      document.getElementById('successOverlay').classList.add('visible');
+      if (!(history.state && history.state.overlay)) {
+        try { history.pushState({ wizardPaso: 3, overlay: true }, ''); } catch (e) {}
+      }
+    }
+
+    // Clic en "Confirmar y pagar": marca al lead como calificado y deja que el href
+    // navegue solo a MercadoPago (sin preventDefault, para conservar el gesto del usuario).
+    // Políticas Comerciales (Tamara, 2026-12-04): sin la casilla marcada no se abre el pago.
+    // MercadoPago no conoce la casilla: el bloqueo vive aquí y la aceptación viaja en el aviso de pago.
+    function pagoAceptaPoliticas(e) {
+      const casilla = document.getElementById('payPoliticas');
+      if (!casilla || !casilla.checked) {
+        if (e) e.preventDefault();
+        document.getElementById('payAceptaError').hidden = false;
+        if (casilla) casilla.focus();
+        return false;
+      }
+      handlePayClick();
+      return true;
+    }
+    (function () {
+      const casilla = document.getElementById('payPoliticas');
+      const boton = document.getElementById('payLink');
+      if (!casilla || !boton) return;
+      casilla.checked = false;
+      casilla.addEventListener('change', function () {
+        boton.classList.toggle('pay-btn--bloqueado', !casilla.checked);
+        boton.setAttribute('aria-disabled', casilla.checked ? 'false' : 'true');
+        if (casilla.checked) document.getElementById('payAceptaError').hidden = true;
+      });
+    })();
+
+    function handlePayClick() {
+      if (window.__payClicked) return true;
+      window.__payClicked = true;
+
+      const lead = window.__leadPayload || {};
+      const payEventId = 'pago_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+      window.__payEventId = payEventId;
+
+      // Sin evento de Meta en el clic (Ricardo, 2026-10-23): el pago llega a Meta una
+      // sola vez, como «Schedule» US$29 cuando el lead pasa a Cita confirmada en Twenty.
+
+      // n8n → Clinera. sendBeacon/keepalive porque la pestaña pierde foco al ir a MercadoPago.
+      const payPayload = Object.assign({}, lead, {
+        etiqueta: 'pago evaluacion',
+        monto: 27990,
+        moneda: 'CLP',
+        metodo_pago: 'mercadopago',
+        acepta_politicas: true,
+        politicas_vigencia: '01-04-2026',
+        lead_event_id: lead.event_id || window.__currentEventId || '',
+        event_id: payEventId,
+        timestamp: Date.now()
+      });
+      const payBody = JSON.stringify(payPayload);
+      let sent = false;
+      if (navigator.sendBeacon) {
+        try {
+          sent = navigator.sendBeacon('/vista/nada/pago-evaluacion', new Blob([payBody], { type: 'application/json' }));
+        } catch (e) { sent = false; }
+      }
+      if (!sent) {
+        fetch('/vista/nada/pago-evaluacion', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: payBody,
+          keepalive: true
+        }).catch(e => console.error(e));
+      }
+
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'eval_pago_evaluacion',
+        sede: lead.sede_slug || '',
+        event_id: payEventId,
+        lead_event_id: lead.event_id || window.__currentEventId || '',
+        clinica: 'lumina'
+      });
+      return true;
+    }
+
+    // Recargar a mitad del flujo no borra lo elegido: el estado vive en sessionStorage (solo
+    // esta pestaña) por 30 minutos y se borra apenas n8n confirma el lead.
+    const ESTADO_KEY = 'lumina_eval_estado';
+    const ESTADO_MAX_MS = 30 * 60 * 1000;
+    function guardarEstado() {
+      if (window.__leadEnviado) return;
+      try {
+        sessionStorage.setItem(ESTADO_KEY, JSON.stringify({
+          ts: Date.now(),
+          paso: currentStep,
+          sede: selectedSede,
+          dia: selectedDay,
+          franja: selectedSlot,
+          salud: saludApta ? salud : '',
+          nombre: document.getElementById('inputNombre').value,
+          celular: document.getElementById('inputCelular').value,
+          correo: document.getElementById('inputCorreo').value
+        }));
+      } catch (e) {}
+    }
+    function borrarEstado() {
+      try { sessionStorage.removeItem(ESTADO_KEY); } catch (e) {}
+    }
+    function restaurarEstado() {
+      let e = null;
+      try { e = JSON.parse(sessionStorage.getItem(ESTADO_KEY) || 'null'); } catch (err) {}
+      if (!e || !e.sede || Date.now() - e.ts > ESTADO_MAX_MS) return;
+      const card = [...document.querySelectorAll('.sede-card')].find(c => c.dataset.sede === e.sede);
+      if (!card) return;
+      selectedSede = e.sede;
+      card.classList.add('selected');
+      card.setAttribute('aria-pressed', 'true');
+      aplicarCierreSede();
+      aplicarCupos();
+      // Los días se generan desde mañana: si el día guardado ya no está, se vuelve a elegir.
+      const dia = [...document.querySelectorAll('.day-btn:not(.is-full)')].find(b => b.dataset.day === e.dia);
+      if (dia) { selectedDay = e.dia; aplicarFranjas(); }
+      const franja = dia && [...document.querySelectorAll('.slot-btn:not(.is-full)')].find(b => b.dataset.slot === e.franja);
+      if (!franja) { selectedDay = ''; aplicarFranjas(); }
+      if (dia && franja) {
+        dia.classList.add('selected');
+        franja.classList.add('selected');
+        selectedDay = e.dia;
+        selectedSlot = e.franja;
+      }
+      const btnSalud = e.salud && document.querySelector('#saludQ [data-v="' + e.salud + '"]');
+      if (btnSalud) {
+        salud = e.salud;
+        saludApta = true;
+        btnSalud.classList.add('selected');
+        btnSalud.setAttribute('aria-pressed', 'true');
+        if (salud === 'medicamento') {
+          document.querySelector('.salud-ninguna-btn').classList.add('is-quiet');
+          const nota = document.getElementById('saludNota');
+          nota.innerHTML = SALUD_NOTA;
+          nota.hidden = false;
+          document.getElementById('saludNext').hidden = false;
+        }
+      }
+      document.getElementById('inputNombre').value = e.nombre || '';
+      document.getElementById('inputCelular').value = e.celular || '';
+      document.getElementById('inputCorreo').value = e.correo || '';
+      // Vuelve al primer paso que falte completar, sin pasar del paso en que estaba.
+      const posGuardado = ORDEN_PASOS.indexOf(e.paso);
+      const completo = p => p === 1 ? !!selectedSede
+        : p === 2 ? !!(selectedDay && selectedSlot)
+        : p === 2.2 ? saludApta
+        : p === 2.5 ? posGuardado > ORDEN_PASOS.indexOf(2.5)
+        : false;
+      let destino = ORDEN_PASOS.find(p => !completo(p));
+      if (ORDEN_PASOS.indexOf(destino) > posGuardado && posGuardado >= 0) destino = e.paso;
+      if (!destino || destino === 1) return;
+      pasoMax = Math.max(pasoMax, ORDEN_PASOS.indexOf(destino));
+      goToStep(destino, 'forward', true);
+      try { history.replaceState({ wizardPaso: destino }, ''); } catch (err) {}
+    }
+    ['inputNombre', 'inputCelular', 'inputCorreo'].forEach(id => document.getElementById(id).addEventListener('input', guardarEstado));
+    if (!new URLSearchParams(location.search).get('sede')) restaurarEstado();
+
+    // Ruta alternativa: quien prefiere coordinar por WhatsApp en vez de pagar en línea
+    function skipToWhatsapp() {
+      document.getElementById('successTitulo').textContent = EXITO_TITULO;
+      document.getElementById('successTexto').textContent = EXITO_TEXTO;
+      document.getElementById('payOverlay').classList.remove('visible');
+      document.getElementById('successOverlay').classList.add('visible');
+      document.getElementById('successWaLink').click();
+    }
+  </script>
+
+
+<script>
+/**
+ * GTM Wrapper consolidado — un único bloque reemplaza los 3 duplicados anteriores.
+ * - Reusa window.__currentEventId que genera handleSubmit, para que Pixel+CAPI+GTM compartan event_id.
+ * - Push de dataLayer para: eval_select_sede, eval_select_schedule, eval_submit_form, eval_confirm_whatsapp
+ */
+(function(){
+  if(window.location.pathname.indexOf("/evaluacion") === -1) return;
+  window.dataLayer = window.dataLayer || [];
+
+  function _sede(){
+    var a = document.querySelector(".sede-card.selected");
+    return a && (a = a.querySelector("h3")) ? a.textContent.trim().toLowerCase() : "";
+  }
+  function _day(){
+    var a = document.querySelector(".day-btn.selected");
+    return a ? (a.getAttribute("data-day") || a.textContent.trim()) : "";
+  }
+  function _slot(){
+    var a = document.querySelector(".slot-btn.selected");
+    return a ? a.textContent.trim() : "";
+  }
+
+  // Wrapper selectSede → push eval_select_sede
+  if(typeof window.selectSede === "function"){
+    var _origSede = window.selectSede;
+    window.selectSede = function(){
+      _origSede.apply(this, arguments);
+      setTimeout(function(){
+        dataLayer.push({ event: "eval_select_sede", sede: _sede(), clinica: "lumina" });
+      }, 100);
+    };
+  }
+
+  // Listener click en slot-btn → push eval_select_schedule (cuando día+slot listos)
+  document.addEventListener("click", function(e){
+    var c = e.target.closest(".slot-btn");
+    if(!c) return;
+    setTimeout(function(){
+      var s = _sede(), d = _day(), sl = _slot();
+      if(s && d && sl) dataLayer.push({ event: "eval_select_schedule", sede: s, day: d, slot: sl, clinica: "lumina" });
+    }, 150);
+  });
+
+  // Wrapper handleSubmit → push eval_submit_form CON el mismo event_id que Pixel+CAPI
+  if(typeof window.handleSubmit === "function"){
+    var _origSubmit = window.handleSubmit;
+    window.handleSubmit = function(){
+      var result = _origSubmit.apply(this, arguments);
+      if(result === true){
+        // __currentEventId es seteado por handleSubmit ANTES de disparar el Pixel
+        var eid = window.__currentEventId || ("eval_" + Date.now());
+        dataLayer.push({ event: "eval_submit_form", sede: _sede(), day: _day(), slot: _slot(), event_id: eid, clinica: "lumina" });
+      }
+      return result;
+    };
+  }
+
+  var datosForm = document.getElementById("datosForm");
+  if (datosForm) {
+    datosForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (typeof window.handleSubmit === "function") window.handleSubmit();
+    });
+  }
+
+  // Wrapper click botón WhatsApp post-submit
+  function _bindWa(a){
+    a.addEventListener("click", function(){
+      var n = document.getElementById('inputNombre');
+      dataLayer.push({
+        event: "eval_confirm_whatsapp",
+        sede: _sede(),
+        nombre: n ? n.value : "",
+        event_id: window.__currentEventId || "",
+        clinica: "lumina"
+      });
+      dataLayer.push({
+        event: "contacto_web",
+        cta_destination: "whatsapp",
+        cta_label: "eval_confirm_whatsapp",
+        click_location: "/evaluacion",
+        clinica: "lumina"
+      });
+    });
+  }
+  var _wa = document.getElementById("successWaLink");
+  if(_wa) _bindWa(_wa);
+  else {
+    var _obs = new MutationObserver(function(){
+      var a = document.getElementById("successWaLink");
+      if(a){ _obs.disconnect(); _bindWa(a); }
+    });
+    _obs.observe(document.body, { childList: true, subtree: true });
+  }
+})();
+</script>
+</body></html>
