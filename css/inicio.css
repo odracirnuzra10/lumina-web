@@ -96,3 +96,10 @@ h1,h2,h3{letter-spacing:-.022em}h2{font-size:clamp(30px,3vw,43px)}.top{border:0}
 .faq p a{color:var(--tinta)}.revisado{font-size:14.5px;max-width:86ch;margin-top:26px}
 .pie .in{grid-template-columns:1.2fr 1fr 1fr 1.2fr}.pie b.s{margin-top:22px}
 @media (max-width:860px){br.pc{display:none}.vi,.gu>div{grid-template-columns:minmax(0,1fr)}.vi .m{order:-1}.pie .in{grid-template-columns:1fr 1fr}}
+
+/* Familias de tecnologías en texto, bajo los paños */
+.fam{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 40px;padding:34px var(--gut) clamp(48px,6vw,90px)}
+.fam a{text-decoration:none}.fam h3{font-size:21px;margin-bottom:8px}.fam p{font-size:15.5px;line-height:1.55}
+.fam a:hover h3{color:var(--carmin)}
+@media (max-width:1100px){.fam{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.fam{grid-template-columns:minmax(0,1fr);gap:20px}}

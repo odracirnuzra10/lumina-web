@@ -99,14 +99,19 @@ def sitemap(pages, touched: set[str] | None = None):
 def image_sitemap():
     images = [
         ("/", "/img/hero-endojiwoo.webp", "Lurayen Benavides — caso real EndoJiwoo, Protocolo Lumina"),
+        ("/", "/img/panos/rostro.webp", "Zonas del rostro que se evalúan en Lumina: ojeras, manchas, textura, flacidez y papada"),
+        ("/", "/img/panos/c21-despues.webp", "Después del lifting facial de tercio medio e inferior, mujer de más de 50 años"),
+        ("/", "/img/panos/c20-despues.webp", "Después del lifting facial de tercio medio e inferior, mujer de 35 años"),
+        ("/", "/img/panos/c18-despues.webp", "Después del endolaser facial, firmeza y contorno"),
+        ("/", "/img/panos/castro.webp", "Dr. Eugenio Castro, médico estético de Protocolo Lumina"),
         ("/resultados", "/img/ana-antes.webp", "Ana Maria Rosales, 57 anos, antes del protocolo de lifting facial"),
         ("/resultados", "/img/ana-despues.webp", "Ana Maria Rosales, 57 anos, despues del protocolo de lifting facial"),
-        ("/", "/img/11.webp", "Antes y despues luminosidad, plan Eternal Gangnam"),
-        ("/", "/img/13.webp", "Antes y despues firmeza ovalo facial, Eternal Gangnam"),
-        ("/", "/img/15.webp", "Antes y despues textura e hidratacion, Armonia de Busan"),
-        ("/", "/img/19.webp", "Lifting facial masculino tercio medio e inferior, Eternal Gangnam"),
-        ("/", "/img/20.webp", "Lifting facial mujer 35 anos, Eternal Gangnam"),
-        ("/", "/img/21.webp", "Lifting tercio medio e inferior mujer 50+, Armonia de Busan"),
+        ("/resultados", "/img/11.webp", "Antes y despues luminosidad, plan Eternal Gangnam"),
+        ("/resultados", "/img/13.webp", "Antes y despues firmeza ovalo facial, Eternal Gangnam"),
+        ("/resultados", "/img/15.webp", "Antes y despues textura e hidratacion, Armonia de Busan"),
+        ("/resultados", "/img/19.webp", "Lifting facial masculino tercio medio e inferior, Eternal Gangnam"),
+        ("/resultados", "/img/20.webp", "Lifting facial mujer 35 anos, Eternal Gangnam"),
+        ("/resultados", "/img/21.webp", "Lifting tercio medio e inferior mujer 50+, Armonia de Busan"),
     ]
     by_loc: OrderedDict[str, list[tuple[str, str]]] = OrderedDict()
     for page, img, cap in images:
