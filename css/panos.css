@@ -1,9 +1,10 @@
 /* Estilo «Paños» para planes, resultados, tratamientos y franquicia. Va al final del <head>,
    después de los estilos propios de cada página. Sin palabras resaltadas, sin cursivas
    ni mayúsculas espaciadas; el índigo lleva trama de tela, igual que en la portada. */
-:root{--tela:url(/img/panos/trama.png)}
+:root{--tela:url(/img/panos/trama.png);--ink-body:#434a5c;--ink-soft:#5f677a;--ink-subtle:#5f677a;--body-dark:rgba(236,240,247,.88);--subtle-dark:rgba(236,240,247,.78)}
 body{background:#fff;font-size:17px;line-height:1.62;-webkit-font-smoothing:auto}
 h1,h2,h3,h4,.plan-name,.plan-name-dark,.sec-title,.sec-title-light,.tcard-name,.family-title,.cta-title{letter-spacing:-.02em!important;text-wrap:balance}
+h1,h2,h3{font-weight:400!important}
 h1 em,h2 em,h3 em,.stat-num em,.testi-text,.tcard-sub,.tier-legend-note,.testi em{font-style:normal!important}
 h1 em,h2 em,h3 em{color:inherit!important}
 /* etiquetas y botones en minúscula normal */
@@ -38,7 +39,7 @@ nav.nav{padding-left:0;padding-right:0}
 .plan-cta-btn:hover,.btn-ink:hover,.modal-cta:hover,.intro-cta:hover,.nav-cta:hover,.mob-menu-cta:hover,.nav .btn--nav:hover{background:#7f1522!important}
 .btn-rose,.plan-cta-rose,.hero .btn,.slab .btn,.form-sec .btn,.sticky .btn{color:#1b2235!important}
 .btn-rose:hover,.plan-cta-rose:hover,.hero .btn:hover,.slab .btn:hover,.form-sec .btn:hover,.sticky .btn:hover{background:#f3d8cf!important;color:#1b2235!important}
-.sticky-wa{left:0;right:0;bottom:0;justify-content:center;font-size:17px!important;font-weight:600!important;padding:17px 20px calc(17px + env(safe-area-inset-bottom,0px))!important;box-shadow:none!important}
+.sticky-wa{left:0!important;right:0!important;bottom:0!important;width:auto!important;height:auto!important;border-radius:0!important;background:#a3202f!important;color:#fff!important;transform:none!important;justify-content:center;gap:0;font-size:17px!important;font-weight:600!important;padding:17px 20px calc(17px + env(safe-area-inset-bottom,0px))!important;box-shadow:none!important}
 /* tarjetas rectas, sin sombras */
 .plan-stage,.modal-stage,.tier-legend,.intensity-legend,.tcard,.carousel-slide,.case-panel{border-radius:0!important;box-shadow:none!important}
 .tcard:hover,.mod:hover,.btn:hover,.btn-rose:hover{transform:none!important}
@@ -47,9 +48,20 @@ nav.nav{padding-left:0;padding-right:0}
 .comp-table th{font-size:15px!important;font-weight:600}
 .sessions-row td,.price-row td{font-size:16px!important;opacity:1!important}
 .testi-stars,.stars{color:#1b2235}
+/* textos que quedaban muy claros */
+.aeo-eeat,.tcard-sub,.cta-row p,.cta-note,.disclaimer,.modal-trust,.modal-desc,.modal-treat,.carousel-text p,.carousel-seo p,.testi-text{letter-spacing:0!important}
+.aeo-eeat{color:#5f677a!important;font-size:14.5px!important}.tcard-sub,.cta-row p,.cta-note{font-size:15.5px!important}.cta-note{margin-left:auto;margin-right:auto}
+.page-header .disclaimer{color:rgba(236,240,247,.78);font-size:14.5px}.carousel-text p,.carousel-seo p,.testi-text,.modal-desc,.modal-treat{color:#434a5c!important}
 /* pie */
+.footer-wrap{background:#1b2235!important}.footer-tagline{display:none}
+.footer-wrap a,.foot a{color:rgba(236,240,247,.86);text-decoration:none}.footer-wrap a:hover,.foot a:hover{text-decoration:underline}
+.footer-inner a:not(.footer-links a){display:block;margin-bottom:10px}.foot-copy{letter-spacing:0!important}
+.footer-col-title{color:#fff!important}.footer-copy{color:rgba(236,240,247,.72)}
+
 .footer-wrap,.foot{border-top:0!important}
 .footer-links a,.footer-inner a,.foot-c,.foot-c a{font-size:15.5px!important;font-weight:400!important}
 .footer-tagline,.foot-legal{font-size:15.5px!important;font-weight:400!important;opacity:1}
 p,li,.foot-c,.proof-d,.fig-l,.mod-d,.mod-note,.li-d,.pre-d{font-weight:400}
-@media (max-width:900px){nav#mainNav,nav#mainNav.scrolled,nav#topnav,nav#topnav.scrolled{padding:10px 20px}.nav-logo img{width:96px}.footer-bottom-inner{padding-bottom:84px!important}}
+.sticky-wa svg{display:none}
+@media (min-width:901px){.sticky-wa{display:none!important}}
+@media (max-width:900px){.sticky-wa{display:flex!important}nav#mainNav,nav#mainNav.scrolled,nav#topnav,nav#topnav.scrolled{padding:10px 20px}.nav-logo img{width:96px}.footer-bottom-inner{padding-bottom:84px!important}}

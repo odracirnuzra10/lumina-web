@@ -6,7 +6,7 @@
 *{box-sizing:border-box;min-width:0;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
 body{background:var(--blanco);color:var(--texto);font:400 17px/1.62 var(--letra);overflow-x:clip}
-img{display:block;width:100%;max-width:100%;object-fit:cover}
+img{display:block;width:100%;height:auto;max-width:100%;object-fit:cover}
 h1,h2,h3{font-family:var(--titulo);font-weight:400;color:var(--tinta);text-wrap:balance}
 h1{font-size:clamp(39px,5vw,72px);line-height:1.12;letter-spacing:-.025em}
 h2{font-size:clamp(31px,3.5vw,50px);line-height:1.16;letter-spacing:-.02em}
@@ -95,4 +95,4 @@ h1,h2,h3{letter-spacing:-.022em}h2{font-size:clamp(30px,3vw,43px)}.top{border:0}
 .gu{padding:0 var(--gut) clamp(70px,9vw,140px)}.gu>div{display:grid;grid-template-columns:7fr 5fr;gap:34px clamp(30px,5vw,80px);margin-top:20px}.gu ul{list-style:none;padding:0}.gu li a{display:block;padding:13px 0;border-top:1px solid rgba(27,34,53,.22);color:var(--tinta);text-decoration:none;font-size:17.5px}.gu li a:hover{text-decoration:underline;text-underline-offset:4px}
 .faq p a{color:var(--tinta)}.revisado{font-size:14.5px;max-width:86ch;margin-top:26px}
 .pie .in{grid-template-columns:1.2fr 1fr 1fr 1.2fr}.pie b.s{margin-top:22px}
-@media (max-width:860px){.vi,.gu>div{grid-template-columns:minmax(0,1fr)}.vi .m{order:-1}.pie .in{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){br.pc{display:none}.vi,.gu>div{grid-template-columns:minmax(0,1fr)}.vi .m{order:-1}.pie .in{grid-template-columns:1fr 1fr}}
