@@ -1,0 +1,55 @@
+/* Estilo «Paños» para planes, resultados, tratamientos y franquicia. Va al final del <head>,
+   después de los estilos propios de cada página. Sin palabras resaltadas, sin cursivas
+   ni mayúsculas espaciadas; el índigo lleva trama de tela, igual que en la portada. */
+:root{--tela:url(/img/panos/trama.png)}
+body{background:#fff;font-size:17px;line-height:1.62;-webkit-font-smoothing:auto}
+h1,h2,h3,h4,.plan-name,.plan-name-dark,.sec-title,.sec-title-light,.tcard-name,.family-title,.cta-title{letter-spacing:-.02em!important;text-wrap:balance}
+h1 em,h2 em,h3 em,.stat-num em,.testi-text,.tcard-sub,.tier-legend-note,.testi em{font-style:normal!important}
+h1 em,h2 em,h3 em{color:inherit!important}
+/* etiquetas y botones en minúscula normal */
+.nav-links a,.nav-cta,.page-pretitle-light,.pretitle,.pretitle-light,.cat-tag,.cat-tag-light,.plan-badge,.plan-sessions,.plan-sessions-dark,.stage-title,.modal-pre,.modal-sessions,.modal-treats-label,.modal-stage-title,.plan-tier,.tier-pill,.tier-legend-title,.intensity-legend-title,.plan-cta-btn,.plan-cta-outline,.plan-cta-rose,.btn-ink,.btn-rose,.btn-ghost,.modal-cta,.sticky-wa,.footer-col-title,.mob-menu-link,.mob-menu-cta,.comp-table th,.case-label,.case-order,.carousel-tag,.stat-label,.testi-plan,.hero-eyebrow,.stat-item .lbl,.intro-cta,.family-marker,.tcard-eyebrow,.tcard-meta-row dt,.eyebrow,.shead-ix span,.btn,.nav-tag,.nav-back,.fig-u,.mod-flag,.mod-k,.mod-count,.incl-k,.blk-h span,.op-badge,.honest-k,.paycard-k,.f label{text-transform:none!important;letter-spacing:0!important}
+.page-pretitle-light,.pretitle,.pretitle-light,.cat-tag,.cat-tag-light,.plan-sessions,.plan-sessions-dark,.stage-title,.modal-treats-label,.modal-stage-title,.tier-legend-title,.intensity-legend-title,.footer-col-title,.hero-eyebrow,.family-marker,.eyebrow,.shead-ix span,.fig-u,.mod-k,.mod-count,.incl-k,.op-badge,.honest-k,.paycard-k,.f label{font-size:15px!important;font-weight:500!important;opacity:1!important}
+.plan-tier,.tier-pill{font-size:14.5px!important;font-weight:500!important;border-radius:0!important}
+.modal-pre,.modal-sessions,.modal-trust,.plan-badge,.tcard-eyebrow,.stat-item .lbl,.tcard-meta-row dt,.mod-flag,.foot-copy,.footer-copy,.sticky-t,.nav-tag{font-size:14px!important;opacity:1!important}
+.hero-eyebrow,.tcard-eyebrow{background:none!important;padding:0!important}
+/* adornos que ya no van */
+.river,.header-kr-bg,.header-kr-watermark,.hero-kr-bg,.hero-kr,.slab-kr,.hero-star,.mukseo,.foot-kr,.footer-kr,.footer-symbol,.shead-ix svg,.hanji::after,.page-header::before,.testi::before,.carousel-seo h2::before,.carousel-seo h3::before{display:none!important}
+/* cabecera blanca, igual en todas */
+nav#mainNav,nav#mainNav.scrolled,nav#topnav,nav#topnav.scrolled,nav.nav{background:#fff!important;border-bottom:1px solid rgba(27,34,53,.12);padding:12px max(5vw,20px);backdrop-filter:none;-webkit-backdrop-filter:none}
+nav.nav{padding-left:0;padding-right:0}
+.nav-logo img{width:110px;height:auto;display:block}
+.nav-links{gap:30px}
+.nav-links a,nav.scrolled .nav-links a{font-size:16px!important;color:#1b2235!important}
+.nav-links a:hover,.nav-links a.active{text-decoration:underline!important;text-decoration-thickness:1.5px!important;text-underline-offset:6px}
+.nav-cta{font-size:16px!important;font-weight:600;padding:13px 22px!important;border-radius:0!important;letter-spacing:0!important}
+.hamburger span,nav.scrolled .hamburger span{background:#1b2235!important;height:2px}
+.mob-menu{background:#fff!important}
+.mob-menu-link{font-family:'Gowun Batang',serif!important;font-size:27px!important;color:#1b2235!important;font-weight:400!important}
+.mob-menu-cta{font-size:17px!important;font-weight:600!important;border-radius:0!important}
+.nav-tag{color:#434a5c!important;border-left-color:rgba(27,34,53,.2)!important}
+.nav-back{color:#1b2235!important;font-size:16px!important}
+/* paño índigo */
+.page-header,.sec-dark,.stats-section,.cta-final,.family.bg-dark,.hero:not(section),.slab,.form-sec,.mod--best,.paycard--in{background-image:var(--tela)}
+.page-header{border-bottom:0!important}
+.plan-card-dark{background:rgba(27,34,53,.28)}.plan-card-dark:hover,.plan-card-dark.featured{background:rgba(27,34,53,.42)}
+/* botones */
+.plan-cta-btn,.plan-cta-outline,.plan-cta-rose,.btn-ink,.btn-rose,.btn-ghost,.modal-cta,.intro-cta,.btn{font-size:16.5px!important;font-weight:600!important;border-radius:0!important}
+.plan-cta-btn,.btn-ink,.modal-cta,.intro-cta,.nav-cta,.mob-menu-cta,.nav .btn--nav{background:#a3202f!important;color:#fff!important}
+.plan-cta-btn:hover,.btn-ink:hover,.modal-cta:hover,.intro-cta:hover,.nav-cta:hover,.mob-menu-cta:hover,.nav .btn--nav:hover{background:#7f1522!important}
+.btn-rose,.plan-cta-rose,.hero .btn,.slab .btn,.form-sec .btn,.sticky .btn{color:#1b2235!important}
+.btn-rose:hover,.plan-cta-rose:hover,.hero .btn:hover,.slab .btn:hover,.form-sec .btn:hover,.sticky .btn:hover{background:#f3d8cf!important;color:#1b2235!important}
+.sticky-wa{left:0;right:0;bottom:0;justify-content:center;font-size:17px!important;font-weight:600!important;padding:17px 20px calc(17px + env(safe-area-inset-bottom,0px))!important;box-shadow:none!important}
+/* tarjetas rectas, sin sombras */
+.plan-stage,.modal-stage,.tier-legend,.intensity-legend,.tcard,.carousel-slide,.case-panel{border-radius:0!important;box-shadow:none!important}
+.tcard:hover,.mod:hover,.btn:hover,.btn-rose:hover{transform:none!important}
+.carousel-slide,.carousel-slide:nth-child(even){background:#fff}
+.stage-item,.modal-treat,.modal-desc,.comp-table td{font-size:16px!important;font-weight:400!important}
+.comp-table th{font-size:15px!important;font-weight:600}
+.sessions-row td,.price-row td{font-size:16px!important;opacity:1!important}
+.testi-stars,.stars{color:#1b2235}
+/* pie */
+.footer-wrap,.foot{border-top:0!important}
+.footer-links a,.footer-inner a,.foot-c,.foot-c a{font-size:15.5px!important;font-weight:400!important}
+.footer-tagline,.foot-legal{font-size:15.5px!important;font-weight:400!important;opacity:1}
+p,li,.foot-c,.proof-d,.fig-l,.mod-d,.mod-note,.li-d,.pre-d{font-weight:400}
+@media (max-width:900px){nav#mainNav,nav#mainNav.scrolled,nav#topnav,nav#topnav.scrolled{padding:10px 20px}.nav-logo img{width:96px}.footer-bottom-inner{padding-bottom:84px!important}}
