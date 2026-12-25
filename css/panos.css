@@ -56,7 +56,7 @@ nav.nav{padding-left:0;padding-right:0}
 .footer-wrap{background:#1b2235!important}.footer-tagline{display:none}
 .footer-wrap a,.foot a{color:rgba(236,240,247,.86);text-decoration:none}.footer-wrap a:hover,.foot a:hover{text-decoration:underline}
 .footer-inner a:not(.footer-links a){display:block;margin-bottom:10px}.foot-copy{letter-spacing:0!important}
-.footer-col-title{color:#fff!important}.footer-copy{color:rgba(236,240,247,.72)}
+.footer-col-title{color:#fff!important}.footer-copy{color:rgba(236,240,247,.78)!important}
 
 .footer-wrap,.foot{border-top:0!important}
 .footer-links a,.footer-inner a,.foot-c,.foot-c a{font-size:15.5px!important;font-weight:400!important}
