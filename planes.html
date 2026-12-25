@@ -22,7 +22,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="dns-prefetch" href="https://connect.facebook.net">
 <link rel="dns-prefetch" href="https://www.clarity.ms">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;600&family=Gowun+Batang&display=swap" rel="stylesheet">
 
 <!-- Meta Pixel + Clarity (non-blocking) -->
 <script>
@@ -70,14 +71,14 @@ window.addEventListener('load', function() {
 <style>
 *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
 :root {
-  --rose:#E8B4B8; --rose-deep:#C48B90; --rose-light:#F2CDD0; --rose-ink:#8E4F55;
-  --void:#0E0E0E; --onyx:#141414; --cloud:#F0EEE9;
-  --petal:#FBF6F4; --cream:#FAF7F4; --mid:#F4EEEB;
-  --ink:#1E1818; --ink-body:rgba(30,24,24,0.78); --ink-subtle:rgba(30,24,24,0.42);
-  --body-dark:rgba(240,238,233,0.78); --subtle-dark:rgba(240,238,233,0.42);
+  --rose:#E9BFB2; --rose-deep:#A85B4D; --rose-light:#F1DAD3; --rose-ink:#8A4336;
+  --void:#2A3A63; --onyx:#1B2235; --cloud:#F3F5F9;
+  --petal:#FFFFFF; --cream:#FFFFFF; --mid:#F1F4F6;
+  --ink:#1B2235; --ink-body:rgba(27,34,53,0.78); --ink-subtle:rgba(27,34,53,0.42);
+  --body-dark:rgba(236,240,247,0.78); --subtle-dark:rgba(236,240,247,0.42);
 }
 html { scroll-behavior:smooth; }
-body { font-family:'Sora',sans-serif; background:var(--petal); color:var(--ink); -webkit-font-smoothing:antialiased; overflow-x:hidden; font-size:17px; line-height:1.75; }
+body { font-family:'Gothic A1',sans-serif; background:var(--petal); color:var(--ink); -webkit-font-smoothing:antialiased; overflow-x:hidden; font-size:17px; line-height:1.75; }
 
 /* ── NAV DUAL-STATE ── */
 nav {
@@ -87,9 +88,9 @@ nav {
   border-bottom:1px solid transparent;
 }
 nav.scrolled {
-  background:rgba(251,246,244,0.96); backdrop-filter:blur(20px);
+  background:rgba(255,255,255,0.96); backdrop-filter:blur(20px);
   padding:14px 48px;
-  border-bottom:1px solid rgba(196,139,144,0.15);
+  border-bottom:1px solid rgba(27,34,53,0.15);
 }
 .nav-logo svg { width:140px; height:auto; display:block; }
 .logo-dark { display:block; }
@@ -100,22 +101,22 @@ nav.scrolled .logo-light { display:block; }
 .nav-links { display:flex; gap:36px; list-style:none; }
 .nav-links a {
   font-size:12px; letter-spacing:2.4px; text-transform:uppercase;
-  color:rgba(240,238,233,0.85); text-decoration:none; font-weight:500; transition:color 0.3s;
+  color:rgba(236,240,247,0.85); text-decoration:none; font-weight:500; transition:color 0.3s;
 }
-nav.scrolled .nav-links a { color:rgba(30,24,24,0.62); }
+nav.scrolled .nav-links a { color:rgba(27,34,53,0.62); }
 .nav-links a:hover { color:var(--rose); }
 nav.scrolled .nav-links a:hover { color:var(--rose-ink); }
 .nav-links a.active { color:var(--rose); }
 nav.scrolled .nav-links a.active { color:var(--rose-ink); }
 
 .nav-cta {
-  font-family:'Sora',sans-serif; font-size:12px; font-weight:600; letter-spacing:1.8px;
-  text-transform:uppercase; color:#fff; background:#2E7D52; border:none;
+  font-family:'Gothic A1',sans-serif; font-size:12px; font-weight:600; letter-spacing:1.8px;
+  text-transform:uppercase; color:#fff; background:#A3202F; border:none;
   padding:13px 26px; cursor:pointer; text-decoration:none; display:inline-block; transition:background 0.3s; border-radius:2px;
 }
-nav.scrolled .nav-cta { color:#fff; background:#2E7D52; }
-nav.scrolled .nav-cta:hover { background:#246B44; }
-.nav-cta:hover { background:#246B44; color:#fff; }
+nav.scrolled .nav-cta { color:#fff; background:#A3202F; }
+nav.scrolled .nav-cta:hover { background:#7F1522; }
+.nav-cta:hover { background:#7F1522; color:#fff; }
 
 .hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; z-index:1100; position:relative; }
 .hamburger span { width:22px; height:1px; background:var(--cloud); display:block; transition:all 0.3s; }
@@ -133,7 +134,7 @@ nav.scrolled .hamburger span { background:var(--ink); }
 .page-header::before {
   content:'아름다움'; position:absolute; top:50%; left:50%;
   transform:translate(-50%,-50%);
-  font-size:clamp(80px,14vw,200px); color:rgba(232,180,184,0.025);
+  font-size:clamp(80px,14vw,200px); color:rgba(233,191,178,0.025);
   pointer-events:none; white-space:nowrap; user-select:none;
 }
 .page-pretitle-light {
@@ -141,7 +142,7 @@ nav.scrolled .hamburger span { background:var(--ink); }
   color:var(--rose); opacity:0.82; margin-bottom:20px; display:block; font-weight:600;
 }
 .page-title-light {
-  font-family:'Playfair Display',serif; font-size:clamp(30px,5vw,62px);
+  font-family:'Gowun Batang',serif; font-size:clamp(30px,5vw,62px);
   font-weight:400; color:var(--cloud); line-height:1.1; margin-bottom:18px;
 }
 .page-title-light em { font-style:italic; color:var(--rose); }
@@ -159,7 +160,7 @@ nav.scrolled .hamburger span { background:var(--ink); }
   display:flex; align-items:center; gap:20px; margin-bottom:48px;
 }
 .cat-label-row::after {
-  content:''; flex:1; height:1px; background:rgba(196,139,144,0.18);
+  content:''; flex:1; height:1px; background:rgba(27,34,53,0.18);
 }
 .cat-tag {
   font-size:12px; letter-spacing:2.8px; text-transform:uppercase;
@@ -170,7 +171,7 @@ nav.scrolled .hamburger span { background:var(--ink); }
   color:var(--rose); font-weight:700; white-space:nowrap; opacity:0.9;
 }
 .cat-label-row-light { display:flex; align-items:center; gap:20px; margin-bottom:48px; }
-.cat-label-row-light::after { content:''; flex:1; height:1px; background:rgba(232,180,184,0.1); }
+.cat-label-row-light::after { content:''; flex:1; height:1px; background:rgba(233,191,178,0.1); }
 
 /* ── SECTION BACKGROUNDS ── */
 .sec-light  { background:var(--petal); padding:80px 48px 100px; }
@@ -178,15 +179,15 @@ nav.scrolled .hamburger span { background:var(--ink); }
 .sec-dark   { background:var(--void);  padding:80px 48px 100px; }
 .container  { max-width:1280px; margin:0 auto; }
 .sec-head   { margin-bottom:52px; }
-.sec-title  { font-family:'Playfair Display',serif; font-size:clamp(22px,3vw,38px); font-weight:400; color:var(--ink); margin-bottom:10px; }
-.sec-title-light { font-family:'Playfair Display',serif; font-size:clamp(22px,3vw,38px); font-weight:400; color:var(--cloud); margin-bottom:10px; }
+.sec-title  { font-family:'Gowun Batang',serif; font-size:clamp(22px,3vw,38px); font-weight:400; color:var(--ink); margin-bottom:10px; }
+.sec-title-light { font-family:'Gowun Batang',serif; font-size:clamp(22px,3vw,38px); font-weight:400; color:var(--cloud); margin-bottom:10px; }
 .sec-desc   { font-size:16px; color:var(--ink-body); font-weight:400; line-height:1.7; max-width:580px; }
 .sec-desc-light { font-size:16px; color:var(--body-dark); font-weight:400; line-height:1.7; max-width:580px; }
 
 /* ── PLAN CARDS — LIGHT ── */
 .plan-grid {
   display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
-  gap:1px; background:rgba(196,139,144,0.15); border:1px solid rgba(196,139,144,0.15);
+  gap:1px; background:rgba(27,34,53,0.15); border:1px solid rgba(27,34,53,0.15);
 }
 .plan-card {
   background:var(--petal); padding:36px 28px; cursor:pointer;
@@ -200,7 +201,7 @@ nav.scrolled .hamburger span { background:var(--ink); }
 .plan-grid-5 {
   display:grid;
   grid-template-columns:repeat(6,1fr);
-  gap:1px; background:rgba(196,139,144,0.15); border:1px solid rgba(196,139,144,0.15);
+  gap:1px; background:rgba(27,34,53,0.15); border:1px solid rgba(27,34,53,0.15);
 }
 .plan-grid-5 .plan-card:nth-child(1) { grid-column:span 3; }
 .plan-grid-5 .plan-card:nth-child(2) { grid-column:span 3; }
@@ -213,21 +214,21 @@ nav.scrolled .hamburger span { background:var(--ink); }
   font-size:8px; letter-spacing:2px; text-transform:uppercase;
   color:#fff; background:var(--rose-deep); padding:4px 10px; font-weight:600;
 }
-.plan-name  { font-family:'Playfair Display',serif; font-size:26px; font-weight:500; color:var(--ink); margin-bottom:6px; letter-spacing:-.01em; }
+.plan-name  { font-family:'Gowun Batang',serif; font-size:26px; font-weight:500; color:var(--ink); margin-bottom:6px; letter-spacing:-.01em; }
 .plan-sessions { font-size:12px; letter-spacing:1.8px; color:var(--rose-ink); text-transform:uppercase; margin-bottom:20px; display:block; font-weight:600; }
-.plan-price { font-family:'Playfair Display',serif; font-size:34px; font-weight:500; color:var(--ink); margin-bottom:16px; letter-spacing:-.01em; }
+.plan-price { font-family:'Gowun Batang',serif; font-size:34px; font-weight:500; color:var(--ink); margin-bottom:16px; letter-spacing:-.01em; }
 .plan-price .desde, .plan-price-dark .desde, .modal-price .desde {
-  font-family:'Sora',sans-serif; font-size:13px; font-weight:400; letter-spacing:0; margin-right:4px;
+  font-family:'Gothic A1',sans-serif; font-size:13px; font-weight:400; letter-spacing:0; margin-right:4px;
 }
-.plan-price sup { font-size:15px; font-family:'Sora',sans-serif; font-weight:400; }
-.plan-desc  { font-size:16px; line-height:1.65; color:rgba(30,24,24,0.78); font-weight:400; margin-bottom:24px; }
+.plan-price sup { font-size:15px; font-family:'Gothic A1',sans-serif; font-weight:400; }
+.plan-desc  { font-size:16px; line-height:1.65; color:rgba(27,34,53,0.78); font-weight:400; margin-bottom:24px; }
 .plan-treats { display:flex; flex-direction:column; gap:7px; margin-bottom:26px; }
-.plan-treat { font-size:14.5px; line-height:1.55; color:rgba(30,24,24,0.82); display:flex; align-items:flex-start; gap:10px; font-weight:400; }
+.plan-treat { font-size:14.5px; line-height:1.55; color:rgba(27,34,53,0.82); display:flex; align-items:flex-start; gap:10px; font-weight:400; }
 .plan-treat::before { content:''; width:4px; height:4px; background:var(--rose-deep); opacity:0.55; border-radius:50%; flex-shrink:0; margin-top:0.65em; }
 .plan-stages { display:grid; gap:12px; margin-bottom:26px; }
 .plan-stage {
   padding:14px 14px 13px;
-  border:1px solid rgba(196,139,144,0.18);
+  border:1px solid rgba(27,34,53,0.18);
   background:rgba(255,255,255,0.36);
   border-radius:6px;
 }
@@ -237,18 +238,18 @@ nav.scrolled .hamburger span { background:var(--ink); }
   text-transform:uppercase; color:var(--rose-deep); font-weight:700;
 }
 .stage-list { display:flex; flex-direction:column; gap:5px; }
-.stage-item { font-size:15px; line-height:1.5; color:rgba(30,24,24,0.82); font-weight:400; }
+.stage-item { font-size:15px; line-height:1.5; color:rgba(27,34,53,0.82); font-weight:400; }
 .plan-cta-btn {
-  font-family:'Sora',sans-serif; font-size:13px; font-weight:600; letter-spacing:1.8px;
+  font-family:'Gothic A1',sans-serif; font-size:13px; font-weight:600; letter-spacing:1.8px;
   text-transform:uppercase; color:#fff; background:var(--ink); border:none;
   padding:16px 0; cursor:pointer; text-decoration:none; display:block;
   text-align:center; width:100%; transition:background 0.3s; border-radius:2px;
 }
 .plan-cta-btn:hover { background:var(--rose-deep); }
 .plan-cta-outline {
-  font-family:'Sora',sans-serif; font-size:13px; font-weight:500; letter-spacing:1.8px;
+  font-family:'Gothic A1',sans-serif; font-size:13px; font-weight:500; letter-spacing:1.8px;
   text-transform:uppercase; color:var(--ink); background:transparent;
-  border:1.5px solid rgba(30,24,24,0.22); padding:14px 0; cursor:pointer;
+  border:1.5px solid rgba(27,34,53,0.22); padding:14px 0; cursor:pointer;
   text-decoration:none; display:block; text-align:center; width:100%;
   transition:border-color 0.3s, color 0.3s; border-radius:2px;
 }
@@ -257,30 +258,30 @@ nav.scrolled .hamburger span { background:var(--ink); }
 /* ── PLAN CARDS — DARK ── */
 .plan-grid-dark {
   display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
-  gap:1px; background:rgba(232,180,184,0.07); border:1px solid rgba(232,180,184,0.07);
+  gap:1px; background:rgba(233,191,178,0.07); border:1px solid rgba(233,191,178,0.07);
 }
 .plan-card-dark {
   background:var(--void); padding:36px 28px; cursor:pointer;
   transition:background 0.3s; position:relative;
 }
-.plan-card-dark:hover { background:#161616; }
-.plan-card-dark.featured { background:#161616; }
-.plan-name-dark { font-family:'Playfair Display',serif; font-size:26px; font-weight:500; color:var(--cloud); margin-bottom:6px; letter-spacing:-.01em; }
+.plan-card-dark:hover { background:#33446F; }
+.plan-card-dark.featured { background:#33446F; }
+.plan-name-dark { font-family:'Gowun Batang',serif; font-size:26px; font-weight:500; color:var(--cloud); margin-bottom:6px; letter-spacing:-.01em; }
 .plan-sessions-dark { font-size:12px; letter-spacing:1.8px; color:var(--rose); opacity:0.9; text-transform:uppercase; margin-bottom:20px; display:block; font-weight:600; }
-.plan-price-dark { font-family:'Playfair Display',serif; font-size:34px; font-weight:500; color:var(--cloud); margin-bottom:16px; letter-spacing:-.01em; }
-.plan-price-dark sup { font-size:15px; font-family:'Sora',sans-serif; font-weight:400; }
-.plan-desc-dark { font-size:16px; line-height:1.65; color:rgba(240,238,233,0.82); font-weight:400; margin-bottom:28px; }
+.plan-price-dark { font-family:'Gowun Batang',serif; font-size:34px; font-weight:500; color:var(--cloud); margin-bottom:16px; letter-spacing:-.01em; }
+.plan-price-dark sup { font-size:15px; font-family:'Gothic A1',sans-serif; font-weight:400; }
+.plan-desc-dark { font-size:16px; line-height:1.65; color:rgba(236,240,247,0.82); font-weight:400; margin-bottom:28px; }
 .plan-treats-dark { display:flex; flex-direction:column; gap:7px; margin-bottom:26px; }
-.plan-treat-dark { font-size:14.5px; line-height:1.55; color:rgba(240,238,233,0.85); display:flex; align-items:flex-start; gap:10px; font-weight:400; }
+.plan-treat-dark { font-size:14.5px; line-height:1.55; color:rgba(236,240,247,0.85); display:flex; align-items:flex-start; gap:10px; font-weight:400; }
 .plan-treat-dark::before { content:''; width:4px; height:4px; background:var(--rose); opacity:0.45; border-radius:50%; flex-shrink:0; margin-top:0.65em; }
 .plan-card-dark .plan-stage {
-  border-color:rgba(232,180,184,0.14);
+  border-color:rgba(233,191,178,0.14);
   background:rgba(255,255,255,0.035);
 }
 .plan-card-dark .stage-title { color:var(--rose); opacity:0.78; }
-.plan-card-dark .stage-item { color:rgba(240,238,233,0.85); }
+.plan-card-dark .stage-item { color:rgba(236,240,247,0.85); }
 .plan-cta-rose {
-  font-family:'Sora',sans-serif; font-size:13px; font-weight:600; letter-spacing:1.8px;
+  font-family:'Gothic A1',sans-serif; font-size:13px; font-weight:600; letter-spacing:1.8px;
   text-transform:uppercase; color:var(--void); background:var(--rose); border:none;
   padding:16px 0; cursor:pointer; text-decoration:none;
   display:block; text-align:center; width:100%; transition:background 0.3s; border-radius:2px;
@@ -291,7 +292,7 @@ nav.scrolled .hamburger span { background:var(--ink); }
 /* ── DESPIG 2-CARD LAYOUT ── */
 .plan-grid-2 {
   display:grid; grid-template-columns:1fr 1fr;
-  gap:1px; background:rgba(196,139,144,0.15); border:1px solid rgba(196,139,144,0.15);
+  gap:1px; background:rgba(27,34,53,0.15); border:1px solid rgba(27,34,53,0.15);
 }
 
 /* ── CTA ROW ── */
@@ -299,14 +300,14 @@ nav.scrolled .hamburger span { background:var(--ink); }
 .cta-row p { font-size:14px; color:var(--ink-subtle); letter-spacing:.6px; margin-bottom:22px; }
 .cta-row-dark p { color:var(--subtle-dark); }
 .btn-ink {
-  font-family:'Sora',sans-serif; font-size:14px; font-weight:600; letter-spacing:1.8px;
+  font-family:'Gothic A1',sans-serif; font-size:14px; font-weight:600; letter-spacing:1.8px;
   text-transform:uppercase; color:#fff; background:var(--ink); border:none;
   padding:18px 42px; cursor:pointer; text-decoration:none;
   display:inline-flex; align-items:center; gap:10px; transition:background 0.3s; border-radius:2px;
 }
 .btn-ink:hover { background:var(--rose-deep); }
 .btn-rose {
-  font-family:'Sora',sans-serif; font-size:14px; font-weight:600; letter-spacing:1.8px;
+  font-family:'Gothic A1',sans-serif; font-size:14px; font-weight:600; letter-spacing:1.8px;
   text-transform:uppercase; color:var(--void); background:var(--rose); border:none;
   padding:18px 42px; cursor:pointer; text-decoration:none;
   display:inline-flex; align-items:center; gap:10px; transition:background 0.3s; border-radius:2px;
@@ -333,20 +334,20 @@ nav.scrolled .hamburger span { background:var(--ink); }
 .tier-legend {
   display:flex; flex-direction:column; gap:12px;
   margin:36px auto 0; padding:20px 24px;
-  background:rgba(251,246,244,0.06); border:1px solid rgba(232,180,184,0.18);
+  background:rgba(255,255,255,0.06); border:1px solid rgba(233,191,178,0.18);
   border-radius:6px;
   max-width:780px; text-align:left;
 }
 .tier-legend-title {
   font-size:12px; letter-spacing:2px; text-transform:uppercase;
-  color:rgba(240,238,233,0.75); font-weight:700;
+  color:rgba(236,240,247,0.75); font-weight:700;
 }
 .tier-legend-pills {
   display:flex; flex-wrap:wrap; gap:10px;
 }
 .tier-legend .plan-tier { margin-bottom:0; }
 .tier-legend-note {
-  font-size:13.5px; color:rgba(240,238,233,0.7);
+  font-size:13.5px; color:rgba(236,240,247,0.7);
   font-style:italic; line-height:1.45;
 }
 
@@ -355,51 +356,51 @@ nav.scrolled .hamburger span { background:var(--ink); }
 .comp-table { width:100%; border-collapse:collapse; min-width:700px; }
 .comp-table th {
   font-size:12px; letter-spacing:1.8px; text-transform:uppercase; color:var(--ink-body);
-  font-weight:600; padding:16px 18px; border-bottom:1px solid rgba(196,139,144,0.2);
-  text-align:center; font-family:'Sora',sans-serif;
+  font-weight:600; padding:16px 18px; border-bottom:1px solid rgba(27,34,53,0.2);
+  text-align:center; font-family:'Gothic A1',sans-serif;
 }
 .comp-table th:first-child { text-align:left; }
-.comp-table th.hl { color:var(--rose-deep); background:rgba(232,180,184,0.07); }
+.comp-table th.hl { color:var(--rose-deep); background:rgba(233,191,178,0.07); }
 .comp-table td {
   font-size:12px; color:var(--ink-body); padding:12px 18px;
-  border-bottom:1px solid rgba(196,139,144,0.1); text-align:center; font-weight:300;
+  border-bottom:1px solid rgba(27,34,53,0.1); text-align:center; font-weight:300;
 }
 .comp-table td:first-child { text-align:left; color:var(--ink); font-weight:400; }
-.comp-table tr:hover td { background:rgba(232,180,184,0.04); }
-.comp-table td.hl { background:rgba(232,180,184,0.07); }
+.comp-table tr:hover td { background:rgba(233,191,178,0.04); }
+.comp-table td.hl { background:rgba(233,191,178,0.07); }
 .check { color:var(--rose-deep); font-size:13px; }
-.dash  { color:rgba(30,24,24,0.18); }
-.price-row td { font-family:'Playfair Display',serif; font-size:15px; color:var(--ink); padding:18px; border-top:1px solid rgba(196,139,144,0.2); }
+.dash  { color:rgba(27,34,53,0.18); }
+.price-row td { font-family:'Gowun Batang',serif; font-size:15px; color:var(--ink); padding:18px; border-top:1px solid rgba(27,34,53,0.2); }
 .sessions-row td { font-size:10px; color:var(--rose-deep); opacity:0.7; letter-spacing:1px; }
 
 /* ── MODAL ── */
 .modal-overlay {
-  position:fixed; inset:0; background:rgba(30,24,24,0.6); z-index:2000;
+  position:fixed; inset:0; background:rgba(27,34,53,0.6); z-index:2000;
   display:none; align-items:center; justify-content:center; padding:24px;
   backdrop-filter:blur(10px);
 }
 .modal-overlay.open { display:flex; }
 .modal {
-  background:var(--petal); border:1px solid rgba(196,139,144,0.2);
+  background:var(--petal); border:1px solid rgba(27,34,53,0.2);
   max-width:520px; width:100%; max-height:90vh; overflow-y:auto;
   padding:44px 36px; position:relative; animation:modalIn 0.35s ease;
 }
 @keyframes modalIn { from{opacity:0;transform:scale(0.96) translateY(14px);}to{opacity:1;transform:scale(1) translateY(0);} }
-.modal-close { position:absolute; top:18px; right:18px; background:none; border:none; color:rgba(30,24,24,0.3); font-size:22px; cursor:pointer; transition:color 0.3s; line-height:1; }
+.modal-close { position:absolute; top:18px; right:18px; background:none; border:none; color:rgba(27,34,53,0.3); font-size:22px; cursor:pointer; transition:color 0.3s; line-height:1; }
 .modal-close:hover { color:var(--rose-deep); }
 .modal-pre { font-size:9px; letter-spacing:3px; text-transform:uppercase; color:var(--rose-deep); opacity:0.55; margin-bottom:10px; display:block; }
-.modal-name { font-family:'Playfair Display',serif; font-size:26px; font-weight:400; color:var(--ink); margin-bottom:4px; }
+.modal-name { font-family:'Gowun Batang',serif; font-size:26px; font-weight:400; color:var(--ink); margin-bottom:4px; }
 .modal-sessions { font-size:9px; letter-spacing:2px; color:var(--rose-deep); opacity:0.55; text-transform:uppercase; margin-bottom:18px; display:block; }
-.modal-price { font-family:'Playfair Display',serif; font-size:36px; font-weight:400; color:var(--ink); margin-bottom:14px; }
-.modal-desc { font-size:14px; line-height:1.8; color:rgba(30,24,24,0.68); font-weight:400; margin-bottom:24px; }
-.modal-hr { border:none; border-top:1px solid rgba(196,139,144,0.18); margin:20px 0; }
+.modal-price { font-family:'Gowun Batang',serif; font-size:36px; font-weight:400; color:var(--ink); margin-bottom:14px; }
+.modal-desc { font-size:14px; line-height:1.8; color:rgba(27,34,53,0.68); font-weight:400; margin-bottom:24px; }
+.modal-hr { border:none; border-top:1px solid rgba(27,34,53,0.18); margin:20px 0; }
 .modal-treats-label { font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--rose-deep); opacity:0.72; margin-bottom:14px; display:block; font-weight:700; }
 .modal-treats { display:flex; flex-direction:column; gap:12px; margin-bottom:28px; }
-.modal-treat { font-size:14px; line-height:1.55; color:rgba(30,24,24,0.72); display:flex; align-items:flex-start; gap:10px; font-weight:400; }
+.modal-treat { font-size:14px; line-height:1.55; color:rgba(27,34,53,0.72); display:flex; align-items:flex-start; gap:10px; font-weight:400; }
 .modal-treat::before { content:''; width:4px; height:4px; background:var(--rose-deep); opacity:0.55; border-radius:50%; flex-shrink:0; margin-top:0.7em; }
 .modal-stage {
   padding:14px 15px;
-  border:1px solid rgba(196,139,144,0.18);
+  border:1px solid rgba(27,34,53,0.18);
   background:rgba(255,255,255,0.42);
   border-radius:6px;
 }
@@ -409,7 +410,7 @@ nav.scrolled .hamburger span { background:var(--ink); }
   text-transform:uppercase; color:var(--rose-deep); font-weight:700;
 }
 .modal-cta {
-  font-family:'Sora',sans-serif; font-size:11px; font-weight:500; letter-spacing:2px;
+  font-family:'Gothic A1',sans-serif; font-size:11px; font-weight:500; letter-spacing:2px;
   text-transform:uppercase; color:#fff; background:var(--ink); border:none;
   padding:16px; cursor:pointer; text-decoration:none;
   display:block; text-align:center; width:100%; transition:background 0.3s;
@@ -420,24 +421,24 @@ nav.scrolled .hamburger span { background:var(--ink); }
 /* ── STICKY WA ── */
 .sticky-wa {
   display:none; position:fixed; bottom:20px; right:20px; z-index:800;
-  background:#2E7D52; color:#fff; border:none; padding:14px 22px;
-  font-family:'Sora',sans-serif; font-size:10px; font-weight:500; letter-spacing:2px;
+  background:#A3202F; color:#fff; border:none; padding:14px 22px;
+  font-family:'Gothic A1',sans-serif; font-size:10px; font-weight:500; letter-spacing:2px;
   text-transform:uppercase; cursor:pointer; text-decoration:none;
-  align-items:center; gap:8px; box-shadow:0 6px 28px rgba(76,175,125,0.38);
+  align-items:center; gap:8px; box-shadow:0 6px 28px rgba(27,34,53,0.38);
   transition:background 0.3s;
 }
-.sticky-wa:hover { background:#246B44; }
+.sticky-wa:hover { background:#7F1522; }
 
 /* ── FOOTER ── */
-.footer-wrap { background:var(--onyx); border-top:1px solid rgba(232,180,184,0.06); }
+.footer-wrap { background:var(--onyx); border-top:1px solid rgba(233,191,178,0.06); }
 .footer-inner { max-width:1200px; margin:0 auto; padding:60px 48px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:48px; }
 .footer-tagline { font-size:12px; color:var(--subtle-dark); font-weight:300; line-height:1.7; margin-top:18px; max-width:220px; }
 .footer-col-title { font-size:9px; letter-spacing:3px; text-transform:uppercase; color:var(--rose); opacity:0.7; margin-bottom:18px; display:block; }
 .footer-links { list-style:none; display:flex; flex-direction:column; gap:10px; }
-.footer-links a { font-size:13px; color:rgba(240,238,233,0.75); text-decoration:none; font-weight:300; transition:color 0.3s; }
+.footer-links a { font-size:13px; color:rgba(236,240,247,0.75); text-decoration:none; font-weight:300; transition:color 0.3s; }
 .footer-links a:hover { color:var(--rose); }
 .footer-bottom-inner { max-width:1200px; margin:0 auto; padding:18px 48px; border-top:1px solid rgba(255,255,255,0.03); display:flex; justify-content:space-between; align-items:center; }
-.footer-copy { font-size:10px; color:rgba(240,238,233,0.5); letter-spacing:1px; }
+.footer-copy { font-size:10px; color:rgba(236,240,247,0.5); letter-spacing:1px; }
 .footer-kr   { font-size:10px; color:var(--rose); opacity:0.18; letter-spacing:4px; }
 
 /* ── HANJI TEXTURE ── */
@@ -468,17 +469,17 @@ nav.scrolled .hamburger span { background:var(--ink); }
 .mob-menu {
   display:none; position:fixed; top:0; left:0; width:100%; height:100%;
   height:100vh; height:-webkit-fill-available;
-  background:#FBF6F4; z-index:9999;
+  background:#FFFFFF; z-index:9999;
   flex-direction:column; align-items:center; justify-content:center;
   overflow:hidden;
 }
 .mob-menu.open { display:flex; }
 .mob-menu-close { position:absolute; top:22px; right:22px; background:none; border:none; cursor:pointer; padding:10px; z-index:10; }
 .mob-menu-inner { display:flex; flex-direction:column; align-items:center; gap:32px; }
-.mob-menu-link { font-family:'Sora',sans-serif; font-size:14px; letter-spacing:3.5px; text-transform:uppercase; color:rgba(30,24,24,0.8); text-decoration:none; font-weight:500; padding:8px 0; }
+.mob-menu-link { font-family:'Gothic A1',sans-serif; font-size:14px; letter-spacing:3.5px; text-transform:uppercase; color:rgba(27,34,53,0.8); text-decoration:none; font-weight:500; padding:8px 0; }
 .mob-menu-link:hover { color:var(--rose-ink); }
-.mob-menu-cta { display:inline-flex; align-items:center; gap:10px; margin-top:20px; font-family:'Sora',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:500; color:#fff; background:#2E7D52; padding:16px 34px; text-decoration:none; transition:background 0.3s; }
-.mob-menu-cta:hover { background:#246B44; }
+.mob-menu-cta { display:inline-flex; align-items:center; gap:10px; margin-top:20px; font-family:'Gothic A1',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:500; color:#fff; background:#A3202F; padding:16px 34px; text-decoration:none; transition:background 0.3s; }
+.mob-menu-cta:hover { background:#7F1522; }
 
 /* ── RESPONSIVE ── */
 @media (max-width:900px) {
@@ -521,11 +522,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
 </style>
 
 <style>
-.aeo-faq{max-width:1200px;margin:0 auto;padding:64px 48px;background:#FBF6F4}
-.aeo-faq h2{font-family:'Playfair Display',serif;font-weight:400;font-size:32px;margin-bottom:18px}
-.aeo-faq details{border-bottom:1px solid rgba(196,139,144,.2);padding:12px 0}
+.aeo-faq{max-width:1200px;margin:0 auto;padding:64px 48px;background:#FFFFFF}
+.aeo-faq h2{font-family:'Gowun Batang',serif;font-weight:400;font-size:32px;margin-bottom:18px}
+.aeo-faq details{border-bottom:1px solid rgba(27,34,53,.2);padding:12px 0}
 .aeo-faq summary{cursor:pointer;font-weight:600}
-.aeo-eeat{font-size:12px;color:rgba(30,24,24,.5);padding:8px 48px;text-align:center}
+.aeo-eeat{font-size:12px;color:rgba(27,34,53,.5);padding:8px 48px;text-align:center}
 @media(max-width:900px){.aeo-faq{padding:48px 24px}}
 </style>
 
@@ -1164,6 +1165,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
    La lee /evaluacion al enviar el lead. Misma clave y forma que /franquicia. */
 window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window.sessionStorage,c=s.getItem(K);if(c)return JSON.parse(c);var q=new URLSearchParams(location.search),d={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid'].forEach(function(p){var v=q.get(p);if(v)d[p]=v});d.landing_page=location.pathname;d.landing_referrer=document.referrer||'';s.setItem(K,JSON.stringify(d));return d}catch(e){return{}}};window.luminaAttr();
 </script>
+<link rel="stylesheet" href="/css/panos.css">
 <style id="politicas-css">
 .aviso-politicas{display:block;margin:12px 0;padding:10px 14px;background:#FFF4DC;border:1px solid #E8B44C;border-left:5px solid #C98A00;border-radius:8px;color:#3B2A00;font-family:'Inter','Sora',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:14px;font-weight:500;font-style:normal;line-height:1.5;letter-spacing:normal;text-transform:none;text-align:left;white-space:normal}
 .aviso-politicas strong{font-weight:700;color:#3B2A00}
@@ -1183,21 +1185,7 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
 <!-- ══ NAV ══ -->
 <nav id="mainNav">
   <a href="index.html" class="nav-logo">
-    <!-- LOGO LIGHT (over dark hero) -->
-    <svg class="logo-dark" width="140" height="72" viewBox="0 0 360 186" xmlns="http://www.w3.org/2000/svg">
-      <text x="180" y="38" text-anchor="middle" font-family="'Sora',sans-serif" font-size="16" fill="#F0EEE9" opacity="0.32" letter-spacing="4">아름다움</text>
-      <use href="#star4" x="168" y="44" width="24" height="36" fill="#E8B4B8" opacity="0.8"/>
-      <text x="180" y="130" text-anchor="middle" font-family="'Playfair Display',serif" font-size="74" fill="#F0EEE9" opacity="0.88" font-weight="500" letter-spacing="3">lumina</text>
-      <text x="180" y="162" text-anchor="middle" font-family="'Sora',sans-serif" font-size="11" fill="#F0EEE9" opacity="0.22" letter-spacing="5">CLÍNICA FACIAL COREANA</text>
-    </svg>
-    <!-- LOGO DARK (after scroll) -->
-    <svg class="logo-light" width="140" height="72" viewBox="0 0 360 186" xmlns="http://www.w3.org/2000/svg">
-      <text x="180" y="38" text-anchor="middle" font-family="'Sora',sans-serif" font-size="16" fill="#1E1818" opacity="0.38" letter-spacing="4">아름다움</text>
-      <use href="#star4" x="168" y="44" width="24" height="36" fill="#C48B90"/>
-      <text x="180" y="130" text-anchor="middle" font-family="'Playfair Display',serif" font-size="74" fill="#1E1818" font-weight="500" letter-spacing="3">lumina</text>
-      <text x="180" y="162" text-anchor="middle" font-family="'Sora',sans-serif" font-size="11" fill="#1E1818" opacity="0.28" letter-spacing="5">CLÍNICA FACIAL COREANA</text>
-    </svg>
-  </a>
+    <img src="/img/panos/logo.webp" alt="Lumina, clínica facial coreana" width="110" height="53"></a>
   <ul class="nav-links">
     <li><a href="index.html">Inicio</a></li>
     <li><a href="planes.html" class="active">Planes</a></li>
@@ -1211,7 +1199,7 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
 <!-- MOBILE MENU OVERLAY -->
 <div id="mobileMenu" class="mob-menu">
   <button class="mob-menu-close" onclick="closeMobileMenu()">
-    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#1E1818" stroke-width="1.5"><line x1="1" y1="1" x2="19" y2="19"/><line x1="19" y1="1" x2="1" y2="19"/></svg>
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#1B2235" stroke-width="1.5"><line x1="1" y1="1" x2="19" y2="19"/><line x1="19" y1="1" x2="1" y2="19"/></svg>
   </button>
   <div class="mob-menu-inner">
     <a href="index.html" class="mob-menu-link">Inicio</a>
@@ -1245,10 +1233,10 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
 <!-- ══ RIVER: DARK → PETAL ══ -->
 <div class="river" style="background:var(--void);">
   <svg viewBox="0 0 1440 64" preserveAspectRatio="none" style="height:64px;">
-    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#FBF6F4"/>
-    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#FBF6F4" opacity="0.55"/>
-    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E8B4B8" stroke-width="0.7" opacity="0.22"/>
-    <path d="M0,40 C300,26 600,54 900,40 C1100,30 1300,48 1440,40" fill="none" stroke="#E8B4B8" stroke-width="0.4" opacity="0.12"/>
+    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#FFFFFF"/>
+    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#FFFFFF" opacity="0.55"/>
+    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E9BFB2" stroke-width="0.7" opacity="0.22"/>
+    <path d="M0,40 C300,26 600,54 900,40 C1100,30 1300,48 1440,40" fill="none" stroke="#E9BFB2" stroke-width="0.4" opacity="0.12"/>
   </svg>
 </div>
 
@@ -1259,8 +1247,8 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
   <div class="container">
     <div class="sec-head reveal">
       <svg class="mukseo" viewBox="0 0 260 18" xmlns="http://www.w3.org/2000/svg" fill="none">
-        <path d="M2,9 C8,5 18,14 32,8 C46,2 58,15 74,9 C90,3 104,14 120,8 C136,2 150,15 168,9 C186,3 200,14 218,8 C234,3 246,13 258,9" stroke="#C48B90" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M2,11 C10,8 22,15 38,10 C54,5 66,14 82,10 C98,6 114,15 132,10 C150,5 166,14 184,10 C202,6 218,14 236,10 C246,8 254,12 258,10" stroke="#C48B90" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
+        <path d="M2,9 C8,5 18,14 32,8 C46,2 58,15 74,9 C90,3 104,14 120,8 C136,2 150,15 168,9 C186,3 200,14 218,8 C234,3 246,13 258,9" stroke="#A85B4D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M2,11 C10,8 22,15 38,10 C54,5 66,14 82,10 C98,6 114,15 132,10 C150,5 166,14 184,10 C202,6 218,14 236,10 C246,8 254,12 258,10" stroke="#A85B4D" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
       </svg>
       <div class="cat-label-row">
         <span class="cat-tag">Planes integrales · Bio rejuvenecimiento</span>
@@ -1345,10 +1333,10 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
 <!-- ══ RIVER: PETAL → DARK ══ -->
 <div class="river" style="background:var(--petal);">
   <svg viewBox="0 0 1440 64" preserveAspectRatio="none" style="height:64px;">
-    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#0E0E0E"/>
-    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#0E0E0E" opacity="0.6"/>
-    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E8B4B8" stroke-width="0.7" opacity="0.2"/>
-    <path d="M0,40 C300,26 600,54 900,40 C1100,30 1300,48 1440,40" fill="none" stroke="#E8B4B8" stroke-width="0.4" opacity="0.1"/>
+    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#2A3A63"/>
+    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#2A3A63" opacity="0.6"/>
+    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E9BFB2" stroke-width="0.7" opacity="0.2"/>
+    <path d="M0,40 C300,26 600,54 900,40 C1100,30 1300,48 1440,40" fill="none" stroke="#E9BFB2" stroke-width="0.4" opacity="0.1"/>
   </svg>
 </div>
 
@@ -1359,8 +1347,8 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
   <div class="container">
     <div class="sec-head reveal">
       <svg class="mukseo mukseo-light" viewBox="0 0 260 18" xmlns="http://www.w3.org/2000/svg" fill="none">
-        <path d="M2,9 C8,5 18,14 32,8 C46,2 58,15 74,9 C90,3 104,14 120,8 C136,2 150,15 168,9 C186,3 200,14 218,8 C234,3 246,13 258,9" stroke="#E8B4B8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M2,11 C10,8 22,15 38,10 C54,5 66,14 82,10 C98,6 114,15 132,10 C150,5 166,14 184,10 C202,6 218,14 236,10 C246,8 254,12 258,10" stroke="#E8B4B8" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
+        <path d="M2,9 C8,5 18,14 32,8 C46,2 58,15 74,9 C90,3 104,14 120,8 C136,2 150,15 168,9 C186,3 200,14 218,8 C234,3 246,13 258,9" stroke="#E9BFB2" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M2,11 C10,8 22,15 38,10 C54,5 66,14 82,10 C98,6 114,15 132,10 C150,5 166,14 184,10 C202,6 218,14 236,10 C246,8 254,12 258,10" stroke="#E9BFB2" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
       </svg>
       <div class="cat-label-row-light">
         <span class="cat-tag-light">Especializado · Ojeras y párpados</span>
@@ -1436,10 +1424,10 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
 <!-- ══ RIVER: DARK → MID ══ -->
 <div class="river" style="background:var(--void);">
   <svg viewBox="0 0 1440 64" preserveAspectRatio="none" style="height:64px;">
-    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#F4EEEB"/>
-    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#F4EEEB" opacity="0.55"/>
-    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E8B4B8" stroke-width="0.7" opacity="0.18"/>
-    <path d="M0,40 C300,26 600,54 900,40 C1100,30 1300,48 1440,40" fill="none" stroke="#E8B4B8" stroke-width="0.4" opacity="0.1"/>
+    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#F1F4F6"/>
+    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#F1F4F6" opacity="0.55"/>
+    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E9BFB2" stroke-width="0.7" opacity="0.18"/>
+    <path d="M0,40 C300,26 600,54 900,40 C1100,30 1300,48 1440,40" fill="none" stroke="#E9BFB2" stroke-width="0.4" opacity="0.1"/>
   </svg>
 </div>
 
@@ -1450,8 +1438,8 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
   <div class="container">
     <div class="sec-head reveal">
       <svg class="mukseo" viewBox="0 0 260 18" xmlns="http://www.w3.org/2000/svg" fill="none">
-        <path d="M2,9 C8,5 18,14 32,8 C46,2 58,15 74,9 C90,3 104,14 120,8 C136,2 150,15 168,9 C186,3 200,14 218,8 C234,3 246,13 258,9" stroke="#C48B90" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M2,11 C10,8 22,15 38,10 C54,5 66,14 82,10 C98,6 114,15 132,10 C150,5 166,14 184,10 C202,6 218,14 236,10 C246,8 254,12 258,10" stroke="#C48B90" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
+        <path d="M2,9 C8,5 18,14 32,8 C46,2 58,15 74,9 C90,3 104,14 120,8 C136,2 150,15 168,9 C186,3 200,14 218,8 C234,3 246,13 258,9" stroke="#A85B4D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M2,11 C10,8 22,15 38,10 C54,5 66,14 82,10 C98,6 114,15 132,10 C150,5 166,14 184,10 C202,6 218,14 236,10 C246,8 254,12 258,10" stroke="#A85B4D" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
       </svg>
       <div class="cat-label-row">
         <span class="cat-tag">Especializado · Despigmentación</span>
@@ -1525,9 +1513,9 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
 <!-- ══ RIVER: MID → PETAL ══ -->
 <div class="river" style="background:var(--mid);">
   <svg viewBox="0 0 1440 64" preserveAspectRatio="none" style="height:64px;">
-    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#FBF6F4"/>
-    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#FBF6F4" opacity="0.55"/>
-    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E8B4B8" stroke-width="0.7" opacity="0.2"/>
+    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#FFFFFF"/>
+    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#FFFFFF" opacity="0.55"/>
+    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E9BFB2" stroke-width="0.7" opacity="0.2"/>
   </svg>
 </div>
 
@@ -1538,8 +1526,8 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
   <div class="container">
     <div class="sec-head reveal">
       <svg class="mukseo" viewBox="0 0 260 18" xmlns="http://www.w3.org/2000/svg" fill="none">
-        <path d="M2,9 C8,5 18,14 32,8 C46,2 58,15 74,9 C90,3 104,14 120,8 C136,2 150,15 168,9 C186,3 200,14 218,8 C234,3 246,13 258,9" stroke="#C48B90" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M2,11 C10,8 22,15 38,10 C54,5 66,14 82,10 C98,6 114,15 132,10 C150,5 166,14 184,10 C202,6 218,14 236,10 C246,8 254,12 258,10" stroke="#C48B90" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
+        <path d="M2,9 C8,5 18,14 32,8 C46,2 58,15 74,9 C90,3 104,14 120,8 C136,2 150,15 168,9 C186,3 200,14 218,8 C234,3 246,13 258,9" stroke="#A85B4D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M2,11 C10,8 22,15 38,10 C54,5 66,14 82,10 C98,6 114,15 132,10 C150,5 166,14 184,10 C202,6 218,14 236,10 C246,8 254,12 258,10" stroke="#A85B4D" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
       </svg>
       <div class="cat-label-row">
         <span class="cat-tag">Mantención · Bio rejuvenecimiento</span>
@@ -1614,10 +1602,10 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
 <!-- ══ RIVER: PETAL → DARK ══ -->
 <div class="river" style="background:var(--petal);">
   <svg viewBox="0 0 1440 64" preserveAspectRatio="none" style="height:64px;">
-    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#0E0E0E"/>
-    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#0E0E0E" opacity="0.6"/>
-    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E8B4B8" stroke-width="0.7" opacity="0.2"/>
-    <path d="M0,40 C300,26 600,54 900,40 C1100,30 1300,48 1440,40" fill="none" stroke="#E8B4B8" stroke-width="0.4" opacity="0.1"/>
+    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#2A3A63"/>
+    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#2A3A63" opacity="0.6"/>
+    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E9BFB2" stroke-width="0.7" opacity="0.2"/>
+    <path d="M0,40 C300,26 600,54 900,40 C1100,30 1300,48 1440,40" fill="none" stroke="#E9BFB2" stroke-width="0.4" opacity="0.1"/>
   </svg>
 </div>
 
@@ -1628,8 +1616,8 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
   <div class="container">
     <div class="sec-head reveal">
       <svg class="mukseo mukseo-light" viewBox="0 0 260 18" xmlns="http://www.w3.org/2000/svg" fill="none">
-        <path d="M2,9 C8,5 18,14 32,8 C46,2 58,15 74,9 C90,3 104,14 120,8 C136,2 150,15 168,9 C186,3 200,14 218,8 C234,3 246,13 258,9" stroke="#E8B4B8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M2,11 C10,8 22,15 38,10 C54,5 66,14 82,10 C98,6 114,15 132,10 C150,5 166,14 184,10 C202,6 218,14 236,10 C246,8 254,12 258,10" stroke="#E8B4B8" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
+        <path d="M2,9 C8,5 18,14 32,8 C46,2 58,15 74,9 C90,3 104,14 120,8 C136,2 150,15 168,9 C186,3 200,14 218,8 C234,3 246,13 258,9" stroke="#E9BFB2" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M2,11 C10,8 22,15 38,10 C54,5 66,14 82,10 C98,6 114,15 132,10 C150,5 166,14 184,10 C202,6 218,14 236,10 C246,8 254,12 258,10" stroke="#E9BFB2" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
       </svg>
       <div class="cat-label-row-light">
         <span class="cat-tag-light">Glow · Hidratación profunda</span>
@@ -1702,10 +1690,10 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
 <!-- ══ RIVER: DARK → MID ══ -->
 <div class="river" style="background:var(--void);">
   <svg viewBox="0 0 1440 64" preserveAspectRatio="none" style="height:64px;">
-    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#F4EEEB"/>
-    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#F4EEEB" opacity="0.55"/>
-    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E8B4B8" stroke-width="0.7" opacity="0.18"/>
-    <path d="M0,40 C300,26 600,54 900,40 C1100,30 1300,48 1440,40" fill="none" stroke="#E8B4B8" stroke-width="0.4" opacity="0.1"/>
+    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#F1F4F6"/>
+    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#F1F4F6" opacity="0.55"/>
+    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E9BFB2" stroke-width="0.7" opacity="0.18"/>
+    <path d="M0,40 C300,26 600,54 900,40 C1100,30 1300,48 1440,40" fill="none" stroke="#E9BFB2" stroke-width="0.4" opacity="0.1"/>
   </svg>
 </div>
 
@@ -1716,8 +1704,8 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
   <div class="container">
     <div class="sec-head reveal">
       <svg class="mukseo" viewBox="0 0 260 18" xmlns="http://www.w3.org/2000/svg" fill="none">
-        <path d="M2,9 C8,5 18,14 32,8 C46,2 58,15 74,9 C90,3 104,14 120,8 C136,2 150,15 168,9 C186,3 200,14 218,8 C234,3 246,13 258,9" stroke="#C48B90" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M2,11 C10,8 22,15 38,10 C54,5 66,14 82,10 C98,6 114,15 132,10 C150,5 166,14 184,10 C202,6 218,14 236,10 C246,8 254,12 258,10" stroke="#C48B90" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
+        <path d="M2,9 C8,5 18,14 32,8 C46,2 58,15 74,9 C90,3 104,14 120,8 C136,2 150,15 168,9 C186,3 200,14 218,8 C234,3 246,13 258,9" stroke="#A85B4D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M2,11 C10,8 22,15 38,10 C54,5 66,14 82,10 C98,6 114,15 132,10 C150,5 166,14 184,10 C202,6 218,14 236,10 C246,8 254,12 258,10" stroke="#A85B4D" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
       </svg>
       <div class="cat-label-row">
         <span class="cat-tag">Comparativa · Bio rejuvenecimiento</span>
@@ -1768,9 +1756,9 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
 <!-- ══ RIVER: MID → DARK (footer) ══ -->
 <div class="river" style="background:var(--mid);">
   <svg viewBox="0 0 1440 64" preserveAspectRatio="none" style="height:64px;">
-    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#141414"/>
-    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#141414" opacity="0.6"/>
-    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E8B4B8" stroke-width="0.7" opacity="0.18"/>
+    <path d="M0,28 C180,8 360,56 540,28 C720,0 900,56 1080,28 C1260,0 1380,42 1440,28 L1440,64 L0,64 Z" fill="#1B2235"/>
+    <path d="M0,36 C200,14 400,58 600,36 C800,14 1000,58 1200,36 C1320,22 1400,46 1440,36 L1440,64 L0,64 Z" fill="#1B2235" opacity="0.6"/>
+    <path d="M0,32 C240,18 480,50 720,32 C960,14 1200,50 1440,32" fill="none" stroke="#E9BFB2" stroke-width="0.7" opacity="0.18"/>
   </svg>
 </div>
 
@@ -1806,13 +1794,7 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
 <div class="footer-wrap">
   <div class="footer-inner">
     <div>
-      <svg width="120" height="62" viewBox="0 0 360 186" xmlns="http://www.w3.org/2000/svg">
-        <text x="180" y="38" text-anchor="middle" font-family="'Sora',sans-serif" font-size="16" fill="#F0EEE9" opacity="0.28" letter-spacing="4">아름다움</text>
-        <use href="#star4" x="168" y="44" width="24" height="36" fill="#E8B4B8" opacity="0.45"/>
-        <text x="180" y="130" text-anchor="middle" font-family="'Playfair Display',serif" font-size="74" fill="#F0EEE9" opacity="0.45" font-weight="500" letter-spacing="3">lumina</text>
-        <text x="180" y="162" text-anchor="middle" font-family="'Sora',sans-serif" font-size="11" fill="#F0EEE9" opacity="0.15" letter-spacing="5">CLÍNICA FACIAL COREANA</text>
-      </svg>
-      <p class="footer-tagline">"Donde la oscuridad revela la luz de tu piel."</p>
+      <img src="/img/panos/logo-blanco.webp" alt="Lumina" width="150" height="72" loading="lazy"><p class="footer-tagline">"Donde la oscuridad revela la luz de tu piel."</p>
     </div>
     <div>
       <span class="footer-col-title">Navegación</span>
@@ -1850,11 +1832,11 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
     <span class="footer-copy">© 2026 Protocolo Lumina Limitada · RUT 78.066.765-6</span>
     <div style="display:flex;align-items:center;gap:14px;">
       <svg width="16" height="16" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.18;">
-        <circle cx="16" cy="16" r="15" stroke="#E8B4B8" stroke-width="1"/>
-        <path d="M16 1C16 1 16 16 8.5 16C4.91 16 2 13.09 2 9.5C2 5.91 4.91 3 8.5 3C12.09 3 16 7.46 16 16Z" fill="#E8B4B8" opacity="0.5"/>
-        <path d="M16 31C16 31 16 16 23.5 16C27.09 16 30 18.91 30 22.5C30 26.09 27.09 29 23.5 29C19.91 29 16 24.54 16 16Z" fill="#E8B4B8" opacity="0.25"/>
-        <circle cx="8.5" cy="9.5" r="2.5" fill="#E8B4B8" opacity="0.6"/>
-        <circle cx="23.5" cy="22.5" r="2.5" fill="#E8B4B8" opacity="0.2"/>
+        <circle cx="16" cy="16" r="15" stroke="#E9BFB2" stroke-width="1"/>
+        <path d="M16 1C16 1 16 16 8.5 16C4.91 16 2 13.09 2 9.5C2 5.91 4.91 3 8.5 3C12.09 3 16 7.46 16 16Z" fill="#E9BFB2" opacity="0.5"/>
+        <path d="M16 31C16 31 16 16 23.5 16C27.09 16 30 18.91 30 22.5C30 26.09 27.09 29 23.5 29C19.91 29 16 24.54 16 16Z" fill="#E9BFB2" opacity="0.25"/>
+        <circle cx="8.5" cy="9.5" r="2.5" fill="#E9BFB2" opacity="0.6"/>
+        <circle cx="23.5" cy="22.5" r="2.5" fill="#E9BFB2" opacity="0.2"/>
       </svg>
       <span class="footer-kr">빛 의 규 약</span>
     </div>
