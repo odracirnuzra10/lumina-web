@@ -200,7 +200,7 @@ def nav_html(active: str) -> str:
     mob = "".join(f'<a href="{href}">{label}</a>' for href, label in NAV)
     return f"""<nav class="aeo-nav" id="mainNav">
   <div class="wrap">
-    <a class="logo" href="/">lumina<span>CLÍNICA FACIAL COREANA</span></a>
+    <a class="logo" href="/"><img src="/img/panos/logo.webp" alt="Lumina, clínica facial coreana" width="110" height="53"></a>
     <ul class="nav-links">{links}</ul>
     <a class="nav-cta" href="/evaluacion">Agenda tu hora</a>
     <button class="hamburger" id="hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
@@ -216,7 +216,7 @@ def footer_html() -> str:
     return f"""<footer class="aeo-foot">
   <div class="wrap">
     <div>
-      <div class="foot-brand">lumina</div>
+      <div class="foot-brand"><img src="/img/panos/logo-blanco.webp" alt="Lumina" width="150" height="72" loading="lazy"></div>
       <p class="foot-note">{html.escape(ENTITY)}</p>
     </div>
     <div>
@@ -383,7 +383,8 @@ def render_page(p: dict) -> str:
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="llms" type="text/plain" href="/llms.txt">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;600&family=Gowun+Batang&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/aeo.css">
 <script>(function(w,d,s,l,i){{w[l]=w[l]||[];w[l].push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}})(window,document,'script','dataLayer','GTM-TZC56NQ5');</script>
 <script>window.dataLayer=window.dataLayer||[];window.dataLayer.push({{clinica:'lumina'}});</script>
