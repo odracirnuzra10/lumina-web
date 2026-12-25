@@ -9,6 +9,44 @@
       <image:title>Lurayen Benavides — caso real EndoJiwoo, Protocolo Lumina</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://www.protocololumina.cl/img/panos/rostro.webp</image:loc>
+      <image:caption>Zonas del rostro que se evalúan en Lumina: ojeras, manchas, textura, flacidez y papada</image:caption>
+      <image:title>Zonas del rostro que se evalúan en Lumina: ojeras, manchas, textura, flacidez y papada</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.protocololumina.cl/img/panos/c21-despues.webp</image:loc>
+      <image:caption>Después del lifting facial de tercio medio e inferior, mujer de más de 50 años</image:caption>
+      <image:title>Después del lifting facial de tercio medio e inferior, mujer de más de 50 años</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.protocololumina.cl/img/panos/c20-despues.webp</image:loc>
+      <image:caption>Después del lifting facial de tercio medio e inferior, mujer de 35 años</image:caption>
+      <image:title>Después del lifting facial de tercio medio e inferior, mujer de 35 años</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.protocololumina.cl/img/panos/c18-despues.webp</image:loc>
+      <image:caption>Después del endolaser facial, firmeza y contorno</image:caption>
+      <image:title>Después del endolaser facial, firmeza y contorno</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.protocololumina.cl/img/panos/castro.webp</image:loc>
+      <image:caption>Dr. Eugenio Castro, médico estético de Protocolo Lumina</image:caption>
+      <image:title>Dr. Eugenio Castro, médico estético de Protocolo Lumina</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.protocololumina.cl/resultados</loc>
+    <image:image>
+      <image:loc>https://www.protocololumina.cl/img/ana-antes.webp</image:loc>
+      <image:caption>Ana Maria Rosales, 57 anos, antes del protocolo de lifting facial</image:caption>
+      <image:title>Ana Maria Rosales, 57 anos, antes del protocolo de lifting facial</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.protocololumina.cl/img/ana-despues.webp</image:loc>
+      <image:caption>Ana Maria Rosales, 57 anos, despues del protocolo de lifting facial</image:caption>
+      <image:title>Ana Maria Rosales, 57 anos, despues del protocolo de lifting facial</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.protocololumina.cl/img/11.webp</image:loc>
       <image:caption>Antes y despues luminosidad, plan Eternal Gangnam</image:caption>
       <image:title>Antes y despues luminosidad, plan Eternal Gangnam</image:title>
@@ -37,19 +75,6 @@
       <image:loc>https://www.protocololumina.cl/img/21.webp</image:loc>
       <image:caption>Lifting tercio medio e inferior mujer 50+, Armonia de Busan</image:caption>
       <image:title>Lifting tercio medio e inferior mujer 50+, Armonia de Busan</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.protocololumina.cl/resultados</loc>
-    <image:image>
-      <image:loc>https://www.protocololumina.cl/img/ana-antes.webp</image:loc>
-      <image:caption>Ana Maria Rosales, 57 anos, antes del protocolo de lifting facial</image:caption>
-      <image:title>Ana Maria Rosales, 57 anos, antes del protocolo de lifting facial</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.protocololumina.cl/img/ana-despues.webp</image:loc>
-      <image:caption>Ana Maria Rosales, 57 anos, despues del protocolo de lifting facial</image:caption>
-      <image:title>Ana Maria Rosales, 57 anos, despues del protocolo de lifting facial</image:title>
     </image:image>
   </url>
 </urlset>
