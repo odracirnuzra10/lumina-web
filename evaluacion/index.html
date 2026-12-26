@@ -2718,6 +2718,9 @@
 /* Atribución de primer toque de la sesión (UTM, gclid, fbclid, ttclid, página de entrada).
    La lee /evaluacion al enviar el lead. Misma clave y forma que /franquicia. */
 window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window.sessionStorage,c=s.getItem(K);if(c)return JSON.parse(c);var q=new URLSearchParams(location.search),d={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid','ttclid'].forEach(function(p){var v=q.get(p);if(v)d[p]=v});d.landing_page=location.pathname;d.landing_referrer=document.referrer||'';s.setItem(K,JSON.stringify(d));return d}catch(e){return{}}};window.luminaAttr();
+/* Clic en un anuncio de Google (gclid; gbraid/wbraid en iPhone), guardado 90 días en este navegador
+   para reconocer a quien vuelve otro día a agendar. Sólo el id del clic: nada de la paciente. */
+window.clicGoogle=window.clicGoogle||function(){try{var K='gads_clic',D=90*864e5,l=window.localStorage,s=window.sessionStorage,q=new URLSearchParams(location.search),A=['gclid','gbraid','wbraid'],n={},hay=0;A.forEach(function(p){var v=q.get(p);if(v&&/^[\w.-]{10,500}$/.test(v)){n[p]=v;hay=1}});if(hay){n.t=Date.now();l.setItem(K,JSON.stringify(n));s.setItem(K,'1')}var c=JSON.parse(l.getItem(K)||'null');if(!c||!(Date.now()-c.t<D)){l.removeItem(K);return{}}c.sesion=s.getItem(K)?'1':'';return c}catch(e){return{}}};window.clicGoogle();
 </script>
 </head>
 
@@ -3662,6 +3665,7 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
       // Atribución de origen: primer toque de la sesión (luminaAttr en cada página) + último
       // toque (la página desde la que se llegó acá). Mismos campos que el payload de Hebe.
       const _attr = (typeof window.luminaAttr === 'function' ? window.luminaAttr() : {}) || {};
+      const _clicG = (typeof window.clicGoogle === 'function' ? window.clicGoogle() : {}) || {};
       const _prevPage = document.referrer || '';
       let _prevPath = '';
       try {
@@ -3698,7 +3702,10 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
         utm_campaign: _attr.utm_campaign || '',
         utm_content: _attr.utm_content || '',
         utm_term: _attr.utm_term || '',
-        gclid: _attr.gclid || '',
+        gclid: (_clicG.sesion ? _clicG.gclid : (_attr.gclid || _clicG.gclid)) || '',
+        gbraid: _clicG.gbraid || '',
+        wbraid: _clicG.wbraid || '',
+        clic_google_sesion: (_clicG.sesion || _attr.gclid) ? '1' : '',
         attr_fbclid: _attr.fbclid || '',
         // TikTok Events API attribution
         ttclid: _ttclid,
