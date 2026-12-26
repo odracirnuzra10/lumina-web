@@ -42,6 +42,7 @@ PUENTE = [
     ("/clinica/por-que-respondemos-en-minutos", "0.6", "monthly"),
     ("/fundador", "0.6", "monthly"),
     ("/politicas-comerciales", "0.4", "yearly"),
+    ("/politica-de-privacidad", "0.3", "yearly"),
 ]
 
 
