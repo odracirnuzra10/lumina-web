@@ -103,3 +103,4 @@ h1,h2,h3{letter-spacing:-.022em}h2{font-size:clamp(30px,3vw,43px)}.top{border:0}
 .fam a:hover h3{color:var(--carmin)}
 @media (max-width:1100px){.fam{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.fam{grid-template-columns:minmax(0,1fr);gap:20px}}
+.te .link{color:#fff;display:inline-block;margin-top:14px}
