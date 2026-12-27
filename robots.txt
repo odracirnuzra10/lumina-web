@@ -85,6 +85,6 @@ Disallow: /private/
 
 Sitemap: https://www.protocololumina.cl/sitemap.xml
 Sitemap: https://www.protocololumina.cl/sitemap-images.xml
-LLMs: https://www.protocololumina.cl/llms.txt
-LLMs-Full: https://www.protocololumina.cl/llms-full.txt
+# LLMs: https://www.protocololumina.cl/llms.txt
+# LLMs-Full: https://www.protocololumina.cl/llms-full.txt
 # IndexNow key: https://www.protocololumina.cl/lumina-indexnow-2026-09-03.txt
