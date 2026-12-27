@@ -194,7 +194,7 @@ def enlazar(t: str) -> str:
         if m:
             fin = t.index("</div>", m.end())
             if LINK_MARK not in t[m.end():fin]:
-                t = t[: m.end()] + f'\n    <span><a href="/{SLUG}">Políticas Comerciales</a></span>' + t[m.end():]
+                t = t[: m.end()] + f'\n    <span><a href="/{SLUG}">Políticas Comerciales</a> · <a href="/politica-de-privacidad">Política de privacidad</a></span>' + t[m.end():]
             break
     else:
         if "</footer>" in t and LINK_MARK not in t[t.rfind("<footer"):]:
