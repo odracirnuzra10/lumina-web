@@ -404,7 +404,7 @@ def render_page(p: dict) -> str:
       <span>Revisado por {REVIEWER}</span>
       <span>Publicado {date_only(p.get("date_published", DATE_PUB))}</span>
       <span>Actualizado {date_only(DATE_MOD)}</span>
-      <span>Lectura clínica · es-CL</span>
+      <span>Lectura clínica</span>
     </p>
   </header>
   {p["body"]}
