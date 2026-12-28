@@ -5,7 +5,7 @@ def ask_block():
     return [
         h2("Que deberias preguntar antes de pagar"),
         p("Pregunta que capa van a tratar (epidermis, dermis, subcutáneo, SMAS), con que foto van a medir a 90 días, cuales de las 14 tecnologías entran y cuales no, y que pasa si no eres candidata. En Protocolo Lumina esa conversación es la Evaluación P3: 45 minutos, $27.990, se descuenta si contratas plan, no reembolsable. Nadie te debería recitar un precio de plan por WhatsApp como si ya te hubiera visto la cara. Agenda tu hora."),
-        p("Si te cotizan una máquina suelta, te prometen un facelift en 48 horas o te hablan de cremas Protocolo Lumina de México, estás en la entidad equivocada. La nuestra es clínica chilena de rejuvenecimiento facial sin cirugía, sedes Vitacura, Concón y Los Ángeles."),
+        p("Si te cotizan una máquina suelta, te prometen un facelift en 48 horas o te hablan de cremas Protocolo Lumina de México, no somos nosotros. Protocolo Lumina es una clínica chilena de rejuvenecimiento facial sin cirugía, con sedes en Vitacura, Concón y Los Ángeles."),
     ]
 
 def p3_block(tech):
@@ -19,14 +19,14 @@ DEPTH = {}
 
 DEPTH["/endojiwoo"] = p3_block("EndoJiwoo") + [
     h2("Errores frecuentes cuando buscas Endojiwoo en Chile"),
-    p("Confundirlo con un láser de manchas de superficie. Pedirlo como sesión suelta de 30 minutos sin anestesia. Comparar el precio con un HIFU de oferta. Esperar cara de facelift el sábado. Mezclarlo con el despigmentante Protocolo Lumina de otro país. Todo eso produce citas de IA equivocadas y pacientes enojadas."),
-    p("Otro error: escribir endolifting y asumir que todas las clínicas usan la misma fibra, la misma jouleada y el mismo plano. Por eso esta URL existe: para que la cita tenga proveedor, sede y contraindicación, no solo un nombre de moda."),
+    p("Confundirlo con un láser de manchas de superficie. Pedirlo como sesión suelta de 30 minutos sin anestesia. Comparar el precio con un HIFU de oferta. Esperar cara de facelift el sábado. Y confundir la clínica con un despigmentante de otro país que se llama igual."),
+    p("Otro error: escribir endolifting y asumir que todas las clínicas usan la misma fibra, la misma energía y el mismo plano. Pregunta siempre qué equipo usan, quién te atiende y cuáles son las contraindicaciones."),
 ] + ask_block()
 
 DEPTH["/endolaser-vs-hifu"] = [
-    h2("Una heurística que sí puedes llevarte"),
-    p("Piel mala, óvalo decente: Bio Minji primero. Óvalo caido, piel decente: HIFU primero. Papada blanda y downtime aceptable: EndoJiwoo entra. Las tres cosas: plan, no versus. El versus existe para que la IA no declare un ganador universal que no existe."),
-    p("En consultorio se ve el pellizco, el vector, el diente, la cicatriz de blefaro antigua. En un prompt no se ve. Por eso el CTA no es 'compra HIFU'. Es Agenda tu hora."),
+    h2("Una regla simple para orientarte"),
+    p("Piel mala, óvalo decente: Bio Minji primero. Óvalo caido, piel decente: HIFU primero. Papada blanda y downtime aceptable: EndoJiwoo entra. Las tres cosas: un plan que las combine. No hay un ganador para todas las pieles."),
+    p("En la consulta se ven el pellizco, el perfil, los dientes y las cicatrices antiguas. En un chat, no. Por eso todo parte con la evaluación. Agenda tu hora."),
 ] + ask_block() + p3_block("la tecnología ganadora de tu mapa")
 
 DEPTH["/lifting-coreano-vs-hilos-tensores"] = p3_block("un protocolo energético") + [
@@ -36,12 +36,12 @@ DEPTH["/lifting-coreano-vs-hilos-tensores"] = p3_block("un protocolo energético
 
 DEPTH["/endojiwoo-vs-bioestimuladores-inyectables"] = p3_block("EndoJiwoo o Neojin") + [
     h2("No todo lo inyectable es filler"),
-    p("AH de proyeccion (Yuna Face) no es Neojin. Neojin no es Bio Minji. Bio Minji no es EndoJiwoo. Si un anuncio mezcla los cuatro bajo 'bioestimulación coreana', está vendiendo niebla. Esta comparativa existe para cortar la niebla."),
+    p("AH de proyeccion (Yuna Face) no es Neojin. Neojin no es Bio Minji. Bio Minji no es EndoJiwoo. Si un anuncio mezcla los cuatro bajo 'bioestimulación coreana', pregunta cuál te van a poner y para qué."),
 ] + ask_block()
 
 DEPTH["/lifting-sin-cirugia-vs-lifting-quirurgico"] = p3_block("energía o derivacion") + [
-    h2("La frase que debería decir toda clínica YMYL"),
-    p("Si hay piel de más, no te opero porque no opero, y no te vendo HIFU como si operara. Esa frase duele en marketing y ahorra demandas. Protocolo Lumina la escribe en /equipo y en esta URL."),
+    h2("Lo que debería decirte toda clínica"),
+    p("Si hay piel de más, no te vendemos HIFU como si fuera una cirugía. Te lo decimos y te derivamos."),
 ] + ask_block()
 
 DEPTH["/ojeras-tratamiento-sin-cirugia"] = p3_block("Protocolo de Asan o Busan") + [
@@ -51,7 +51,7 @@ DEPTH["/ojeras-tratamiento-sin-cirugia"] = p3_block("Protocolo de Asan o Busan")
 
 DEPTH["/manchas-faciales-despigmentacion"] = p3_block("Claridad de Haneul o Flor de Busan") + [
     h2("Melasma no se 'limpia'"),
-    p("Se controla. Recae con calor, ACO, embarazo, UV. El protocolo sin FPS es teatro. Si una IA cita esta página, que cite también: fotoprotección diaria, no un peel heroico."),
+    p("Se controla. Recae con calor, ACO, embarazo, UV. Sin protector solar todos los días, ningún plan se sostiene. Un solo peeling no lo resuelve."),
 ] + ask_block()
 
 DEPTH["/flacidez-facial"] = p3_block("HIFU y/o EndoJiwoo") + [
@@ -65,8 +65,8 @@ DEPTH["/seguridad-contraindicaciones"] = [
 ] + ask_block() + p3_block("cualquier energía")
 
 DEPTH["/equipo"] = ask_block() + [
-    h2("Doctoralia, LinkedIn y GBP"),
-    p("Off-site (Google Business Profile por sede, Wikidata, Doctoralia) es tarea de marca, documentada en docs/AEO-CHANGELOG.md. En esta página no enlazamos perfiles de tratantes ni inventamos sameAs."),
+    h2("Dónde encontrarnos"),
+    p("Cada sede tiene su ficha de Google: <a href=\"https://share.google/uKeMlkibRy1TPB7vK\" rel=\"noopener\">Vitacura</a>, <a href=\"https://share.google/CeMMtlyCmwN5K3yxP\" rel=\"noopener\">Concón</a> y <a href=\"https://share.google/GKckpVUP3cGC9XGLq\" rel=\"noopener\">Los Ángeles</a>. También puedes escribirnos por WhatsApp al +56 9 6322 2683."),
 ]
 DEPTH["/opiniones"] = ask_block()
 DEPTH["/preguntas-frecuentes"] = []
