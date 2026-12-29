@@ -52,7 +52,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com/">
   <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;600&family=Gowun+Batang&display=swap" rel="stylesheet">
   <link rel="dns-prefetch" href="https://connect.facebook.net/">
   <link rel="dns-prefetch" href="https://www.clarity.ms/">
 
@@ -90,13 +90,13 @@
     }
 
     :root {
-      --teal: #2A3A63;
-      --teal-dark: #1B2235;
-      --teal-darker: #2A3A63;
-      --teal-light: #FBEFEB;
+      --teal: #0A0A0B;
+      --teal-dark: #0C0C0D;
+      --teal-darker: #0A0A0B;
+      --teal-light: #F3F3F4;
       --cream: #ffffff;
-      --text: #1B2235;
-      --text-sec: #636e72;
+      --text: #0C0C0D;
+      --text-sec: #55555A;
       --wa-green: #25D366;
       --btn-disabled: #b0b0b0;
       --radius: 12px;
@@ -106,7 +106,7 @@
     body {
       height: 100%;
       overflow: hidden;
-      font-family: 'Oswald', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-weight: 400;
       color: var(--text);
       background: var(--cream);
@@ -124,7 +124,7 @@
     /* LEFT COLUMN */
     .left-col {
       width: 50%;
-      background: #2A3A63;
+      background: #0A0A0B;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -152,7 +152,7 @@
     }
 
     .logo .metodo {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Gowun Batang', serif;
       font-style: italic;
       font-weight: 400;
       font-size: 1.5rem;
@@ -161,7 +161,7 @@
     }
 
     .logo .lumina {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Gowun Batang', serif;
       font-weight: 600;
       font-size: 2rem;
       color: #fff;
@@ -183,7 +183,7 @@
       border-radius: var(--radius);
       overflow: hidden;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
-      background: #22305A;
+      background: #1B1B1D;
     }
 
     .carousel-img {
@@ -244,7 +244,7 @@
     }
 
     .price-badge .label {
-      font-family: 'Bebas Neue', sans-serif;
+      font-family: 'Gowun Batang', 'Nanum Myeongjo', serif;
       font-weight: 400;
       font-size: 1.1rem;
       letter-spacing: 2px;
@@ -267,7 +267,7 @@
     }
 
     .price-badge .new {
-      font-family: 'Bebas Neue', sans-serif;
+      font-family: 'Gowun Batang', 'Nanum Myeongjo', serif;
       font-weight: 400;
       font-size: 3rem;
       color: #fff;
@@ -276,7 +276,7 @@
 
     .price-badge .savings {
       font-size: 0.75rem;
-      color: #7ddfb8;
+      color: #FFFFFF;
       margin-top: 0.15rem;
       font-weight: 500;
     }
@@ -295,7 +295,7 @@
     .pulse-dot {
       width: 8px;
       height: 8px;
-      background: #7ddfb8;
+      background: #FFFFFF;
       border-radius: 50%;
       animation: pulse 2s ease infinite;
     }
@@ -334,7 +334,7 @@
       flex: 1;
       height: 4px;
       border-radius: 2px;
-      background: #e5e1e9;
+      background: #E1E1E4;
       transition: background 0.4s ease;
     }
 
@@ -418,14 +418,14 @@
     }
 
     .greviews .stars {
-      color: #FBBC04;
+      color: #0C0C0D;
       font-size: 0.8rem;
       letter-spacing: 1px;
       line-height: 1;
     }
 
     .step-label {
-      font-family: 'Oswald', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-weight: 600;
       font-size: 0.9rem;
       letter-spacing: 1.5px;
@@ -435,16 +435,10 @@
       text-transform: uppercase;
     }
 
-    /* Respaldo de Bebas Neue con el mismo ancho (Arial al 58 %): mientras carga la fuente, el
-       título del paso ocupa las mismas líneas y la página no salta al cambiar de fuente (CLS). */
-    @font-face {
-      font-family: 'Bebas Neue Fallback';
-      src: local('Arial'), local('Helvetica'), local('Roboto'), local('Liberation Sans');
-      size-adjust: 58%;
-    }
+    
 
     .step-title {
-      font-family: 'Bebas Neue', 'Bebas Neue Fallback', sans-serif;
+      font-family: 'Gowun Batang', 'Nanum Myeongjo', serif;
       font-weight: 400;
       font-size: clamp(2rem, 4vw, 2.5rem);
       color: var(--text);
@@ -460,7 +454,7 @@
     }
 
     .step-sub {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 1rem;
       color: var(--text-sec);
       margin-bottom: 1.1rem;
@@ -476,7 +470,7 @@
       background: none;
       border: none;
       color: var(--text-sec);
-      font-family: 'Outfit', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-size: 0.82rem;
       cursor: pointer;
       margin-bottom: 0.6rem;
@@ -523,7 +517,7 @@
     }
 
     .sede-card:focus-visible {
-      outline: 2px solid var(--rose-deep, #A85B4D);
+      outline: 2px solid var(--rose-deep, #55555A);
       outline-offset: 3px;
     }
 
@@ -545,7 +539,7 @@
     }
 
     .sede-card.selected .emoji {
-      background: rgba(233, 191, 178, 0.15);
+      background: rgba(255, 255, 255, 0.15);
     }
 
     .sede-card .info {
@@ -553,7 +547,7 @@
     }
 
     .sede-card .info h3 {
-      font-family: 'Outfit', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-weight: 600;
       font-size: 0.92rem;
       color: var(--text);
@@ -612,7 +606,7 @@
       cursor: pointer;
       text-align: center;
       transition: all 0.2s;
-      font-family: 'Outfit', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
     }
 
     .day-btn:hover {
@@ -687,7 +681,7 @@
       background: #fff;
       cursor: pointer;
       text-align: center;
-      font-family: 'Outfit', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-size: 0.8rem;
       font-weight: 500;
       transition: all 0.2s;
@@ -720,7 +714,7 @@
     }
 
     .form-group label {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 0.92rem;
       font-weight: 600;
       color: var(--text);
@@ -734,7 +728,7 @@
       padding: 0.95rem 1.1rem;
       border: 1.5px solid #e0e0e0;
       border-radius: 10px;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 17px;
       font-weight: 500;
       line-height: 1.4;
@@ -756,7 +750,7 @@
     .field-error {
       min-height: 1.15em;
       margin: 0.35rem 0 0;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 0.85rem;
       font-weight: 500;
       color: #b42318;
@@ -793,7 +787,7 @@
       display: inline-flex;
       align-items: center;
       padding: 0 0.85rem;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 17px;
       font-weight: 600;
       color: #555;
@@ -810,7 +804,7 @@
       padding: 0.95rem 1.1rem;
       border: none;
       border-radius: 0;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 17px;
       font-weight: 500;
       line-height: 1.4;
@@ -829,7 +823,7 @@
       padding: 1rem;
       border: none;
       border-radius: 12px;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 1.05rem;
       font-weight: 600;
       /* Texto oscuro: blanco sobre el verde WhatsApp daba 1,98:1 (mínimo AA 4,5:1). Mismo tono que Hebe. */
@@ -880,7 +874,7 @@
     }
 
     .form-note {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       text-align: center;
       font-size: 0.85rem;
       color: var(--text-sec);
@@ -896,7 +890,7 @@
       align-self: flex-start;
       background: var(--teal-light);
       color: var(--text);
-      border: 1px solid rgba(27, 34, 53, 0.15);
+      border: 1px solid rgba(12, 12, 13, 0.15);
       border-radius: 999px;
       padding: 0.4rem 0.95rem;
       font-size: 0.8rem;
@@ -909,7 +903,7 @@
       position: fixed;
       inset: 0;
       z-index: 1000;
-      background: #2A3A63;
+      background: #0A0A0B;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -944,7 +938,7 @@
     }
 
     .success-overlay h2 {
-      font-family: 'Bebas Neue', sans-serif;
+      font-family: 'Gowun Batang', 'Nanum Myeongjo', serif;
       font-weight: 400;
       font-size: 3.5rem;
       color: #fff;
@@ -972,7 +966,7 @@
       padding: 0.95rem 2rem;
       border-radius: 12px;
       border: none;
-      font-family: 'Oswald', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-size: 1.1rem;
       font-weight: 600;
       text-transform: uppercase;
@@ -1030,7 +1024,7 @@
     }
 
     .salud-legend {
-      font-family: 'Outfit', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-size: 0.8rem;
       font-weight: 500;
       color: var(--text-sec);
@@ -1054,7 +1048,7 @@
       background: none;
       border: 0;
       border-bottom: 1px solid #ececec;
-      font-family: 'Outfit', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-size: 0.86rem;
       color: var(--text);
       text-align: left;
@@ -1096,8 +1090,8 @@
       margin: 1rem 0 0;
       padding: 0.65rem 0.8rem;
       border-radius: 10px;
-      background: #FFF7E0;
-      color: #6B4A00;
+      background: #F3F3F4;
+      color: #1D1D1F;
       font-size: 0.78rem;
       line-height: 1.45;
       text-align: left;
@@ -1108,7 +1102,7 @@
       width: 18px;
       height: 18px;
       margin-top: 1px;
-      color: #B7791F;
+      color: #0C0C0D;
     }
 
     .salud-aviso strong {
@@ -1165,12 +1159,12 @@
     .confirm-btn {
       display: block;
       width: 100%;
-      background: #A3202F;
+      background: #0A0A0B;
       color: #fff;
       padding: 1rem 2rem;
       border-radius: var(--radius);
       border: none;
-      font-family: 'Oswald', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-size: 1.05rem;
       font-weight: 600;
       text-transform: uppercase;
@@ -1206,18 +1200,18 @@
       display: block;
       margin-top: 0.7rem;
       padding-top: 0.6rem;
-      border-top: 1px solid #E9BFB2;
-      font-family: 'Oswald', sans-serif;
+      border-top: 1px solid #C9C9CD;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-size: 0.83rem;
       font-weight: 600;
-      color: #1B2235;
+      color: #0C0C0D;
       line-height: 1.4;
     }
 
     .no-refund-note {
       display: block;
       margin-top: 0.55rem;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 0.75rem;
       font-weight: 400;
       color: var(--text-sec);
@@ -1226,7 +1220,7 @@
 
     /* Aviso de costo antes del formulario: filtra a quien no viene dispuesto a pagar */
     .price-notice {
-      border: 1px solid #1B2235;
+      border: 1px solid #0C0C0D;
       background: var(--teal-light);
       border-radius: 10px;
       padding: 0.7rem 0.9rem;
@@ -1235,10 +1229,10 @@
     }
 
     .price-notice-head {
-      font-family: 'Oswald', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-size: 1rem;
       font-weight: 600;
-      color: #1B2235;
+      color: #0C0C0D;
       line-height: 1.3;
       letter-spacing: 0.3px;
     }
@@ -1249,7 +1243,7 @@
     }
 
     .price-notice-sub {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 0.78rem;
       color: var(--text-sec);
       line-height: 1.4;
@@ -1261,7 +1255,7 @@
       position: fixed;
       inset: 0;
       z-index: 1001;
-      background: #2A3A63;
+      background: #0A0A0B;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -1281,7 +1275,7 @@
     /* Carga la frase completa del estado, no tres palabras: tamaño y tracking bajan y
        lleva max-width para que caiga en dos líneas en vez de estirarse a todo el ancho. */
     .pay-overlay h2 {
-      font-family: 'Bebas Neue', sans-serif;
+      font-family: 'Gowun Batang', 'Nanum Myeongjo', serif;
       font-weight: 400;
       font-size: 2.1rem;
       color: #fff;
@@ -1361,17 +1355,17 @@
       width: 100%;
       max-width: 420px;
       min-height: 76px;
-      background: #FFF6EC;
-      color: #2A3A63;
+      background: #FFFFFF;
+      color: #0A0A0B;
       padding: 1.15rem 1.4rem 1.05rem;
       border-radius: 16px;
-      border: 2px solid #E9BFB2;
-      font-family: 'Oswald', sans-serif;
+      border: 2px solid #C9C9CD;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-weight: 600;
       cursor: pointer;
       text-decoration: none;
       text-align: center;
-      box-shadow: 0 8px 28px rgba(255, 246, 236, 0.28), 0 0 0 0 rgba(233, 191, 178, 0.45);
+      box-shadow: 0 8px 28px rgba(255, 255, 255, 0.28), 0 0 0 0 rgba(255, 255, 255, 0.45);
       transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
       animation: fadeUp 0.5s ease 0.5s both, payGlow 2.1s ease-in-out 0.9s infinite;
     }
@@ -1389,22 +1383,22 @@
       align-items: center;
       justify-content: center;
       gap: 0.35rem;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 0.84rem;
       font-weight: 600;
       letter-spacing: 0.15px;
-      color: #7A4038;
+      color: #3E3E41;
     }
 
     .pay-btn:hover,
     .pay-btn:focus-visible {
       transform: translateY(-2px) scale(1.02);
-      border-color: #A85B4D;
-      box-shadow: 0 14px 40px rgba(255, 246, 236, 0.42);
+      border-color: #55555A;
+      box-shadow: 0 14px 40px rgba(255, 255, 255, 0.42);
     }
 
     .pay-btn:focus-visible {
-      outline: 3px solid #E9BFB2;
+      outline: 3px solid #C9C9CD;
       outline-offset: 3px;
     }
 
@@ -1572,7 +1566,7 @@
         top: 0;
         z-index: 100;
         width: 100%;
-        background: #2A3A63;
+        background: #0A0A0B;
       }
 
       .mobile-hero {
@@ -1608,7 +1602,7 @@
         overflow: hidden;
         position: relative;
         flex-shrink: 0;
-        background: #22305A;
+        background: #1B1B1D;
       }
 
       .mobile-hero .mobile-carousel img {
@@ -1633,7 +1627,7 @@
       }
 
       .mobile-hero .mobile-info .m-logo {
-        font-family: 'Cormorant Garamond', serif;
+        font-family: 'Gowun Batang', serif;
         font-style: italic;
         font-size: 0.72rem;
         opacity: 0.8;
@@ -1641,7 +1635,7 @@
       }
 
       .mobile-hero .mobile-info .m-lumina {
-        font-family: 'Cormorant Garamond', serif;
+        font-family: 'Gowun Batang', serif;
         font-weight: 600;
         font-size: 2.2rem;
         letter-spacing: 1px;
@@ -1656,7 +1650,7 @@
       }
 
       .mobile-hero .mobile-info .m-price-new {
-        font-family: 'Bebas Neue', sans-serif;
+        font-family: 'Gowun Batang', 'Nanum Myeongjo', serif;
         font-weight: 400;
         font-size: 2.8rem;
         line-height: 0.9;
@@ -1665,7 +1659,7 @@
 
       .mobile-hero .mobile-info .m-savings {
         font-size: 0.65rem;
-        color: #7ddfb8;
+        color: #FFFFFF;
         font-weight: 500;
       }
 
@@ -1850,11 +1844,11 @@
     @keyframes payGlow {
       0%,
       100% {
-        box-shadow: 0 8px 28px rgba(255, 246, 236, 0.28), 0 0 0 0 rgba(233, 191, 178, 0.5);
+        box-shadow: 0 8px 28px rgba(255, 255, 255, 0.28), 0 0 0 0 rgba(255, 255, 255, 0.5);
       }
 
       50% {
-        box-shadow: 0 14px 40px rgba(255, 246, 236, 0.42), 0 0 0 12px rgba(233, 191, 178, 0);
+        box-shadow: 0 14px 40px rgba(255, 255, 255, 0.42), 0 0 0 12px rgba(255, 255, 255, 0);
       }
     }
 
@@ -1878,12 +1872,12 @@
     .ticker-badge {
       flex-shrink: 0;
       padding: 0.18rem 0.85rem 0.18rem 0.9rem;
-      font-family: 'Outfit', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-size: 0.58rem;
       font-weight: 700;
       letter-spacing: 1.4px;
       text-transform: uppercase;
-      color: #E9BFB2;
+      color: #C9C9CD;
       border-right: 1px solid rgba(255, 255, 255, 0.15);
       white-space: nowrap;
       line-height: 1.3;
@@ -1908,12 +1902,12 @@
 
     .ticker-scroll-area::before {
       left: 0;
-      background: linear-gradient(to right, #2A3A63, transparent);
+      background: linear-gradient(to right, #0A0A0B, transparent);
     }
 
     .ticker-scroll-area::after {
       right: 0;
-      background: linear-gradient(to left, #2A3A63, transparent);
+      background: linear-gradient(to left, #0A0A0B, transparent);
     }
 
     .ticker-track {
@@ -1933,7 +1927,7 @@
       align-items: center;
       gap: 0.4rem;
       padding: 0 1.8rem;
-      font-family: 'Outfit', sans-serif;
+      font-family: 'Gothic A1', 'Apple SD Gothic Neo', sans-serif;
       font-size: 0.72rem;
       font-weight: 400;
       color: rgba(255, 255, 255, 0.75);
@@ -1956,7 +1950,7 @@
       display: flex;
       align-items: center;
       width: 100%;
-      background: #22305A;
+      background: #1B1B1D;
       padding: 0.28rem 0;
     }
 
@@ -1968,11 +1962,11 @@
     }
 
     .mobile-ticker-wrap .ticker-scroll-area::before {
-      background: linear-gradient(to right, #22305A, transparent);
+      background: linear-gradient(to right, #1B1B1D, transparent);
     }
 
     .mobile-ticker-wrap .ticker-scroll-area::after {
-      background: linear-gradient(to left, #22305A, transparent);
+      background: linear-gradient(to left, #1B1B1D, transparent);
       width: 20px;
     }
 
@@ -2046,10 +2040,10 @@
       margin-bottom: 0.9rem;
       padding: 0.35rem 0.8rem;
       border-radius: 999px;
-      background: rgba(255, 196, 87, 0.16);
-      border: 1px solid rgba(255, 196, 87, 0.55);
-      color: #ffd27a;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      color: #FFFFFF;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 1.2px;
@@ -2061,7 +2055,7 @@
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: #ffc457;
+      background: #FFFFFF;
       animation: payParpadeo 1.6s ease-in-out infinite;
     }
 
@@ -2082,7 +2076,7 @@
       background: rgba(255, 255, 255, 0.1);
       border: 1px solid rgba(255, 255, 255, 0.22);
       color: #fff;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 0.9rem;
       font-weight: 600;
       line-height: 1.35;
@@ -2105,7 +2099,7 @@
       margin: 0 0 1.3rem;
       padding: 0;
       counter-reset: paso;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       animation: fadeUp 0.5s ease 0.4s both;
     }
 
@@ -2136,7 +2130,7 @@
       font-weight: 700;
       position: relative;
       z-index: 1;
-      background: #2A3A63;
+      background: #0A0A0B;
     }
 
     .pay-pasos li+li::after {
@@ -2155,9 +2149,9 @@
 
     .pay-pasos li.hecho::before {
       content: '✓';
-      border-color: #E9BFB2;
-      background: #E9BFB2;
-      color: #2A3A63;
+      border-color: #C9C9CD;
+      background: #C9C9CD;
+      color: #0A0A0B;
     }
 
     .pay-pasos li.actual {
@@ -2167,12 +2161,12 @@
     .pay-pasos li.actual::before {
       border-color: #fff;
       background: #fff;
-      color: #2A3A63;
+      color: #0A0A0B;
       box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.2);
     }
 
     .pay-pasos li.actual::after {
-      background: #E9BFB2;
+      background: #C9C9CD;
     }
 
     .pay-btn {
@@ -2280,9 +2274,9 @@
     }
     .pay-acepta { max-width: 360px; margin: 0 auto 0.9rem; text-align: left; }
     .pay-acepta-label { display: flex; gap: 0.6rem; align-items: flex-start; cursor: pointer;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: 0.85rem; line-height: 1.4; color: rgba(255, 255, 255, 0.92); }
-    .pay-acepta-label input { flex: 0 0 auto; width: 22px; height: 22px; margin: 0; accent-color: #A3202F; cursor: pointer; }
+    .pay-acepta-label input { flex: 0 0 auto; width: 22px; height: 22px; margin: 0; accent-color: #0A0A0B; cursor: pointer; }
     .pay-acepta-label a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
     .pay-acepta-error { margin: 0.45rem 0 0 2rem; font-size: 0.8rem; font-weight: 600; color: #ffb4a8; }
     .pay-btn.pay-btn--bloqueado { opacity: 0.5; filter: grayscale(0.4); }
@@ -2292,6 +2286,69 @@
         grid-template-areas: "img ." "img estado" "img title" "img reserva" "img pasos" "img acepta" "img cta" "img seg" "img .";
       }
       .pay-acepta { margin-left: 0; }
+    }
+  
+    /* ===== Línea negra (dic-2026): negro piano, negro mate y las letras de la marca.
+       Va al final. Ningún paso puede quedar más alto que antes: comparar en 375x667. ===== */
+    :root { --radius: 0px; --laca: linear-gradient(118deg, rgba(255, 255, 255, 0) 78%, rgba(255, 255, 255, .11) 78.15%, rgba(255, 255, 255, .04) 86%, rgba(255, 255, 255, 0) 86.15%, rgba(255, 255, 255, 0) 88%, rgba(255, 255, 255, .07) 88.1%, rgba(255, 255, 255, .03) 89.6%, rgba(255, 255, 255, 0) 89.7%), linear-gradient(180deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, 0) 160px); }
+    .left-col, .pay-overlay, .success-overlay { background-image: var(--laca); }
+    .left-col::before { content: none; }
+    .carousel { box-shadow: none; }
+    .price-badge { background: none; border: 0; backdrop-filter: none; padding: 0; }
+    .price-badge .label { letter-spacing: 0; color: #fff; }
+    .price-badge .label + .label { font-family: 'Gothic A1', sans-serif; font-weight: 400 !important; color: #cfcfd3; }
+    .price-badge h1.label { font-size: 1.55rem !important; font-weight: 400 !important; }
+    .carousel-caption { color: #b9b9be; font-weight: 400; }
+    .step-title { letter-spacing: -0.02em; line-height: 1.15; font-size: 1.75rem; }
+    .step-title, .pay-overlay h2, .success-overlay h2 { text-transform: lowercase; }
+    .step-title::first-letter, .pay-overlay h2::first-letter, .success-overlay h2::first-letter { text-transform: uppercase; }
+    #stepPrecio .step-title em { text-transform: none; }
+    .step-title em { color: inherit; }
+    .step-label { font-weight: 500; letter-spacing: 0; text-transform: lowercase; color: #55555a; }
+    .step-label::first-letter { text-transform: uppercase; }
+    .sede-card .emoji { filter: grayscale(1); border-radius: 0; }
+    .viewers span:first-child { filter: grayscale(1); }
+    .sede-card .info p, .day-btn .slot-time, .slot-btn .slot-time { font-weight: 400; opacity: 1; }
+    .sede-card, .day-btn, .slot-btn, .form-group input, .phone-group, .wa-btn, .confirm-btn, .price-notice, .salud-aviso, .salud-box, .pay-btn, .pay-reserva, .pay-muestra img, .success-wa-btn, .recap-chip, .pay-estado, .mobile-hero .mobile-carousel { border-radius: 0; }
+    .sede-card, .day-btn, .slot-btn { border-color: #cfcfd3; }
+    .form-group input, .phone-group { border-color: #a9a9ae; }
+    .phone-group input { border: 0; }
+    .wa-btn.enabled, .wa-btn.enabled:hover { background: #0a0a0b; color: #fff; box-shadow: none; transform: none; }
+    .wa-btn.enabled:hover, .confirm-btn:hover { background: #3a3a3d; }
+    .confirm-btn { text-transform: none; letter-spacing: 0; }
+    .confirm-btn:hover, .success-wa-btn:hover { transform: none; box-shadow: none; }
+    .salud-aviso { border-left: 4px solid #0c0c0d; }
+    .success-wa-btn { background: #fff; color: #0c0c0d; box-shadow: none; text-transform: none; letter-spacing: 0; }
+    .pay-btn { border-color: #fff; }
+    .pay-btn-main { text-transform: none; letter-spacing: 0; }
+    .pay-estado { text-transform: none; letter-spacing: 0; background: none; font-size: 0.85rem; font-weight: 600; }
+    .pay-overlay h2 { letter-spacing: -0.02em; line-height: 1.15; font-size: 1.9rem; }
+    .form-note + .form-note { opacity: 1 !important; }
+    .success-overlay h2 { font-size: 2.3rem; line-height: 1.15; letter-spacing: -0.02em; text-align: center; }
+    .pay-note, .success-note { color: #cfcfd3; }
+    .pay-pasos li { color: #b9b9be; }
+    .pay-acepta-label input { accent-color: #fff; }
+    .ticker-badge { text-transform: lowercase; letter-spacing: 0; font-size: 0.72rem; font-weight: 600; color: #fff; }
+    .ticker-badge::first-letter { text-transform: uppercase; }
+    .mobile-hero .mobile-info .m-price-new { font-family: 'Gothic A1', sans-serif !important; }
+    .ticker-item { color: #e4e4e6; }
+    .ticker-item .t-sub { opacity: 1; color: #b9b9be; font-size: 0.68rem; }
+    :focus-visible { outline: 2px solid #0c0c0d; outline-offset: 3px; }
+    .pay-overlay :focus-visible, .success-overlay :focus-visible { outline-color: #fff; }
+    @media (max-width: 768px) {
+      .step-title { font-size: 1.36rem; }
+      .step-sub { font-size: 1rem; }
+      .price-notice--solo .price-notice-head { font-size: 1rem; letter-spacing: 0; }
+      .mobile-header-wrapper { background-image: var(--laca); }
+      .mobile-ticker-wrap .ticker-badge { font-size: 0.66rem; line-height: 1.05; }
+    }
+    /* Celular chico: mismo alto o menos que antes en cada paso */
+    @media (max-width: 480px) and (max-height: 700px) {
+      body .salud-row { padding-top: 0.6rem; padding-bottom: 0.6rem; }
+      body .price-notice--solo .price-notice-sub { font-size: 0.78rem; line-height: 1.3; }
+      body .price-notice--solo .price-notice-head { font-size: 0.94rem; }
+      body .descuento { font-size: 0.8rem; line-height: 1.3; }
+      body .no-refund-note { font-size: 0.72rem; line-height: 1.35; }
     }
   </style>
 <script type="application/ld+json">

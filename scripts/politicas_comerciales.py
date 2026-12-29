@@ -39,10 +39,10 @@ AVISO_SIN_ENLACE = AVISO.replace(
     f'onkeydown="if(event.key===\'Enter\'){{event.preventDefault();event.stopPropagation();location.href=\'/{SLUG}\'}}">'
     f'Ver Políticas Comerciales</span>')
 CSS = """<style id="politicas-css">
-.aviso-politicas{display:block;margin:12px 0;padding:10px 14px;background:#FFF4DC;border:1px solid #E8B44C;border-left:5px solid #C98A00;border-radius:8px;color:#3B2A00;font-family:'Inter','Sora',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:14px;font-weight:500;font-style:normal;line-height:1.5;letter-spacing:normal;text-transform:none;text-align:left;white-space:normal}
-.aviso-politicas strong{font-weight:700;color:#3B2A00}
-.aviso-politicas-link{color:#7A4E00;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.aviso-politicas a{color:#7A4E00;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.aviso-politicas{display:block;margin:12px 0;padding:10px 14px;background:#F3F3F4;border:1px solid #C9C9CD;border-left:5px solid #0C0C0D;border-radius:8px;color:#1D1D1F;font-family:'Inter','Sora',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:14px;font-weight:500;font-style:normal;line-height:1.5;letter-spacing:normal;text-transform:none;text-align:left;white-space:normal}
+.aviso-politicas strong{font-weight:700;color:#1D1D1F}
+.aviso-politicas-link{color:#0C0C0D;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.aviso-politicas a{color:#0C0C0D;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 </style>"""
 
 ROOT = Path(__file__).resolve().parent.parent
