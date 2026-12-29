@@ -1172,6 +1172,30 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
 .aviso-politicas-link{color:#7A4E00;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .aviso-politicas a{color:#7A4E00;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 </style>
+<style id="programa-css">
+.programa{position:relative;background:#fff;color:#434A5C;overflow:hidden}
+.programa .caja{max-width:1440px;margin:0 auto;padding:72px 0 72px max(5vw,48px);display:grid;grid-template-columns:1fr 46%;gap:40px;align-items:center}
+.programa .foto{position:relative;padding:0 110px 0 0}
+.programa .foto::before{content:'';position:absolute;top:-72px;bottom:-72px;right:0;width:330px;background:#DCE6E0 url(/img/panos/trama.png)}
+.programa img{position:relative;display:block;width:100%;max-width:470px;height:auto;margin-left:auto}
+.programa h2{font-family:'Gowun Batang',serif;font-size:clamp(32px,3.2vw,46px);line-height:1.2;color:#1B2235;margin:0 0 28px}
+.programa ul{list-style:none;margin:0;padding:0;max-width:680px}
+.programa li{border-top:1px solid #DDD8D4;padding:20px 0}
+.programa h3{font-family:'Gowun Batang',serif;font-size:clamp(21px,1.7vw,24px);line-height:1.25;color:#1B2235;margin:0}
+.programa p{font-size:17px;line-height:1.55;margin:6px 0 0}
+.programa .boton{display:inline-block;background:#A3202F;color:#fff;font-weight:600;font-size:16.5px;padding:13px 26px;margin-top:20px;text-decoration:none}
+.programa .boton:hover{background:#7F1522}
+@media(max-width:860px){
+  .programa .caja{display:flex;flex-direction:column-reverse;gap:26px;padding:28px 20px 44px;align-items:stretch}
+  .programa .foto{padding:0 30px 0 0}
+  .programa .foto::before{top:-28px;bottom:-12px;right:-20px;width:150px}
+  .programa img{max-width:none}
+  .programa h2{margin-bottom:22px}
+  .programa li{padding:15px 0}
+  .programa p{font-size:16px}
+  .programa .boton{display:block;text-align:center}
+}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -1229,6 +1253,26 @@ window.luminaAttr=window.luminaAttr||function(){try{var K='lumina_attr',s=window
     <p class="tier-legend-note">Mira el color en cada plan para saber qué tan profundo va el tratamiento.</p>
   </div>
 </div>
+
+<!-- ══ QUÉ INCLUYE EL PROGRAMA ══ -->
+<section class="programa" id="que-incluye" aria-labelledby="programa-titulo">
+  <div class="caja">
+    <div>
+      <h2 id="programa-titulo">Todo esto incluye tu programa</h2>
+      <ul>
+        <li><h3>Revisión de tu piel</h3><p>La vemos en persona antes de proponerte un plan.</p></li>
+        <li><h3>Un plan para tu rostro</h3><p>Lo armamos según lo que encontramos. Casi todos parten con una limpieza facial.</p></li>
+        <li><h3>Sesiones definidas desde el inicio</h3><p>Sabes qué tratamientos son y cuántas veces vienes.</p></li>
+        <li><h3>Registro en tu ficha</h3><p>Fotos al partir, si las autorizas, y notas de cada sesión.</p></li>
+      </ul>
+      <a class="boton" href="/evaluacion">Agenda tu hora.</a>
+    </div>
+    <div class="foto"><picture>
+      <source media="(max-width:860px)" srcset="/img/panos/programa-incluye-m.webp">
+      <img src="/img/panos/programa-incluye.webp" alt="Paciente durante una sesión facial en Protocolo Lumina" width="940" height="1292" loading="lazy" decoding="async">
+    </picture></div>
+  </div>
+</section>
 
 <!-- ══ RIVER: DARK → PETAL ══ -->
 <div class="river" style="background:var(--void);">
