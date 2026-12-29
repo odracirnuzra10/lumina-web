@@ -16,7 +16,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 FUENTES = ('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
            '<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;600'
            '&family=Gowun+Batang&display=swap" rel="stylesheet">')
-LOGO = ('<img src="/img/panos/logo.webp" alt="Lumina, clínica facial coreana" '
+LOGO = ('<img src="/img/panos/logo-negro.webp" alt="Lumina, clínica facial coreana" '
         'width="110" height="53">')
 LOGO_BLANCO = '<img src="/img/panos/logo-blanco.webp" alt="Lumina" width="150" height="72" loading="lazy">'
 PROPIAS = ['planes.html', 'resultados.html', 'tratamientos/index.html', 'franquicia/index.html']
