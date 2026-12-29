@@ -200,7 +200,7 @@ def nav_html(active: str) -> str:
     mob = "".join(f'<a href="{href}">{label}</a>' for href, label in NAV)
     return f"""<nav class="aeo-nav" id="mainNav">
   <div class="wrap">
-    <a class="logo" href="/"><img src="/img/panos/logo.webp" alt="Lumina, clínica facial coreana" width="110" height="53"></a>
+    <a class="logo" href="/"><img src="/img/panos/logo-negro.webp" alt="Lumina, clínica facial coreana" width="110" height="53"></a>
     <ul class="nav-links">{links}</ul>
     <a class="nav-cta" href="/evaluacion">Agenda tu hora</a>
     <button class="hamburger" id="hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>

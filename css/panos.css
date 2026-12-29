@@ -80,3 +80,13 @@ p,li,.foot-c,.proof-d,.fig-l,.mod-d,.mod-note,.li-d,.pre-d{font-weight:400}
 .aviso-politicas{border-radius:0!important}
 /* celular: los planes sobre negro van uno bajo otro; el ancho fijo en línea los cortaba a la derecha */
 @media (max-width:760px){.plan-grid-dark{grid-template-columns:minmax(0,1fr)!important}}
+/* franquicia: botón negro sobre blanco y blanco sobre negro */
+.btn{background:#0a0a0b!important;color:#fff!important}.btn:hover{background:#3a3a3d!important}
+.hero:not(section) .btn,.hero .btn,.slab .btn,.form-sec .btn{background:#fff!important;color:#0c0c0d!important}.hero .btn:hover,.slab .btn:hover,.form-sec .btn:hover{background:#dcdcdf!important}
+/* tratamientos: nombres con guía y etiquetas de profundidad */
+.tcard-name a{color:inherit;text-decoration-thickness:1px;text-underline-offset:5px}
+.family.bg-dark .tier-pill{border-color:#a9a9ae!important}.family.bg-dark .tier-pill.red{background:#0c0c0d;color:#fff}
+.btn-primary,.btn-secondary,.cta-final-eyebrow{text-transform:none!important;letter-spacing:0!important;font-size:16.5px!important}.cta-final-eyebrow{font-size:15px!important}
+.pretitle{color:#5c5c61!important}
+.page-header .pretitle{color:#cfcfd3!important}
+.tcard-meta-row dt{color:#5c5c61!important}.family.bg-dark .tcard-meta-row dt{color:#b9b9be!important}

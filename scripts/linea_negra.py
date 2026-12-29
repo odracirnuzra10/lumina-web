@@ -20,6 +20,8 @@ HEX = {
     # intensidad del plan: de claro a negro, en vez de verde, amarillo y rojo
     '2D6A42': '3E3E41', 'E5F1E8': 'FFFFFF', '8C6708': '0C0C0D', 'FBF1D6': 'D9D9DC', '8E2E24': 'FFFFFF', 'FBE9E5': '0C0C0D',
     'A6E0BA': 'E4E4E6', 'F5D575': 'FFFFFF', 'E89890': '0C0C0D',
+    # verdes y azulados sueltos de resultados, franquicia y /clinica
+    '8FAE9F': 'A9A9AE', '3F6353': '3E3E41', 'EEF3F0': 'F3F3F4', 'F4F6F8': 'F5F5F6', '36474A': '3E3E41', '566074': '55555A',
     # aviso de políticas
     'FFF4DC': 'F3F3F4', 'E8B44C': 'C9C9CD', 'C98A00': '0C0C0D', '3B2A00': '1D1D1F', '7A4E00': '0C0C0D',
 }
