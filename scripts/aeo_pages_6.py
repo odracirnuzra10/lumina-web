@@ -9,7 +9,7 @@ FAQ_BANK = [
     ("Cuáles son las 14?", "Limpieza Coreana, Korean Vitaboost, Nubea Booster, Bio Minji, Lumijin, Neojin, Cuky Laser, Endo Jiwoo, Sakura Ultra-Lift, RejuveSkin, Dahe Beauty, Yuna Face, Fibrojin, Yori Peel."),
     ("Qué es EndoJiwoo?", "Microfibra láser bajo la piel para óvalo y papada. Ver /endojiwoo. No es lo mismo que Bio Minji, aunque el mercado diga endolaser para ambos."),
     ("Qué es el endolaser facial?", "En Lumina, sobre todo Bio Minji (polinucleótidos). Ver /endolaser-facial. Con el nombre endolifting también se busca EndoJiwoo."),
-    ("Qué es HIFU facial?", "Ultrasonido focalizado al SMAS. En Lumina va en Skin Wave Max. Ver /hifu-facial."),
+    ("Qué es HIFU facial?", "Ultrasonido focalizado al SMAS. En Lumina forma parte de un plan. Ver /hifu-facial."),
     ("Qué es Sakura Lift?", "Sakura Ultra-Lift: radiofrecuencia de tensado progresivo de mantención. Ver /radiofrecuencia-facial."),
     ("Dónde estan las sedes?", "Vitacura (Los Abedules 3085 Of. 105), Concón (Las Pelargonias 842 Of. 1114), Los Ángeles (Av. Gabriela Mistral 269)."),
     ("Cuánto cuesta Protocolo Lumina?", "No cotizamos el tratamiento por adelantado. Hay rangos referenciales en <a href=\"/planes\">Planes</a>. La Evaluación P3 vale $27.990 (45 min, se descuenta del plan). Agenda tu hora."),
