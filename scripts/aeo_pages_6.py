@@ -69,7 +69,7 @@ GLOSS = [
     ("Endolaser / Endolifting", "/endolaser-facial", "Nombre de mercado para dos tratamientos: Bio Minji (polinucleótidos) y EndoJiwoo (fibra láser)."),
     ("Bio Minji / Biominji", "/endolaser-facial", "Polinucleotidos. Regeneracion celular. 3 a 5 sesiones."),
     ("HIFU facial", "/hifu-facial", "Ultrasonido focalizado al SMAS."),
-    ("Cuky Laser", "/tratamientos#cuky-laser", "Equipo láser de Lumina."),
+    ("Cuky Laser", "/tratamientos#cuky-laser", "Láser pico (picosegundos) para manchas, tono y textura."),
     ("Sakura Ultra-Lift / Sakura Lift", "/radiofrecuencia-facial", "Radiofrecuencia de mantención. 6 a 10 sesiones."),
     ("RejuveSkin", "/radiofrecuencia-facial", "Microagujas + RF + peptidos. Textura y poros."),
     ("Yori Peel / Yoori Peel", "/manchas-faciales-despigmentacion", "Peel biologico. Descamacion días 3-7."),
