@@ -4,30 +4,35 @@
 No toca textos, enlaces, metas ni datos estructurados: solo agrega una figura al
 encabezado. Se puede correr otra vez; reemplaza la figura anterior.
 Para sumar una página, agrégala a FOTOS con (imagen, alt, tipo): «maq» para un
-equipo sobre gris, «foto» para una fotografía. El tercer dato puede llevar el encuadre.
+equipo sobre negro piano, «foto» para una fotografía. El tercer dato puede llevar el encuadre.
 """
 import re, sys
 from pathlib import Path
 from PIL import Image
 R = Path(__file__).resolve().parent.parent
 EV = ('panos/evaluacion-lumina', 'Evaluación facial en Lumina', 'foto', '50% 40%')
-MANO = ('panos/tratamiento-lumina', 'Tratamiento facial en Lumina, con el equipo sobre la mejilla', 'foto', '60% 70%')
-ROSTRO = ('panos/rostro', 'Rostro de una paciente durante la evaluación en Lumina', 'foto', '60% 60%')
-AN = ('panos/analizador', 'Analizador facial en Lumina Vitacura', 'foto', '40% 40%')
-def maq(n, t): return (f'panos/eq-{n}', f'Equipo {t}', 'maq', '')
-JI, HI = maq('endojiwoo', 'EndoJiwoo'), maq('cuky-hifu', 'Cuky HIFU')
+CONSULTA = ('panos/consulta-n', 'Tratamiento facial en Lumina, con el equipo sobre la mejilla', 'foto', '88% 50%')
+FIRMEZA = ('panos/firmeza', 'Revisión de la firmeza de la piel en Lumina', 'foto', '50% 45%')
+ROSTRO = ('panos/rostro-c', 'Rostro de una paciente durante la evaluación en Lumina', 'foto', '60% 60%')
+PIEL1 = ('panos/piel-1', 'Paciente de Lumina durante un tratamiento facial', 'foto', '50% 75%')
+PIEL2 = ('panos/piel-2', 'Paciente de Lumina durante un tratamiento facial', 'foto', '50% 75%')
+AN = ('panos/analizador-c', 'Analizador facial en Lumina Vitacura', 'foto', '40% 50%')
+def maq(n, t): return (f'panos/eq-{n}-n', f'Equipo {t}', 'maq', '')
+JI = maq('endojiwoo', 'EndoJiwoo')
 FOTOS = {
- 'endojiwoo': JI, 'endolaser-facial': MANO, 'endojiwoo-vs-bioestimuladores-inyectables': JI,
- 'endolaser-vs-hifu': JI, 'hifu-facial': HI, 'radiofrecuencia-facial': maq('rejuveskin', 'RejuveSkin'),
- 'lifting-facial-coreano': MANO, 'lifting-coreano-vs-hilos-tensores': maq('skinwave-max', 'Skin Wave Max'),
- 'lifting-sin-cirugia-vs-lifting-quirurgico': EV, 'blog': maq('kimi-face', 'Kimi Face'), 'blog/lifting-facial-coreano-chile': MANO,
- 'flacidez-facial': ROSTRO, 'papada-sin-cirugia': ROSTRO[:3] + ('70% 90%',), 'ojeras-tratamiento-sin-cirugia': ROSTRO[:3] + ('70% 35%',),
- 'manchas-faciales-despigmentacion': AN, 'seguridad-contraindicaciones': EV, 'preguntas-frecuentes': EV,
+ 'endojiwoo': JI, 'endolaser-facial': PIEL1, 'endojiwoo-vs-bioestimuladores-inyectables': JI,
+ 'endolaser-vs-hifu': JI, 'hifu-facial': maq('skinwave-max', 'Skin Wave Max'), 'radiofrecuencia-facial': maq('rejuveskin', 'RejuveSkin'),
+ 'lifting-facial-coreano': CONSULTA, 'lifting-coreano-vs-hilos-tensores': maq('skinwave-max', 'Skin Wave Max'),
+ 'lifting-sin-cirugia-vs-lifting-quirurgico': ('panos/mandibula-ev', 'Revisión del contorno de la mandíbula en Lumina', 'foto', '50% 50%'),
+ 'blog': maq('kimi-face', 'Kimi Face'), 'blog/lifting-facial-coreano-chile': FIRMEZA,
+ 'flacidez-facial': ROSTRO, 'papada-sin-cirugia': ('panos/papada-ev', 'Revisión de la papada en la evaluación de Lumina', 'foto', '50% 50%'),
+ 'ojeras-tratamiento-sin-cirugia': ROSTRO[:3] + ('70% 35%',),
+ 'manchas-faciales-despigmentacion': PIEL2, 'seguridad-contraindicaciones': FIRMEZA, 'preguntas-frecuentes': AN,
  'clinica-facial-vitacura': ('panos/pasillo', 'Pasillo de la sede Vitacura, con vista al jardín interior', 'foto', '50% 70%'),
  'clinica-facial-concon': ('panos/concon', 'Sede Concón, con vista a las dunas', 'foto', '50% 40%'),
  'clinica-facial-los-angeles': EV,
  'equipo': ('panos/pasillo', 'Pasillo de la sede Vitacura de Lumina', 'foto', '50% 70%'),
- 'opiniones': ('panos/ana-abierta', 'Ana María Rosales, paciente de Lumina', 'foto', '50% 25%'),
+ 'opiniones': ('panos/ana-c', 'Ana María Rosales, paciente de Lumina', 'foto', '50% 25%'),
 }
 for pag, (img, alt, tipo, enc) in FOTOS.items():
     f = R / pag / 'index.html'; s = f.read_text(encoding='utf8')

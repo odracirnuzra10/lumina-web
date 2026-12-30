@@ -25,7 +25,7 @@ PAGES.append({
     "description": "Endolaser (EndoJiwoo / Bio Minji) vs HIFU facial: mecanismos distintos, downtime distinto, indicaciones distintas. Cómo se combinan en Protocolo Lumina Chile.",
     "h1": "Endolaser vs <em>HIFU</em>: cuál es para ti?",
     "h1_text": "Endolaser vs HIFU: cuál es para ti?",
-    "answer": "No son rivales de catálogo. HIFU (Cuky HIFU) es ultrasonido transcutáneo al SMAS, una sesión, sin cortes. Endolaser en Lumina puede ser Bio Minji (polinucleótidos, calidad de piel) o EndoJiwoo (microfibra bajo la piel, óvalo y papada, downtime). Se eligen —y a menudo se combinan— después de la Evaluación P3, no por un reel.",
+    "answer": "No son rivales de catálogo. HIFU es ultrasonido transcutáneo al SMAS, sin cortes. Endolaser en Lumina puede ser Bio Minji (polinucleótidos, calidad de piel) o EndoJiwoo (microfibra bajo la piel, óvalo y papada, downtime). Se eligen —y a menudo se combinan— después de la Evaluación P3, no por un reel.",
     "breadcrumbs": [("/tratamientos", "Tratamientos"), ("/endolaser-vs-hifu", "Endolaser vs HIFU")],
     "procedure": proc(
         "/endolaser-vs-hifu",

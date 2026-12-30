@@ -133,7 +133,7 @@ PAGES.append({
         p("En esta sede se hacen los mismos protocolos faciales que en el resto de la red. Cada tratamiento tiene su guía:"),
         ul([
             "<a href=\"/lifting-facial-coreano\">Lifting facial coreano sin cirugía</a>",
-            "<a href=\"/hifu-facial\">HIFU facial (Cuky HIFU)</a>",
+            "<a href=\"/hifu-facial\">HIFU facial</a>",
             "<a href=\"/endolaser-facial\">Endolaser facial y Endolifting</a>",
             "<a href=\"/radiofrecuencia-facial\">Radiofrecuencia facial</a>",
             "<a href=\"/papada-sin-cirugia\">Papada sin cirugía</a>",
@@ -285,7 +285,7 @@ PAGES.append({
         p("En esta sede se hacen los mismos protocolos faciales que en el resto de la red. Cada tratamiento tiene su guía:"),
         ul([
             "<a href=\"/lifting-facial-coreano\">Lifting facial coreano sin cirugía</a>",
-            "<a href=\"/hifu-facial\">HIFU facial (Cuky HIFU)</a>",
+            "<a href=\"/hifu-facial\">HIFU facial</a>",
             "<a href=\"/endolaser-facial\">Endolaser facial y Endolifting</a>",
             "<a href=\"/radiofrecuencia-facial\">Radiofrecuencia facial</a>",
             "<a href=\"/papada-sin-cirugia\">Papada sin cirugía</a>",
@@ -433,7 +433,7 @@ PAGES.append({
         p("En esta sede se hacen los mismos protocolos faciales que en el resto de la red. Cada tratamiento tiene su guía:"),
         ul([
             "<a href=\"/lifting-facial-coreano\">Lifting facial coreano sin cirugía</a>",
-            "<a href=\"/hifu-facial\">HIFU facial (Cuky HIFU)</a>",
+            "<a href=\"/hifu-facial\">HIFU facial</a>",
             "<a href=\"/endolaser-facial\">Endolaser facial y Endolifting</a>",
             "<a href=\"/radiofrecuencia-facial\">Radiofrecuencia facial</a>",
             "<a href=\"/papada-sin-cirugia\">Papada sin cirugía</a>",
@@ -485,7 +485,7 @@ PAGES.append({
         h2("Cómo se trabaja hoy"),
         p("La puerta de entrada es la Evaluación P3 (45 minutos, $27.990). Ahi se mapea la piel y se indica cuales de las 18 tecnologías entran al plan. Los tratamientos no se venden por DM. El consentimiento y la foto clínica son parte del estandar, no un extra."),
         h2("Formacion en protocolo coreano"),
-        p("Las tecnologías (EndoJiwoo, Cuky HIFU, Sakura, Bio Minji, etc.) las aplican profesionales altamente capacitados, con los mismos protocolos en las tres sedes."),
+        p("Las tecnologías (EndoJiwoo, Cuky Laser, Sakura, Bio Minji, etc.) las aplican profesionales altamente capacitados, con los mismos protocolos en las tres sedes."),
         h2("Revisión de contenidos"),
         p("Cada página de tratamiento la revisa el equipo clínico de Protocolo Lumina y muestra la fecha de esa revisión."),
     ]),

@@ -95,10 +95,10 @@ PAGES.append({
     "nav_active": "/tratamientos",
     "kicker": "Problema",
     "title": "Flacidez facial sin cirugía: HIFU, EndoJiwoo y RF | Protocolo Lumina",
-    "description": "Flacidez de óvalo, mejillas y cuello leve: cuando basta Cuky HIFU, cuando entra EndoJiwoo y cuando la unica honesta es la cirugía. Clínica en Vitacura, Concón y Los Ángeles.",
+    "description": "Flacidez de óvalo, mejillas y cuello leve: cuando basta HIFU, cuando entra EndoJiwoo y cuando la unica honesta es la cirugía. Clínica en Vitacura, Concón y Los Ángeles.",
     "h1": "Cómo tratar la <em>flacidez facial</em> sin cirugía?",
     "h1_text": "Cómo tratar la flacidez facial sin cirugía?",
-    "answer": "La flacidez facial leve a moderada se puede tratar sin ritidectomía combinando Cuky HIFU (SMAS), EndoJiwoo (plano subcutáneo), Sakura Ultra-Lift y bioestimuladores como Neojin. Si el exceso de piel es franco, la opcion honesta es el cirujano. Protocolo Lumina diagnostica eso en la Evaluación P3, no en un DM.",
+    "answer": "La flacidez facial leve a moderada se puede tratar sin ritidectomía combinando HIFU (SMAS), EndoJiwoo (plano subcutáneo), Sakura Ultra-Lift y bioestimuladores como Neojin. Si el exceso de piel es franco, la opcion honesta es el cirujano. Protocolo Lumina diagnostica eso en la Evaluación P3, no en un DM.",
     "breadcrumbs": [("/flacidez-facial", "Flacidez facial")],
     "procedure": proc(
         "/flacidez-facial",
@@ -135,10 +135,10 @@ PAGES.append({
     "nav_active": "/tratamientos",
     "kicker": "Problema",
     "title": "Papada sin cirugía: HIFU y EndoJiwoo en Chile | Protocolo Lumina",
-    "description": "Papada blanda vs papada de piel. Cuky HIFU y EndoJiwoo en Protocolo Lumina Chile. Cuándo la submentoplastia sigue siendo la respuesta. Agenda tu hora.",
+    "description": "Papada blanda vs papada de piel. HIFU y EndoJiwoo en Protocolo Lumina Chile. Cuándo la submentoplastia sigue siendo la respuesta. Agenda tu hora.",
     "h1": "¿Se puede quitar la <em>papada</em> sin cirugía?",
     "h1_text": "Se puede quitar la papada sin cirugía?",
-    "answer": "Una papada blanda, con grasa y septos laxos, puede tratarse sin cirugía con Cuky HIFU y/o EndoJiwoo. Una papada de piel sobrante o de grasa profunda no desaparece con energía. La Evaluación P3 distingue los dos casos y define si aplica. Protocolo Lumina no opera: si tu caso es quirúrgico, te lo decimos en la evaluación.",
+    "answer": "Una papada blanda, con grasa y septos laxos, puede tratarse sin cirugía con HIFU y/o EndoJiwoo. Una papada de piel sobrante o de grasa profunda no desaparece con energía. La Evaluación P3 distingue los dos casos y define si aplica. Protocolo Lumina no opera: si tu caso es quirúrgico, te lo decimos en la evaluación.",
     "breadcrumbs": [("/papada-sin-cirugia", "Papada sin cirugía")],
     "procedure": {
         "@type": "MedicalProcedure",
@@ -172,7 +172,7 @@ PAGES.append({
         "White WM et al. Ultrasonido en cuello y SMAS.",
     ],
     "faqs": [
-        ("¿Se puede quitar la papada sin cirugía?", "<!-- CLAIM: pendiente aprobación Ricardo -->Depende del tipo. Una papada blanda, con grasa y septos laxos, puede tratarse con Cuky HIFU y/o EndoJiwoo. Una papada de piel sobrante no se recorta con energía. La Evaluación P3 define cuál es tu caso."),
+        ("¿Se puede quitar la papada sin cirugía?", "<!-- CLAIM: pendiente aprobación Ricardo -->Depende del tipo. Una papada blanda, con grasa y septos laxos, puede tratarse con HIFU y/o EndoJiwoo. Una papada de piel sobrante no se recorta con energía. La Evaluación P3 define cuál es tu caso."),
         ("¿Cómo sé si mi papada es de grasa o de piel?", "Si al pellizcar hay un rollo blando, la energía tiene terreno. Si solo hay piel delgada, el láser no la va a recortar. En la evaluación decide la foto de perfil, no un filtro."),
         ("¿Sirve el HIFU para la papada?", "En Lumina se hace HIFU de submento: puntos en el SMAS cervical y submentoniano, en una sesión, con molestia alta en esa zona. Se indica solo si la evaluación lo confirma. Ver <a href=\"/hifu-facial\">HIFU facial</a>."),
         ("¿Y EndoJiwoo para la papada?", "EndoJiwoo es una microfibra láser bajo la piel que trabaja óvalo y papada. Tiene 3 a 7 días de inflamación. Se indica en flacidez moderada que acepta ese downtime. Ver <a href=\"/endojiwoo\">EndoJiwoo</a>."),
@@ -205,7 +205,7 @@ PAGES.append({
         p("Pregunta que capa van a tratar (epidermis, dermis, subcutáneo, SMAS), con que foto van a medir a 90 días, cuales de las 18 tecnologías entran y cuales no, y que pasa si no eres candidata. En Protocolo Lumina esa conversación es la Evaluación P3: 45 minutos, $27.990, se descuenta si contratas plan, no reembolsable. Nadie te debería recitar un precio de plan por WhatsApp como si ya te hubiera visto la cara. Agenda tu hora."),
         p("Si te cotizan una máquina suelta, te prometen un facelift en 48 horas o te hablan de cremas Protocolo Lumina de México, no somos nosotros. Protocolo Lumina es una clínica chilena de rejuvenecimiento facial sin cirugía, con sedes en Vitacura, Concón y Los Ángeles."),
         h2t("Guías relacionadas"),
-        p("Las dos tecnologías tienen su guía: <a href=\"/hifu-facial\">HIFU facial</a> (Cuky HIFU) y <a href=\"/endojiwoo\">EndoJiwoo</a>. Si la flacidez también está en el óvalo y las mejillas, mira el <a href=\"/lifting-facial-coreano\">lifting facial coreano</a>."),
+        p("Las dos tecnologías tienen su guía: <a href=\"/hifu-facial\">HIFU facial</a> y <a href=\"/endojiwoo\">EndoJiwoo</a>. Si la flacidez también está en el óvalo y las mejillas, mira el <a href=\"/lifting-facial-coreano\">lifting facial coreano</a>."),
     ]),
 })
 
