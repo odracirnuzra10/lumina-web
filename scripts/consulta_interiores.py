@@ -42,7 +42,7 @@ for pag, (img, alt, tipo, enc) in FOTOS.items():
     ss = f' srcset="/img/{img}-m.webp {Image.open(m).size[0]}w, /img/{img}.webp {w}w" sizes="(max-width:900px) 100vw, 44vw"' if m.exists() else ''
     st = f' style="object-position:{enc}"' if enc else ''
     fig = f'\n    <figure class="hf {tipo}"><img src="/img/{img}.webp"{ss} alt="{alt}" width="{w}" height="{h}"{st} fetchpriority="high" decoding="async"></figure>'
-    s, n = re.subn(r'(<header class="hero-aeo">)', lambda x: x.group(1) + fig, s, count=1)
+    s, n = re.subn(r'(<header class="hero-aeo[^"]*">)', lambda x: x.group(1) + fig, s, count=1)
     assert n == 1, pag
     f.write_text(s, encoding='utf8')
 print(len(FOTOS), 'páginas')
