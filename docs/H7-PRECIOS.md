@@ -1,6 +1,8 @@
 # H7 — Precios públicos legibles por IA
 
-**Estado:** **R1 locked = (b)**. Precios actuales se mantienen. “desde” es texto real en el HTML. **No** se ejecuta (c) cero precio. Sin UI de cuotas mensuales.
+**Cambio 2026-12-30 (Ricardo):** `/planes` ya no muestra precios de planes. El valor se da en la evaluación y la Evaluación P3 sigue visible a $27.990. Reemplaza lo de abajo para `/planes`.
+
+**Estado anterior (septiembre):** **R1 locked = (b)**. Precios actuales se mantienen. “desde” es texto real en el HTML. **No** se ejecuta (c) cero precio. Sin UI de cuotas mensuales.
 
 ## Escenarios
 
