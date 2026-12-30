@@ -32,3 +32,4 @@
 .ev1.duo ol{grid-template-columns:1fr}.ev1.duo li:nth-child(n){margin:0 calc(var(--gut)*-1);grid-column:1}.ev1.duo li p{padding-left:var(--gut)}.ev1.duo li:nth-child(2){margin:0 22vw 0 calc(var(--gut)*-1)}.ev1.duo li:nth-child(2) img{height:84vw}.par2,.ev1.duo li:nth-child(3) img{height:58vw}
 .tc.duo{grid-template-columns:1fr;padding:0}.tc.duo .ci{height:88vw;position:relative}.tc.duo .fam{margin:0 var(--gut);padding-top:20px}
 .ff.duo{height:80vw;max-height:none}.ff.duo.an{height:56vw}.ff.solo{height:62vw;max-height:none}.ficha .mq.duo{height:112vw}.ficha .mq.duo .cx{padding:60px 12px 14px;font-size:14px}}
+@media (min-width:901px){.hf.duo.apil .cx{padding-left:calc(6vw + 24px)}}
