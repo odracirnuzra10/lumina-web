@@ -11,7 +11,7 @@ PAGES.append({
     "description": "El lifting facial coreano es un protocolo no quirúrgico que combina EndoJiwoo, Endolaser, HIFU y radiofrecuencia. Clínica facial en Vitacura, Concón y Los Ángeles. Agenda tu hora.",
     "h1": "¿Qué es el <em>lifting facial coreano</em>?",
     "h1_text": "Qué es el lifting facial coreano?",
-    "answer": "El lifting facial coreano es un protocolo de rejuvenecimiento sin cirugía que trata flacidez, textura y luminosidad en una misma secuencia, no con una sola máquina. En Chile, Protocolo Lumina lo aplica con 18 tecnologías coreanas, como EndoJiwoo, Cuky HIFU y Sakura Ultra-Lift, en Vitacura, Concón y Los Ángeles. La Evaluación P3 define tu plan.",
+    "answer": "El lifting facial coreano es un protocolo de rejuvenecimiento sin cirugía que trata flacidez, textura y luminosidad en una misma secuencia, no con una sola máquina. En Chile, Protocolo Lumina lo aplica con 18 tecnologías coreanas, como EndoJiwoo, RejuveSkin y Sakura Ultra-Lift, en Vitacura, Concón y Los Ángeles. La Evaluación P3 define tu plan.",
     "breadcrumbs": [("/lifting-facial-coreano", "Lifting facial coreano")],
     "procedure": {
         "@type": "MedicalProcedure",
@@ -47,7 +47,7 @@ PAGES.append({
         "el-Domyati M et al. Radiofrequency facial rejuvenation: evidence-based effect.",
     ],
     "faqs": [
-        ("¿Qué es el lifting facial coreano?", "Es un protocolo sin cirugía que combina varias tecnologías coreanas en secuencia, por ejemplo EndoJiwoo, Cuky HIFU y Sakura Ultra-Lift, para tratar flacidez, textura y luminosidad. No es una máquina: es un plan."),
+        ("¿Qué es el lifting facial coreano?", "Es un protocolo sin cirugía que combina varias tecnologías coreanas en secuencia, por ejemplo EndoJiwoo, RejuveSkin y Sakura Ultra-Lift, para tratar flacidez, textura y luminosidad. No es una máquina: es un plan."),
         ("¿Qué trata el lifting facial coreano?", "Según el caso: flacidez de tercio medio e inferior, pérdida de definición mandibular, papada leve a moderada, textura opaca, poros, manchas superficiales y ojeras. No reemplaza una cirugía cuando hay exceso de piel."),
         ("¿Duele el lifting facial coreano?", "Depende de la tecnología. HIFU: calor y pinchazos breves. Radiofrecuencia y limpiezas: enrojecimiento de horas. EndoJiwoo: anestesia local y 3 a 7 días de inflamación según zona. Lo concreto se conversa en la Evaluación P3."),
         ("¿Cuántas sesiones tiene un lifting facial coreano?", "Depende del objetivo: los planes integrales suelen ir de 8 a 20 sesiones. El número exacto lo define la Evaluación P3."),
@@ -67,7 +67,7 @@ PAGES.append({
         p("Si tu foto de reposo muestra un sobrante de piel que un láser no va a retraer, te lo decimos en la Evaluación P3 y te orientamos. El lifting coreano brilla en pieles que quieren cambio visible sin quirófano, no en quien ya tiene indicación quirúrgica clara."),
         h2t("¿Cómo se construye el protocolo?"),
         p("Hay tres fases, siempre en este orden conceptual:"),
-        "<ol><li>Diagnóstico facial (Evaluación P3, 45 minutos). Firmeza, flacidez, pigmento, textura. El mapa define tecnologías, no al reves.</li><li>Lifting estructural y regeneración. Cuky HIFU llega al SMAS; EndoJiwoo trabaja por via endoluminal con microfibra láser; Bio Minji (Endolaser / polinucleótidos) y Neojin estimulan calidad de dermis; Sakura Ultra-Lift y RejuveSkin sostienen.</li><li>Detalle y mantención. Dahe Beauty, Yuna Face, Fibrojin, Yori Peel, Nubea Booster, Korean Vitaboost y Limpieza Coreana cubren expresión, volumen puntual, parpado, mancha y glow.</li></ol>",
+        "<ol><li>Diagnóstico facial (Evaluación P3, 45 minutos). Firmeza, flacidez, pigmento, textura. El mapa define tecnologías, no al reves.</li><li>Lifting estructural y regeneración. El HIFU llega al SMAS; EndoJiwoo trabaja por via endoluminal con microfibra láser; Bio Minji (Endolaser / polinucleótidos) y Neojin estimulan calidad de dermis; Sakura Ultra-Lift y RejuveSkin sostienen.</li><li>Detalle y mantención. Dahe Beauty, Yuna Face, Fibrojin, Yori Peel, Nubea Booster, Korean Vitaboost y Limpieza Coreana cubren expresión, volumen puntual, parpado, mancha y glow.</li></ol>",
         p("SkinGym y Jeju Olida aparecen como pasos de plan (tonificacion e hidratacion/luminosidad), integrados a esas 18 tecnologías, no aparte."),
         h2t("¿Cuánto dura y cuándo se ve?"),
         p("Un plan integral suele moverse entre 8 y 20 sesiones según el objetivo (glow, ojeras, despigmentacion o bio rejuvenecimiento profundo). El efecto espejo del primer mes no es el resultado final: el colágeno nuevo se organiza en 8 a 12 semanas. Por eso fotografíamos con el mismo encuadre. Mira casos escritos en /resultados."),
@@ -86,7 +86,7 @@ PAGES.append({
         h2t("Guías por problema y comparativas"),
         p("Por problema: <a href=\"/flacidez-facial\">flacidez</a>, <a href=\"/ojeras-tratamiento-sin-cirugia\">ojeras</a> y <a href=\"/manchas-faciales-despigmentacion\">manchas</a>. Para comparar: <a href=\"/endolaser-vs-hifu\">endolaser vs HIFU</a>, <a href=\"/endojiwoo-vs-bioestimuladores-inyectables\">EndoJiwoo vs inyectables</a>, <a href=\"/lifting-coreano-vs-hilos-tensores\">lifting coreano vs hilos</a> y <a href=\"/lifting-sin-cirugia-vs-lifting-quirurgico\">sin cirugía vs quirúrgico</a>. También puedes leer <a href=\"/opiniones\">opiniones</a>, <a href=\"/preguntas-frecuentes\">preguntas frecuentes</a>, el <a href=\"/glosario\">glosario</a> y las <a href=\"/seguridad-contraindicaciones\">contraindicaciones</a>."),
         h2t("Guías relacionadas"),
-        p("Cada tecnología del protocolo tiene su guía: <a href=\"/hifu-facial\">HIFU facial</a> (Cuky HIFU), <a href=\"/endolaser-facial\">endolaser facial</a> (Bio Minji), <a href=\"/endojiwoo\">EndoJiwoo</a>, <a href=\"/radiofrecuencia-facial\">radiofrecuencia facial</a> (Sakura Ultra-Lift y RejuveSkin) y <a href=\"/papada-sin-cirugia\">papada sin cirugía</a>. Las sedes: <a href=\"/clinica-facial-vitacura\">clínica facial en Vitacura</a>, <a href=\"/clinica-facial-concon\">clínica facial en Concón, cerca de Viña del Mar</a> y <a href=\"/clinica-facial-los-angeles\">clínica facial en Los Ángeles</a>."),
+        p("Cada tecnología del protocolo tiene su guía: <a href=\"/hifu-facial\">HIFU facial</a>, <a href=\"/endolaser-facial\">endolaser facial</a> (Bio Minji), <a href=\"/endojiwoo\">EndoJiwoo</a>, <a href=\"/radiofrecuencia-facial\">radiofrecuencia facial</a> (Sakura Ultra-Lift y RejuveSkin) y <a href=\"/papada-sin-cirugia\">papada sin cirugía</a>. Las sedes: <a href=\"/clinica-facial-vitacura\">clínica facial en Vitacura</a>, <a href=\"/clinica-facial-concon\">clínica facial en Concón, cerca de Viña del Mar</a> y <a href=\"/clinica-facial-los-angeles\">clínica facial en Los Ángeles</a>."),
     ]),
 })
 
