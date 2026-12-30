@@ -18,7 +18,7 @@ img{max-width:100%;height:auto;display:block}
 
 nav.aeo-nav{position:sticky;top:0;z-index:900;background:#fff;border-bottom:1px solid rgba(12,12,13,.15);padding:12px 0}
 nav.aeo-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo img{width:110px;height:auto}
+.logo img{width:120px;height:auto}
 .nav-links{display:flex;gap:28px;list-style:none}
 .nav-links a{font-size:16px;color:var(--ink);font-weight:500}
 .nav-links a:hover,.nav-links a.active{color:var(--ink);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:6px}
@@ -93,7 +93,7 @@ footer.aeo-foot .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:3
 footer.aeo-foot h4{font-size:15.5px;font-weight:600;color:#fff;margin-bottom:12px}
 footer.aeo-foot a{color:rgba(255,255,255,.82);display:block;margin-bottom:8px;font-size:15.5px}
 footer.aeo-foot a:hover{color:var(--rose)}
-.foot-brand img{width:150px;height:auto}
+.foot-brand img{width:150px;height:auto;margin-bottom:14px}
 .foot-note{font-size:15px;opacity:.85;margin-top:12px;max-width:28ch;line-height:1.6}
 .foot-bottom a,.foot-bottom span{display:inline!important;font-size:14px!important;opacity:1!important}
 .foot-bottom{max-width:var(--wrap);margin:28px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;gap:12px;font-size:14px;color:rgba(255,255,255,.72)}
@@ -115,7 +115,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
   .sede-grid,footer.aeo-foot .wrap{grid-template-columns:1fr}
   .sticky-wa{display:inline-flex}
   .foot-bottom{flex-direction:column;padding-bottom:70px}
-  .logo img{width:96px}
+  .logo img{width:108px}
 }
 
 /* encabezado en negro piano, de lado a lado */

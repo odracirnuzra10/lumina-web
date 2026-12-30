@@ -200,7 +200,7 @@ def nav_html(active: str) -> str:
     mob = "".join(f'<a href="{href}">{label}</a>' for href, label in NAV)
     return f"""<nav class="aeo-nav" id="mainNav">
   <div class="wrap">
-    <a class="logo" href="/"><img src="/img/panos/logo-negro.webp" alt="Lumina, clínica facial coreana" width="110" height="53"></a>
+    <a class="logo" href="/"><img src="/img/lumina-logo-negro.svg" alt="Lumina, clínica facial coreana" width="120" height="29"></a>
     <ul class="nav-links">{links}</ul>
     <a class="nav-cta" href="/evaluacion">Agenda tu hora</a>
     <button class="hamburger" id="hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
@@ -216,7 +216,7 @@ def footer_html() -> str:
     return f"""<footer class="aeo-foot">
   <div class="wrap">
     <div>
-      <div class="foot-brand"><img src="/img/panos/logo-blanco.webp" alt="Lumina" width="150" height="72" loading="lazy"></div>
+      <div class="foot-brand"><img src="/img/lumina-logo-blanco.svg" alt="Lumina" width="150" height="36" loading="lazy"></div>
       <p class="foot-note">{html.escape(ENTITY)}</p>
     </div>
     <div>
@@ -379,7 +379,12 @@ def render_page(p: dict) -> str:
 <meta name="twitter:description" content="{desc}">
 <meta property="article:published_time" content="{date_only(p.get("date_published", DATE_PUB))}">
 <meta property="article:modified_time" content="{date_only(DATE_MOD)}">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="llms" type="text/plain" href="/llms.txt">
 <link rel="preconnect" href="https://fonts.googleapis.com">

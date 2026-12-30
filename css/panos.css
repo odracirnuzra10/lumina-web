@@ -18,7 +18,7 @@ h1 em,h2 em,h3 em{color:inherit!important}
 /* cabecera blanca, igual en todas */
 nav#mainNav,nav#mainNav.scrolled,nav#topnav,nav#topnav.scrolled,nav.nav{background:#fff!important;border-bottom:1px solid rgba(12,12,13,.12);padding:12px max(5vw,20px);backdrop-filter:none;-webkit-backdrop-filter:none}
 nav.nav{padding-left:0;padding-right:0}
-.nav-logo img{width:110px;height:auto;display:block}
+.nav-logo img{width:120px;height:auto;display:block}
 .nav-links{gap:30px}
 .nav-links a,nav.scrolled .nav-links a{font-size:16px!important;color:#0C0C0D!important}
 .nav-links a:hover,.nav-links a.active{text-decoration:underline!important;text-decoration-thickness:1.5px!important;text-underline-offset:6px}
@@ -64,7 +64,7 @@ nav.nav{padding-left:0;padding-right:0}
 p,li,.foot-c,.proof-d,.fig-l,.mod-d,.mod-note,.li-d,.pre-d{font-weight:400}
 .sticky-wa svg{display:none}
 @media (min-width:901px){.sticky-wa{display:none!important}}
-@media (max-width:900px){.sticky-wa{display:flex!important}nav#mainNav,nav#mainNav.scrolled,nav#topnav,nav#topnav.scrolled{padding:10px 20px}.nav-logo img{width:96px}.footer-bottom-inner{padding-bottom:84px!important}}
+@media (max-width:900px){.sticky-wa{display:flex!important}nav#mainNav,nav#mainNav.scrolled,nav#topnav,nav#topnav.scrolled{padding:10px 20px}.nav-logo img{width:108px}.footer-bottom-inner{padding-bottom:84px!important}}
 
 .sticky .btn{background:#0A0A0B!important;color:#fff!important;max-width:none}.sticky .btn:hover{background:#3a3a3d!important}.sticky-t{color:#5c5c61!important;letter-spacing:0}
 
