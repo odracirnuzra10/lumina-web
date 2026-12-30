@@ -71,7 +71,7 @@ Nunca `AggregateRating` suelto ni `Review` oculto. Español de Chile, sin voseo 
 
 ## Políticas Comerciales (2026-12-04)
 
-`/politicas-comerciales` (texto literal en `docs/politicas-comerciales.md`), los enlaces del menú y del pie y el aviso junto a cada precio de `planes.html` los pone `scripts/politicas_comerciales.py` (idempotente). **Después de `build_aeo.py --rebuild-html`, o al agregar una página o un precio, vuelve a correrlo**: el generador AEO no conoce esos enlaces. La fecha se cambia en `VIGENCIA`. La casilla obligatoria del pago está en `evaluacion/index.html` (`pagoAceptaPoliticas`).
+`/politicas-comerciales` (texto literal en `docs/politicas-comerciales.md`), los enlaces del menú y del pie y el aviso junto a cada precio los pone `scripts/politicas_comerciales.py` (idempotente). **Después de `build_aeo.py --rebuild-html`, o al agregar una página o un precio, vuelve a correrlo**: el generador AEO no conoce esos enlaces. La fecha se cambia en `VIGENCIA`. La casilla obligatoria del pago está en `evaluacion/index.html` (`pagoAceptaPoliticas`).
 
 ## YMYL / schema (resumen)
 
