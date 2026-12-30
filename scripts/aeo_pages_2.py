@@ -98,7 +98,7 @@ PAGES.append({
     "description": "HIFU facial en Chile: ultrasonido focalizado al SMAS, sin cortes. Para quién sirve, dolor, papada, sesiones y contraindicaciones. Vitacura, Concón y Los Ángeles.",
     "h1": "¿Qué es el <em>HIFU facial</em>?",
     "h1_text": "Qué es el HIFU facial?",
-    "answer": "El HIFU facial es un ultrasonido focalizado que deposita calor en la dermis profunda y en el SMAS, la capa que un lifting quirúrgico tensa con bisturí, sin cortar la piel. En Protocolo Lumina el HIFU va en Skin Wave Max, junto con radiofrecuencia, en Vitacura, Concón y Los Ángeles. La Evaluación P3 define si tu caso es candidato.",
+    "answer": "El HIFU facial es un ultrasonido focalizado que deposita calor en la dermis profunda y en el SMAS, la capa que un lifting quirúrgico tensa con bisturí, sin cortar la piel. En Protocolo Lumina se hace con Cuky HIFU, en Vitacura, Concón y Los Ángeles. La Evaluación P3 define si tu caso es candidato.",
     "breadcrumbs": [("/tratamientos", "Tratamientos"), ("/hifu-facial", "HIFU facial")],
     "procedure": {
         "@type": "MedicalProcedure",
@@ -134,7 +134,7 @@ PAGES.append({
         "Pak CS et al. Seguridad y eficacia de ultrasonido microfocalizado en rejuvenecimiento facial y cervical.",
     ],
     "faqs": [
-        ("¿Qué es el HIFU facial?", "Es ultrasonido focalizado de alta intensidad (high-intensity focused ultrasound). Deposita calor en puntos de la dermis profunda y del SMAS sin cortar la piel. En Protocolo Lumina va en Skin Wave Max, junto con radiofrecuencia."),
+        ("¿Qué es el HIFU facial?", "Es ultrasonido focalizado de alta intensidad (high-intensity focused ultrasound). Deposita calor en puntos de la dermis profunda y del SMAS sin cortar la piel. En Protocolo Lumina se hace con Cuky HIFU."),
         ("¿El HIFU facial duele?", "Se siente como un pinchazo caliente por línea, corto y tolerable para la mayoría. La línea mandibular y el submento suelen molestar más. Si tu umbral es bajo, se ajusta la técnica."),
         ("¿Cuántas sesiones de HIFU facial necesito?", "Depende de tu diagnóstico. En Lumina el HIFU se indica dentro de un plan, no como un paquete de mini sesiones. Con qué otras tecnologías se combina lo define la Evaluación P3."),
         ("¿Cuándo se ven los resultados del HIFU facial?", "No al día siguiente: el tensado inmediato no es el resultado final, porque el colágeno nuevo tarda en organizarse. Se evalúa con fotos de control con el mismo encuadre. Cuánto cambia depende de tu piel, del sol y del peso; no hay garantía de resultado."),

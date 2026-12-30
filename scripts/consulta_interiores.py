@@ -21,7 +21,7 @@ def maq(n, t): return (f'panos/eq-{n}-n', f'Equipo {t}', 'maq', '')
 JI = maq('endojiwoo', 'EndoJiwoo')
 FOTOS = {
  'endojiwoo': JI, 'endolaser-facial': PIEL1, 'endojiwoo-vs-bioestimuladores-inyectables': JI,
- 'endolaser-vs-hifu': JI, 'hifu-facial': maq('skinwave-max', 'Skin Wave Max'), 'radiofrecuencia-facial': maq('rejuveskin', 'RejuveSkin'),
+ 'endolaser-vs-hifu': JI, 'hifu-facial': FIRMEZA, 'radiofrecuencia-facial': maq('rejuveskin', 'RejuveSkin'),
  'lifting-facial-coreano': CONSULTA, 'lifting-coreano-vs-hilos-tensores': maq('skinwave-max', 'Skin Wave Max'),
  'lifting-sin-cirugia-vs-lifting-quirurgico': ('panos/mandibula-ev', 'Revisión del contorno de la mandíbula en Lumina', 'foto', '50% 50%'),
  'blog': maq('kimi-face', 'Kimi Face'), 'blog/lifting-facial-coreano-chile': FIRMEZA,
