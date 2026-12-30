@@ -28,7 +28,7 @@ C = {
 def ci(k, r=1, extra='', prio=False, tag='span'):
     a, n, t = C[k]; w, h = Image.open(R / f'img/panos/ciencia-{k}.webp').size
     car = 'decoding="async"' if prio else 'loading="lazy" decoding="async"'
-    return f'<{tag} class="ci r{r}"{extra}><img src="/img/panos/ciencia-{k}.webp" alt="{a}" width="{w}" height="{h}" {car}><span class="cx"><b>{n}</b> <span>{t}</span><small>Imagen ilustrativa</small></span></{tag}>'
+    return f'<{tag} class="ci r{r}"{extra}><img src="/img/panos/ciencia-{k}.webp" alt="{a}" width="{w}" height="{h}" {car}><span class="cx"><b>{n}</b> <span>{t}</span></span></{tag}>'
 GUIAS = {
  'endojiwoo': ('fibroblasto-v', 4), 'endolaser-facial': ('adn', 1), 'endojiwoo-vs-bioestimuladores-inyectables': ('fibroblasto-v', 5),
  'endolaser-vs-hifu': ('fibras', 3), 'hifu-facial': ('fibras', 1), 'radiofrecuencia-facial': ('agujas', 7),
