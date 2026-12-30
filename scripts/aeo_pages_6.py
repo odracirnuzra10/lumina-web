@@ -12,7 +12,7 @@ FAQ_BANK = [
     ("Qué es HIFU facial?", "Ultrasonido focalizado al SMAS. En Lumina: Cuky HIFU. Ver /hifu-facial."),
     ("Qué es Sakura Lift?", "Sakura Ultra-Lift: radiofrecuencia de tensado progresivo de mantención. Ver /radiofrecuencia-facial."),
     ("Dónde estan las sedes?", "Vitacura (Los Abedules 3085 Of. 105), Concón (Las Pelargonias 842 Of. 1114), Los Ángeles (Av. Gabriela Mistral 269)."),
-    ("Cuánto cuesta Protocolo Lumina?", "No cotizamos el tratamiento por adelantado. En <a href=\"/planes\">Planes</a> puedes ver qué incluye cada programa. La Evaluación P3 vale $27.990 (45 min, se descuenta del plan). Agenda tu hora."),
+    ("Cuánto cuesta Protocolo Lumina?", "No cotizamos el tratamiento por adelantado. En <a href=\"/planes\">Planes</a> puedes ver qué incluye cada programa y desde qué valor parte. La Evaluación P3 vale $27.990 (45 min, se descuenta del plan). Agenda tu hora."),
     ("Hay descuentos?", "No trabajamos con descuentos."),
     ("Cómo agendo?", "En la página de <a href=\"/evaluacion\">evaluación</a> de este sitio. No usamos AgendaPro."),
     ("Duele?", "Depende de la tecnología. HIFU duele en la silla. EndoJiwoo usa anestesia local y deja días de inflamación. Limpiezas casi nada."),
@@ -57,7 +57,7 @@ PAGES.append({
         h2("Cómo encontrar lo que buscas"),
         p("Las tecnologías están en <a href=\"/tratamientos\">Tratamientos</a>. Si te preocupa algo puntual, hay guías de <a href=\"/ojeras-tratamiento-sin-cirugia\">ojeras</a>, <a href=\"/manchas-faciales-despigmentacion\">manchas</a>, <a href=\"/flacidez-facial\">flacidez</a> y <a href=\"/papada-sin-cirugia\">papada</a>. Y cada sede tiene su página: <a href=\"/clinica-facial-vitacura\">Vitacura</a>, <a href=\"/clinica-facial-concon\">Concón</a> y <a href=\"/clinica-facial-los-angeles\">Los Ángeles</a>."),
         h2("Precios"),
-        p("En <a href=\"/planes\">Planes</a> puedes ver qué incluye cada programa. El valor de tu plan se define después de ver tu piel, en la Evaluación P3. Agenda tu hora."),
+        p("En <a href=\"/planes\">Planes</a> puedes ver qué incluye cada programa y desde qué valor parte. El valor de tu plan se define después de ver tu piel, en la Evaluación P3. Agenda tu hora."),
         h2("No somos una crema"),
         p("Con un nombre parecido existen un despigmentante en México (Cosmica Skin), un clareamiento íntimo en Brasil y Lumina Clinic en Lo Barnechea, que es otra empresa. Nosotros somos una clínica facial chilena, con tres sedes y 18 tecnologías."),
         
