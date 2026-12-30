@@ -1,0 +1,34 @@
+/* Línea de los posts, dic-2026: la foto va completa y nítida en un bloque recto; al lado, sobre negro piano,
+   solo la ciencia (molécula, célula, fibra) se difumina. Cada imagen explica el tema de su bloque. */
+.ci{position:relative;isolation:isolate;overflow:hidden;background:#0a0a0b;color:#fff;display:block;min-width:0}
+.ci::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--r,none) var(--cp,100% 0)/auto 100% no-repeat;opacity:.8}
+.ci img{position:absolute!important;inset:0!important;z-index:-1;width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 40%!important;mix-blend-mode:lighten;transform:none!important;transition:opacity .45s;padding:0!important}
+.ci img.sale{opacity:0}
+.cx{position:absolute;left:0;right:0;bottom:0;padding:90px 22px 20px;background:linear-gradient(rgba(10,10,11,0),rgba(10,10,11,.86) 52%);font:400 15.5px/1.4 "Gothic A1",sans-serif;color:#dcdcdf}
+.cx b{display:block;font-weight:500;color:#fff;font-size:17px;margin:0}.cx small{display:block;margin-top:8px;font-size:12.5px;color:#a6a6ab}
+/* portada: qué te preocupa */
+.pq.duo{grid-template-columns:minmax(0,1fr) 32vw 19vw;gap:0;align-items:stretch}.pq.duo .lado{align-self:center;padding-right:3vw}.pq.duo .ci{grid-column:3;grid-row:1;align-self:start;height:42.07vw}.pq.duo .ca{align-self:start}.pq.duo .que button{font-size:clamp(32px,4.3vw,78px)}
+/* portada: la piel por capas */
+.capas{position:relative;background:#0a0a0b;color:#cdcdd0;height:52vw;max-height:1000px}.capas .im{position:absolute;left:0;top:0;bottom:0;width:48%}.capas .im img{height:100%;width:100%;object-fit:cover;object-position:0 100%;mix-blend-mode:lighten}
+.capas ul{list-style:none;padding:0;margin:0}.capas li{position:absolute;left:66%;font-size:clamp(16px,1.35vw,21px);line-height:1.4;transform:translateY(-22px)}.capas li b{display:block;font:400 clamp(26px,3vw,54px)/1.1 var(--titulo);letter-spacing:-.02em;color:#fff}
+.capas li::before{content:"";position:absolute;right:calc(100% + 1.4vw);top:22px;width:var(--l,16vw);height:1px;background:rgba(255,255,255,.65)}.capas li::after{content:"";position:absolute;right:calc(100% + 1.4vw + var(--l,16vw));top:19px;width:7px;height:7px;border-radius:50%;background:#fff}
+.capas small{position:absolute;right:var(--gut);bottom:22px;font-size:12.5px;color:#a6a6ab}
+.capt{display:grid;grid-template-columns:1fr 32vw;gap:4vw;align-items:end;padding:clamp(44px,4.4vw,80px) var(--gut) 0;margin-bottom:var(--aire)}.capt h2{font-size:clamp(38px,5.3vw,96px);line-height:1.04}.capt p{font-size:19px;max-width:36ch;margin-bottom:8px}
+/* portada: evaluación y tecnologías */
+.ev1.duo ol{grid-template-columns:1.12fr .8fr 1.5fr}.ev1.duo li:nth-child(3){margin-right:calc(var(--gut)*-1)}.par2{display:grid;grid-template-columns:69fr 31fr;height:25.5vw}.ev1.duo .par2>img{height:100%;object-position:60% 60%}
+.tc.duo{display:grid;grid-template-columns:36vw 1fr;gap:0 8vw;padding:0 var(--gut) 0 0;align-items:start}.tc.duo .ci{height:52vw;max-height:820px;margin-top:0;position:sticky;top:0}.tc.duo .fam{margin:0;padding-top:clamp(50px,5vw,90px)}
+/* foto y ciencia en cabeceras y bloques de páginas interiores */
+.ft{position:relative;display:block;overflow:hidden;min-width:0;background:#0a0a0b}.ft img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hf.duo{display:grid;grid-template-columns:62fr 38fr}.hf.duo.apil{grid-template-columns:1fr;grid-template-rows:56fr 44fr}.hf.maq .ft,.ff.maq .ft,.ficha .mq .ft{background:none}.hf.maq .ci,.ff.maq .ci,.ficha .mq .ci{background:none}
+.hf.maq.duo{background:radial-gradient(48% 48% at 32% 50%,#47474d 0,#232327 48%,rgba(10,10,11,0) 100%),#0a0a0b}.hf.maq.duo .ft img{inset:14% 8% 20%;width:84%;height:66%;object-fit:contain}
+.ff.duo{display:grid!important;grid-template-columns:62fr 38fr;height:30vw;max-height:56vh;width:auto!important;margin-right:0!important;padding:0!important}.ff.duo .ft img{height:100%;max-height:none}.ff.duo .cx{padding:60px 14px 14px;font-size:14px;line-height:1.35}.ff.duo .cx b{font-size:15.5px}.ff.duo .cx small{margin-top:5px;font-size:12px}
+.ff.maq.duo{background:radial-gradient(50% 50% at 32% 50%,#47474d 0,#232327 48%,rgba(10,10,11,0) 100%),#0a0a0b}.ff.maq.duo .ft img{inset:9% 8%;width:84%;height:82%;object-fit:contain}
+.ff.duo.an{grid-template-columns:70fr 30fr;height:21vw}.ff.solo{height:26vw;max-height:50vh}.ff.solo .ci{height:100%}
+.ficha .mq.duo{display:grid;grid-template-columns:60fr 40fr;align-items:stretch;background:radial-gradient(44% 46% at 31% 55%,#4a4a50 0,#242428 48%,rgba(10,10,11,0) 100%),#0a0a0b}.ficha .mq.duo .ft img{inset:8% 0;width:100%;height:84%;object-fit:contain}
+@media (max-width:900px){.hf.duo.apil{height:112vw}.hf.duo .cx,.par2 .cx{padding:50px 12px 12px;font-size:13.5px;line-height:1.35}.hf.duo .cx b,.par2 .cx b{font-size:15px}.cx small{font-size:11.5px}.hf.duo{margin-left:0!important}}
+@media (max-width:860px){.pq.duo{grid-template-columns:62fr 38fr;gap:0;padding:0}.pq.duo .ca{grid-column:1;grid-row:1}.pq.duo .ci{grid-column:2;grid-row:1;height:81.5vw}.pq.duo .lado{grid-column:1/3;grid-row:2;padding:40px var(--gut) 0}.pq.duo .que button{font-size:38px}.pq.duo .cx{padding:60px 12px 14px;font-size:14px;line-height:1.35}.pq.duo .cx b{font-size:16px}
+.capas{height:124vw}.capas .im{width:80%;top:5vw}.capas .im img{height:100%;object-position:100% 0}.capas li{left:69%;font-size:14.5px;transform:translateY(-16px)}.capas li b{font-size:22px}.capas li::before{top:14px;width:18vw;right:calc(100% + 8px)}.capas li::after{top:11px;right:calc(100% + 8px + 18vw)}.capas small{bottom:12px}
+.capt{grid-template-columns:1fr;gap:18px;padding-top:36px}.capt h2{white-space:normal;font-size:clamp(38px,11vw,56px)}
+.ev1.duo ol{grid-template-columns:1fr}.ev1.duo li:nth-child(n){margin:0 calc(var(--gut)*-1);grid-column:1}.ev1.duo li p{padding-left:var(--gut)}.ev1.duo li:nth-child(2){margin:0 22vw 0 calc(var(--gut)*-1)}.ev1.duo li:nth-child(2) img{height:84vw}.par2,.ev1.duo li:nth-child(3) img{height:58vw}
+.tc.duo{grid-template-columns:1fr;padding:0}.tc.duo .ci{height:88vw;position:relative}.tc.duo .fam{margin:0 var(--gut);padding-top:20px}
+.ff.duo{height:80vw;max-height:none}.ff.duo.an{height:56vw}.ff.solo{height:62vw;max-height:none}.ficha .mq.duo{height:112vw}.ficha .mq.duo .cx{padding:60px 12px 14px;font-size:14px}}
