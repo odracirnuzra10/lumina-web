@@ -2292,8 +2292,10 @@
   
     /* ===== Línea negra (dic-2026): negro piano, negro mate y las letras de la marca.
        Va al final. Ningún paso puede quedar más alto que antes: comparar en 375x667. ===== */
-    :root { --radius: 0px; --laca: linear-gradient(118deg, rgba(255, 255, 255, 0) 78%, rgba(255, 255, 255, .11) 78.15%, rgba(255, 255, 255, .04) 86%, rgba(255, 255, 255, 0) 86.15%, rgba(255, 255, 255, 0) 88%, rgba(255, 255, 255, .07) 88.1%, rgba(255, 255, 255, .03) 89.6%, rgba(255, 255, 255, 0) 89.7%), linear-gradient(180deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, 0) 160px); }
-    .left-col, .pay-overlay, .success-overlay { background-image: var(--laca); }
+    :root { --radius: 0px; }
+    .left-col { background-image: url(/img/panos/reflejo-2.webp); background-size: cover; background-position: 100% 100%; }
+    .pay-overlay { background-image: url(/img/panos/reflejo-5.webp); background-size: cover; }
+    .success-overlay { background-image: url(/img/panos/reflejo-8.webp); background-size: cover; }
     .left-col::before { content: none; }
     .carousel { box-shadow: none; }
     .price-badge { background: none; border: 0; backdrop-filter: none; padding: 0; }
@@ -2341,7 +2343,7 @@
       .step-title { font-size: 1.36rem; }
       .step-sub { font-size: 1rem; }
       .price-notice--solo .price-notice-head { font-size: 1rem; letter-spacing: 0; }
-      .mobile-header-wrapper { background-image: var(--laca); }
+      .mobile-header-wrapper { background-image: url(/img/panos/reflejo-6.webp); background-size: cover; }
       .mobile-ticker-wrap .ticker-badge { font-size: 0.66rem; line-height: 1.05; }
     }
     /* Celular chico: mismo alto o menos que antes en cada paso */

@@ -1,7 +1,7 @@
 /* Línea negra (dic-2026) sobre el estilo «Paños», para planes, resultados, tratamientos y franquicia. Va al final del <head>,
    después de los estilos propios de cada página. Sin palabras resaltadas, sin cursivas
    ni mayúsculas espaciadas; los fondos van en negro piano con un reflejo, igual que en la portada. */
-:root{--laca:linear-gradient(118deg,rgba(255,255,255,0) 78%,rgba(255,255,255,.11) 78.15%,rgba(255,255,255,.04) 86%,rgba(255,255,255,0) 86.15%,rgba(255,255,255,0) 88%,rgba(255,255,255,.07) 88.1%,rgba(255,255,255,.03) 89.6%,rgba(255,255,255,0) 89.7%),linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,0) 160px);--ink-body:#3E3E41;--ink-soft:#5c5c61;--ink-subtle:#5c5c61;--body-dark:rgba(255,255,255,.88);--subtle-dark:rgba(255,255,255,.78)}
+:root{--ink-body:#3E3E41;--ink-soft:#5c5c61;--ink-subtle:#5c5c61;--body-dark:rgba(255,255,255,.88);--subtle-dark:rgba(255,255,255,.78)}
 body{background:#fff;font-size:17px;line-height:1.62;-webkit-font-smoothing:auto}
 h1,h2,h3,h4,.plan-name,.plan-name-dark,.sec-title,.sec-title-light,.tcard-name,.family-title,.cta-title{letter-spacing:-.02em!important;text-wrap:balance}
 h1,h2,h3{font-weight:400!important}
@@ -30,7 +30,8 @@ nav.nav{padding-left:0;padding-right:0}
 .nav-tag{color:#3E3E41!important;border-left-color:rgba(12,12,13,.2)!important}
 .nav-back{color:#0C0C0D!important;font-size:16px!important}
 /* negro piano */
-.page-header,.sec-dark,.stats-section,.cta-final,.family.bg-dark,.hero:not(section),.slab,.form-sec,.mod--best,.paycard--in{background-image:var(--laca)}
+.page-header,.sec-dark,.stats-section,.cta-final,.family.bg-dark,.hero:not(section),.slab,.form-sec,.mod--best,.paycard--in{background-image:var(--luz,url(/img/panos/reflejo-6.webp));background-position:50% 50%;background-size:cover;background-repeat:no-repeat}
+.page-header{--luz:url(/img/panos/reflejo-6.webp)}.cta-final{--luz:url(/img/panos/reflejo-4.webp)}.stats-section{--luz:url(/img/panos/reflejo-2.webp)}.hero:not(section){--luz:url(/img/panos/reflejo-1.webp)}.slab{--luz:url(/img/panos/reflejo-4.webp)}.slab~.slab,section:nth-of-type(even)>.slab{--luz:url(/img/panos/reflejo-3.webp)}.form-sec{--luz:url(/img/panos/reflejo-7.webp)}
 .page-header{border-bottom:0!important}
 .plan-card-dark{background:rgba(12,12,13,.28)}.plan-card-dark:hover,.plan-card-dark.featured{background:rgba(12,12,13,.42)}
 /* botones */
